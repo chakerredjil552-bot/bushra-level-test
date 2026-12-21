@@ -9,7 +9,7 @@
 (function () {
   'use strict';
   const C = window.BSCONFIG, KEY = 'bs_active';
-  let on = false, h = null, warnings = 0, usedFs = false, timer = null, state = null, shotUntil = 0, blurWait = null;
+  let on = false, h = null, warnings = 0, usedFs = false, timer = null, state = null, shotUntil = 0, blurWait = null, awake = null;
 
   const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
   const stopTimer = () => { clearInterval(timer); timer = null; };
@@ -119,12 +119,15 @@
     try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
     BIND.forEach(([t, ev, f]) => t.addEventListener(ev, L[f], { capture: true, passive: false }));
     document.documentElement.classList.add('locked');
+    // Without this, a phone locks its screen during a long text and the test is lost.
+    if (navigator.wakeLock) navigator.wakeLock.request('screen').then(w => { if (on) awake = w; else w.release(); }, () => {});
     return true;
   }
   function stop() {
     on = false; stopTimer(); clearTimeout(blurWait); state = null;
     BIND.forEach(([t, ev, f]) => t.removeEventListener(ev, L[f], { capture: true }));
     document.documentElement.classList.remove('locked');
+    if (awake) { awake.release().catch(() => {}); awake = null; }
     try { localStorage.removeItem(KEY); } catch (e) {}
     exitFs();
   }

@@ -1,0 +1,161 @@
+== use
+A1 g Ihr ___ aus Italien, oder? | seid | sind | bist | ist
+A1 g ___ kommst du? Aus Spanien? | Woher | Wo | Wohin | Wer
+A1 g Das ist meine Schwester. ___ heißt Lena. | Sie | Er | Es | Ihr
+A1 v Nach neunzehn kommt ___. | zwanzig | zwölf | achtzehn | dreißig
+A1 v Ich schlafe im ___. | Bett | Tisch | Kühlschrank | Fenster
+A1 g ___ du Kaffee? | Trinkst | Trinkt | Trinke | Trinken
+A1 g Ich gehe heute ___ ins Kino. | nicht | kein | keine | nichts
+A1 v Ich habe Hunger. Ich möchte etwas ___. | essen | trinken | lesen | schlafen
+A1 g Die Kinder ___ im Garten. | spielen | spielt | spielst | spiele
+A1 g Am Samstag ___ ich lange schlafen. | kann | kannst | können | könnt
+A2 g Das ist das ___ Restaurant der Stadt. | beste | besser | gut | am besten
+A2 g Ich habe gestern meine Oma ___. | besucht | gebesucht | besuchen | besuche
+A2 g Er wohnt ___ seinen Eltern. | bei | zu | nach | in
+A2 g Wir fahren im Sommer ___ Spanien. | nach | in | zu | auf
+A2 g Du ___ mehr Wasser trinken, das ist gesund. | solltest | sollte | darfst nicht | musstet
+A2 g Der Film war langweilig, ___ sind wir früh gegangen. | deshalb | weil | denn | obwohl
+A2 g Wem gehört das Buch? Es gehört ___. | ihm | ihn | er | sein
+A2 v Ich muss noch das Geschirr ___. | spülen | baden | duschen | kochen
+A2 v Es regnet. Nimm einen ___ mit! | Regenschirm | Kühlschrank | Teppich | Spiegel
+A2 v Mein Vater kocht sehr gern: Er arbeitet als ___. | Koch | Arzt | Maler | Pilot
+B1 g Er hat vergessen, die Tür ___. | abzuschließen | zu abschließen | abschließen | abgeschlossen
+B1 g Das ist die Stadt, in ___ ich geboren bin. | der | die | dem | den
+B1 g ___ ich in Berlin wohnte, fuhr ich nie Auto. | Als | Wenn | Wann | Ob
+B1 g An deiner Stelle ___ ich zum Arzt gehen. | würde | werde | wurde | wäre
+B1 g Die Rechnung muss bis Freitag bezahlt ___. | werden | geworden | worden | wird
+B1 g Ich erinnere mich gern ___ meine Schulzeit. | an | auf | über | für
+B1 v Kannst du mir bitte einen ___ tun? | Gefallen | Hilfe | Spaß | Dank
+B1 v Er ist mit seiner Arbeit sehr ___. | zufrieden | stolz | froh | nervös
+B1 v Sie hat sich in ihren Nachbarn ___. | verliebt | geliebt | verlobt | beliebt
+B1 v Ich habe keine ___, wo mein Schlüssel ist. | Ahnung | Meinung | Nachricht | Lust
+B2 g Er verhält sich, als ___ er der Chef. | wäre | ist | war | würde
+B2 g Das Buch, ___ Autor Schweizer ist, verkauft sich gut. | dessen | deren | dem | den
+B2 g Nach dem ___ des Briefes war sie still. | Lesen | lesen | gelesen | Leser
+B2 g Das Problem lässt sich leicht ___. | lösen | zu lösen | gelöst | lösbar
+B2 g Er behauptet, die Mail nie ___ zu haben. | bekommen | bekam | bekommt | zu bekommen
+B2 g Weder er ___ seine Frau sprechen Englisch. | noch | oder | und | auch
+B2 v Die Firma legt großen ___ auf Pünktlichkeit. | Wert | Preis | Sinn | Zweck
+B2 v Ich habe die Prüfung im ersten ___ bestanden. | Anlauf | Ablauf | Verlauf | Auslauf
+B2 v Bei der Diskussion ging es vor ___ um Geld. | allem | alles | allen | alle
+B2 v Er hat sich an das neue Klima ___. | gewöhnt | gewohnt | bewohnt | verwöhnt
+C1 g Er tat, ___ ihm geheißen. | wie | als | was für | so dass
+C1 g Angenommen, das ___ wahr, was dann? | wäre | gewesen | sein | seien
+C1 g Der Vertrag gilt ___ Widerruf. | bis auf | bis zu | ab von | auf zu
+C1 g Von der Hitze ___, legten sie eine Pause ein. | erschöpft | erschöpfend | erschöpfen | zu erschöpfen
+C1 v Das kommt für mich nicht in ___. | Frage | Antwort | Betrag | Rede
+C1 v Die Vorwürfe entbehren nicht einer gewissen ___. | Ironie | Iris | Inflation | Imitation
+C1 v Sie hat ihre Kritik klug in Lob ___. | verpackt | verpasst | verplant | verpatzt
+C1 v Man sollte die Risiken nicht ___. | unterschätzen | unterbrechen | unterlassen | untersagen
+C1 v Der Sänger wurde mit Applaus ___. | überschüttet | übergossen | überholt | überhört
+C1 v Er hat mir einen Strich durch die ___ gemacht. | Rechnung | Zeichnung | Schrift | Meinung
+C2 g Er mag noch so reich ___, glücklich ist er nicht. | sein | ist | wäre | gewesen
+C2 g Es ist nicht so, ___ hätte man uns nicht gewarnt. | als | dass | wie | ob
+C2 g So sehr er sich auch ___, es half nichts. | bemühte | bemühen | bemühend | zu bemühen
+C2 v Er hat die Rechnung ohne den ___ gemacht. | Wirt | Kellner | Gast | Koch
+C2 v Mit seiner Kritik hielt er nicht hinter dem ___. | Berg | Tal | Haus | Baum
+C2 v Die Behörde ließ sich nicht ins ___ jagen. | Bockshorn | Jagdhorn | Nashorn | Einhorn
+C2 v Der Kommentar war von beißendem ___. | Spott | Sport | Spalt | Spuk
+C2 v Sie ist mit allen ___ gewaschen. | Wassern | Seifen | Regen | Tüchern
+C2 v Seine Rede war so ___, dass niemand wusste, wofür er eigentlich stand. | nebulös | prägnant | unmissverständlich | bündig
+C2 v Das Projekt steht und ___ mit seiner Finanzierung. | fällt | geht | liegt | sinkt
+
+== reading
+# A1
+Das ist mein Zimmer. Es ist klein, aber schön. Hier sind ein Bett, ein Tisch und ein Stuhl. Der Stuhl ist rot. Am Fenster steht eine Blume.
+? Welche Farbe hat der Stuhl? | Rot | Blau | Grün | Weiß
+? Wo steht die Blume? | Am Fenster | Auf dem Bett | Unter dem Tisch | An der Tür
+# A1
+Café Sonne. Geöffnet von Dienstag bis Sonntag, 8 bis 18 Uhr. Montag Ruhetag. Heute: Apfelkuchen, 3 Euro. Kinder trinken am Mittwoch gratis Kakao.
+? Wann ist das Café geschlossen? | Am Montag | Am Sonntag | Am Dienstag | Am Mittwoch
+? Was kostet der Apfelkuchen? | 3 Euro | 8 Euro | 18 Euro | Nichts
+# A2
+Letztes Wochenende waren wir in den Bergen. Am Samstag hat es geschneit, deshalb sind wir im Hotel geblieben und haben Spiele gespielt. Am Sonntag war das Wetter toll, und wir sind vier Stunden gewandert. Mein Bruder hat seine Mütze verloren. Jetzt ist er erkältet!
+? Was haben sie am Samstag gemacht? | Gespielt | Gewandert | Ski gefahren | Geschlafen
+? Was ist dem Bruder passiert? | Er hat etwas verloren. | Er ist gefallen. | Er hat sich verlaufen. | Er ist im Hotel geblieben.
+# A2
+Verkaufe Kinderfahrrad, zwei Jahre alt, fast wie neu. Mein Sohn ist leider schon zu groß dafür. Die Farbe ist grün. Der Preis ist 60 Euro, ein Helm ist dabei. Sie müssen das Rad in Bonn abholen, ich kann es nicht schicken. Bitte nur am Abend anrufen.
+? Warum wird das Fahrrad verkauft? | Es ist zu klein für den Sohn. | Es ist kaputt. | Die Farbe ist hässlich. | Der Sohn mag keine Fahrräder.
+? Was muss der Käufer tun? | Nach Bonn kommen | Einen Helm kaufen | Am Morgen anrufen | Den Versand bezahlen
+# B1
+Meine Kollegin Eva bringt jeden Tag ihr Mittagessen von zu Hause mit. Früher habe ich darüber gelächelt und bin ins Restaurant gegangen. Dann habe ich einmal ausgerechnet, was mich das im Monat kostet, und bin erschrocken. Seitdem koche ich abends einfach die doppelte Menge. Ich spare fast zweihundert Euro, und das Beste ist: Eva und ich tauschen manchmal unsere Portionen.
+? Warum hat der Autor seine Gewohnheit geändert? | Wegen der Kosten | Wegen seiner Gesundheit | Weil das Restaurant geschlossen wurde | Weil Eva ihn darum bat
+? Was gefällt ihm besonders? | Das Essen mit Eva zu tauschen | Abends ins Restaurant zu gehen | Weniger zu essen | Allein zu kochen
+# B1
+In unserer Straße gibt es seit einem Jahr einen Bücherschrank. Jeder darf Bücher herausnehmen und andere hineinstellen. Am Anfang hatten manche Angst, dass der Schrank kaputt gemacht wird. Das ist nicht passiert. Das einzige Problem: Es kommen viel mehr Bücher hinein als heraus, und einige Leute bringen sogar alte Telefonbücher.
+? Welche Sorge gab es am Anfang? | Dass jemand den Schrank zerstört | Dass niemand Bücher bringt | Dass die Bücher zu teuer sind | Dass es zu laut wird
+? Was ist das wirkliche Problem? | Es werden zu viele Bücher gebracht. | Es werden zu viele Bücher gestohlen. | Es fehlen Telefonbücher. | Der Schrank ist zu groß.
+# B2
+Wer behauptet, mehrere Dinge gleichzeitig erledigen zu können, irrt sich meistens. Das Gehirn arbeitet nicht parallel, es springt nur sehr schnell hin und her, und jeder Sprung kostet Zeit. In Versuchen schnitten ausgerechnet jene Personen am schlechtesten ab, die sich selbst für besonders gute Multitasker hielten. Womöglich hatten sie sich schlicht nie lange genug konzentriert, um den Unterschied zu bemerken.
+? Was geschieht laut Text beim Multitasking? | Man wechselt ständig zwischen Aufgaben. | Man arbeitet doppelt so schnell. | Das Gehirn erholt sich. | Man konzentriert sich besser.
+? Wer hatte die schlechtesten Ergebnisse? | Menschen, die von ihrer Fähigkeit überzeugt waren | Menschen, die selten Multitasking betreiben | Ältere Menschen | Menschen, die an ihrer Fähigkeit zweifelten
+# B2
+Regionale Lebensmittel gelten als klimafreundlich, schließlich entfallen lange Transportwege. Das ist nicht falsch, aber der Transport macht oft nur einen kleinen Teil der Emissionen aus. Eine Tomate aus dem beheizten Gewächshaus nebenan kann im Winter schlechter abschneiden als eine aus dem sonnigen Süden. Entscheidend ist also weniger, woher etwas kommt, als was man isst und wann.
+? Warum kann eine regionale Tomate schlechter sein? | Ihr Anbau braucht im Winter viel Energie. | Sie wird weit transportiert. | Sie schmeckt weniger gut. | Sie ist teurer.
+? Welche Folgerung zieht der Text? | Man sollte saisonal denken. | Man sollte nur Regionales kaufen. | Der Transport ist das Hauptproblem. | Tomaten sind immer schädlich.
+# C1
+Der Smalltalk hat einen schlechten Ruf, vor allem bei Leuten, die ihn nicht beherrschen. Oberflächlich sei er, heißt es, als hätte je ein Mensch ein Haus durch die Wand betreten statt durch die Tür. Wer über das Wetter spricht, sagt nichts über das Wetter. Er teilt mit, dass er harmlos ist und Zeit hat. Darauf lässt sich aufbauen, und wenn nicht, war es immerhin freundlich.
+? Welche Funktion hat Smalltalk nach Ansicht des Autors? | Er eröffnet Beziehungen. | Er informiert über das Wetter. | Er verbirgt Unwissen. | Er verschwendet Zeit.
+? Was soll der Vergleich mit Wand und Tür zeigen? | Tiefe Gespräche brauchen einen Einstieg. | Häuser sind schlecht gebaut. | Fremde sollte man nicht einlassen. | Smalltalk ist ein Hindernis.
+# C1
+Seit jeder alles bewerten kann, vom Friseur bis zum Friedhof, ist das Mittelmaß ausgestorben. Es gibt nur noch fünf Sterne oder einen. Wer drei vergibt, gilt als Griesgram, dabei hieße »drei« schlicht: in Ordnung. Uns ist die Sprache für das Ordentliche abhandengekommen, für das Lokal, in dem man satt wird, ohne davon erzählen zu müssen. Dort sitze ich am liebsten.
+? Was bedauert der Autor? | Dass man Durchschnittliches nicht mehr würdigt | Dass es zu wenige Bewertungen gibt | Dass Friseure teuer sind | Dass Restaurants schlechter werden
+? Was schätzt er an seinem Lieblingslokal? | Seine Unauffälligkeit | Seine fünf Sterne | Seine Originalität | Seine berühmten Gäste
+# C2
+Dem Pünktlichen gehört die Leere der ersten zehn Minuten. Er kennt die Stühle, bevor sie besetzt, und die Gastgeber, bevor sie fertig sind. Man dankt es ihm mit einem Glas Wasser und schlecht verhohlener Panik. Dass gerade die Tugend, die den anderen Zeit ersparen soll, ihnen die letzte raubt, gehört zu jenen Ungerechtigkeiten, über die sich nur beklagen kann, wer selbst nie mit einem Handtuch um den Kopf die Tür geöffnet hat.
+? Worin besteht das Paradox? | Pünktlichkeit setzt die Gastgeber unter Druck. | Gastgeber sind immer unpünktlich. | Pünktliche Gäste sind durstig. | Zu spät kommen ist eine Tugend.
+? Auf wen spielt das »Handtuch um den Kopf« an? | Auf überraschte Gastgeber | Auf verspätete Gäste | Auf Friseure | Auf kranke Menschen
+# C2
+Man wirft der Fußnote vor, sie unterbreche. Dabei ist sie der einzige Ort, an dem der Gelehrte aus der Haltung fällt. Oben, im Text, herrscht Strenge; unten, im Souterrain, wird getratscht, gestichelt, gelegentlich sogar geliebt. Wer wissen will, was ein Autor von seinem Kollegen hält, überspringe getrost die Würdigung auf Seite zwölf und steige hinab zur Anmerkung 47, wo es heißt, dieser habe die Quelle »offenbar nicht einsehen können«.
+? Was findet man laut Text in Fußnoten? | Die wahren Gefühle der Gelehrten | Nur trockene Quellenangaben | Entschuldigungen | Fehler des Verlags
+? Was bedeutet »offenbar nicht einsehen können« hier? | Ein höflich verpackter Vorwurf | Ein aufrichtiges Bedauern | Ein Lob der Quelle | Ein Hinweis auf ein verlorenes Buch
+
+== listening
+# A1
+Hallo, ich bin Lisa. Ich bin achtzehn Jahre alt. Ich wohne in Köln und gehe noch zur Schule. Ich spiele gern Gitarre.
+? Wie alt ist Lisa? | Achtzehn | Acht | Achtzig | Sechzehn
+? Was macht sie gern? | Musik | Sport | Kochen | Lesen
+# A1
+Der Bus zum Museum ist die Nummer fünf. Er fährt um halb elf. Die Fahrkarte kostet zwei Euro. Sie können im Bus bezahlen.
+? Wohin fährt die Nummer fünf? | Zum Museum | Zum Bahnhof | Zur Schule | Zum Markt
+? Wann fährt der Bus? | Um 10:30 Uhr | Um 11:30 Uhr | Um 11 Uhr | Um 5 Uhr
+# A2
+Guten Tag, hier ist die Buchhandlung Meyer. Ihr Buch ist heute angekommen. Sie können es ab morgen abholen, wir haben bis neunzehn Uhr geöffnet. Bitte bringen Sie Ihre Bestellnummer mit. Bezahlen können Sie auch mit Karte. Auf Wiederhören!
+? Warum ruft die Buchhandlung an? | Das Buch ist da. | Das Buch ist ausverkauft. | Der Kunde hat nicht bezahlt. | Das Geschäft schließt.
+? Was soll der Kunde mitbringen? | Eine Nummer | Bargeld | Das alte Buch | Einen Ausweis
+# A2
+Heute zeige ich euch meine Lieblingssuppe. Ihr braucht nur Kartoffeln, Karotten und eine Zwiebel. Alles klein schneiden, zwanzig Minuten kochen, fertig! Meine Kinder essen eigentlich kein Gemüse, aber diese Suppe lieben sie. Wichtig ist: das Salz erst am Ende dazugeben.
+? Wie lange muss die Suppe kochen? | 20 Minuten | 12 Minuten | 2 Stunden | 10 Minuten
+? Was sagt die Person über ihre Kinder? | Sie mögen diese Suppe. | Sie kochen gern. | Sie essen viel Gemüse. | Sie mögen kein Salz.
+# B1
+Eigentlich wollte ich nur Italienisch lernen, weil ich dort Urlaub machen wollte. Im Kurs habe ich dann Markus kennengelernt. Aus dem Urlaub ist nichts geworden, der Flug wurde gestrichen. Aber wir haben zusammen weitergelernt, und nächstes Jahr heiraten wir. In Italien waren wir übrigens immer noch nicht.
+? Warum fiel der Urlaub aus? | Der Flug fand nicht statt. | Sie hatte kein Geld. | Markus war krank. | Der Kurs dauerte zu lange.
+? Was plant das Paar? | Eine Hochzeit | Einen Umzug nach Italien | Einen neuen Kurs | Einen Flug
+# B1
+Liebe Mieterinnen und Mieter, am Mittwoch gibt es zwischen neun und zwölf Uhr kein warmes Wasser, weil die Heizung repariert wird. Kaltes Wasser läuft ganz normal. Falls es länger dauert, hängen wir einen Zettel an die Haustür. Wer kleine Kinder hat und Hilfe braucht, kann sich beim Hausmeister melden.
+? Was funktioniert am Mittwochvormittag nicht? | Das warme Wasser | Der Strom | Der Aufzug | Das kalte Wasser
+? Wo steht es, wenn die Arbeiten länger dauern? | An der Haustür | Im Internet | In der Zeitung | Beim Bäcker
+# B2
+Alle sprechen davon, dass man im Alter weiser wird. Ich bin zweiundsiebzig und kann das nicht bestätigen. Was sich geändert hat, ist etwas anderes: Es ist mir inzwischen ziemlich egal, was andere über mich denken. Früher hätte ich vor einem Interview wie diesem drei Nächte nicht geschlafen. Vielleicht hält man das von außen für Weisheit. Von innen fühlt es sich eher wie Bequemlichkeit an.
+? Was hat sich bei der Person verändert? | Sie macht sich weniger Sorgen um die Meinung anderer. | Sie ist klüger geworden. | Sie schläft schlechter. | Sie gibt keine Interviews mehr.
+? Wie erklärt sie den Eindruck von Weisheit? | Als Irrtum der anderen | Als Ergebnis von Bildung | Als Geschenk des Alters | Als Folge von Krankheit
+# B2
+Der neue Radweg wird ja überall gefeiert. Ich fahre ihn jeden Tag, und die ersten zwei Kilometer sind wirklich ein Traum. Dann aber endet er mitten auf der Kreuzung, ohne Schild, ohne alles, und man steht zwischen den Lastwagen. Auf dem Plan der Stadt ist das eine »temporäre Lücke«. Die temporäre Lücke hat letzte Woche ihren dritten Geburtstag gefeiert.
+? Was kritisiert der Sprecher? | Der Weg ist nicht zu Ende gebaut. | Der Weg ist zu schmal. | Es gibt zu viele Radfahrer. | Der Plan ist zu teuer.
+? Wie meint er den Satz mit dem Geburtstag? | Ironisch: Die Lücke besteht schon viel zu lange. | Wörtlich: Es gab ein Fest. | Lobend: Die Stadt arbeitet schnell. | Entschuldigend: Er hat sich geirrt.
+# C1
+Als Lektorin streiche ich vor allem Adjektive. Die Autoren leiden, als nähme ich ihnen die Kinder weg. Dabei ist ein Adjektiv meistens ein Eingeständnis: Das Hauptwort hat nicht gereicht. Wenn im Text steht, der Abend sei »unvergesslich« gewesen, dann weiß ich, dass der Autor ihn vergessen hat. Sonst hätte er mir nämlich erzählt, was es zu essen gab.
+? Was hält die Lektorin von vielen Adjektiven? | Sie verraten eine Schwäche des Textes. | Sie machen Texte unvergesslich. | Sie sind für Kinder geeignet. | Sie sollten am Satzende stehen.
+? Was verlangt sie stattdessen? | Konkrete Einzelheiten | Kürzere Abende | Mehr Gefühle | Längere Sätze
+# C1
+In der Medizin gilt seit einiger Zeit das Ideal der geteilten Entscheidung. Arzt und Patient, auf Augenhöhe. Ich unterstütze das. Nur habe ich, als ich selbst im Krankenhaus lag, etwas gemerkt: Ich wollte gar nicht entscheiden. Ich wollte, dass jemand, der sich auskennt, meine Hand nimmt und sagt: So machen wir das. Auch das müsste eine Wahl sein dürfen.
+? Welche Erfahrung machte der Arzt als Patient? | Er wollte die Entscheidung abgeben. | Er wurde schlecht behandelt. | Er wollte alles selbst bestimmen. | Er verstand die Diagnose nicht.
+? Was fordert er am Ende? | Patienten sollen auch wählen dürfen, nicht zu entscheiden. | Ärzte sollen immer allein entscheiden. | Das Ideal soll abgeschafft werden. | Krankenhäuser sollen mehr Personal haben.
+# C2
+Man hat mich gebeten, kurz zu sprechen, und ich gedenke, dem mit jener Ausführlichkeit nachzukommen, die das Thema Kürze seit jeher auszeichnet. Seien Sie unbesorgt. Ich habe nur drei Gedanken mitgebracht, von denen der erste entbehrlich, der zweite geliehen und der dritte der ist, den Sie nachher am Büfett als Ihren eigenen ausgeben werden. Beginnen wir, der Ordnung halber, mit dem entbehrlichen.
+? Wie präsentiert sich der Redner? | Selbstironisch | Belehrend | Verunsichert | Gekränkt
+? Was sagt er über den dritten Gedanken? | Er ist so gut, dass man ihn übernehmen wird. | Er stammt vom Büfett. | Er ist überflüssig. | Er wurde gestohlen.
+# C2
+Neuerdings soll alles »auf Augenhöhe« geschehen: die Erziehung, die Kundenberatung, demnächst vermutlich der Zahnarztbesuch. Ich gestehe eine gewisse Skepsis. Wer sich eigens hinunterbeugen muss, um auf Augenhöhe zu gelangen, hat das Gefälle ja nicht beseitigt, er hat es nur bequemer möbliert. Mir sind jene lieber, die stehen bleiben und zugeben, dass sie größer sind. Dann weiß ich wenigstens, wann ich auf den Stuhl steigen muss.
+? Was kritisiert die Sprecherin an der »Augenhöhe«? | Sie verschleiert bestehende Machtunterschiede. | Sie ist für Kinder ungeeignet. | Sie wird zu selten verlangt. | Sie verlängert den Zahnarztbesuch.
+? Was schätzt sie? | Offenheit über Ungleichheit | Höfliches Hinunterbeugen | Bequeme Möbel | Größere Menschen im Allgemeinen

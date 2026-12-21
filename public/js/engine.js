@@ -81,13 +81,19 @@
     return list.length ? list[0].it : null;
   }
 
-  function result(answers, lang) {
+  /* asked = questions in the whole test. If time ran out before the end, the
+   * level comes from the questions that were answered, minus up to half a level
+   * (LATE) in proportion to what was left: working in time is part of the skill. */
+  const LATE = 0.5;
+  function result(answers, lang, asked) {
     const names = levels(lang);
     const p = posterior(answers);
-    const x = estimate(answers);
+    const left = asked ? Math.max(0, asked - answers.length) / asked : 0;
+    const late = LATE * left;
+    const x = estimate(answers) - late;
     const idx = levelIndex(x, lang);
     const mass = names.map(() => 0);
-    GRID.forEach((g, i) => { mass[levelIndex(g, lang)] += p[i]; });
+    GRID.forEach((g, i) => { mass[levelIndex(g - late, lang)] += p[i]; });
     const near = mass[idx] + Math.max(mass[idx - 1] || 0, mass[idx + 1] || 0);
 
     // Per-skill estimates lean on the overall one, because each has few questions.
@@ -100,7 +106,8 @@
     }
     return {
       x, index: idx, level: names[idx], names, mass, skills,
-      confidence: near > 0.85 ? 'high' : near > 0.65 ? 'medium' : 'low',
+      asked: asked || answers.length,
+      confidence: left > 0.5 ? 'low' : near > 0.85 && left < 0.2 ? 'high' : near > 0.65 ? 'medium' : 'low',
       starter: x < 0,
       answered: answers.length,
       correct: answers.filter(a => a.ok).length

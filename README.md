@@ -27,14 +27,29 @@ private GitHub repo: no build command, output directory `public`.
    one an easier question (`public/js/engine.js`).
 2. After every answer it recalculates how likely each level is, allowing for
    lucky guesses (4 choices = 25%).
-3. Everyone answers 40 questions: 24 grammar/vocabulary (12 min), 4 texts with
-   2 questions each (10 min), 4 recordings with 2 questions each (8 min).
+3. There are two tests, with a time limit per part and no pause:
 
-`node tools/simulate.mjs` sends simulated students through the real test. They
-get the exact level about 69% of the time with 12 levels and 85% with 6, and
-practically always land within one step.
+| | Quick | Full |
+|---|---|---|
+| Grammar and vocabulary | 24 questions, 12 min | 60 questions, 35 min |
+| Reading | 8 questions, 10 min | 20 questions, 30 min |
+| Listening | 8 questions, 8 min | 20 questions, 25 min |
+| Total | 40 questions, 30 min | 100 questions, 1 h 30 |
 
-**These figures assume each question is as hard as its label.** The questions
+If time runs out, the level comes from the answers given, lowered by up to half
+a level in proportion to the questions left. Fewer than 5 answers give no level.
+
+`node tools/simulate.mjs` sends simulated students through the real test:
+
+| Exact level found | Quick | Full |
+|---|---|---|
+| English, French (12 levels) | 64 to 73% | 76 to 82% |
+| Spanish, German (6 levels) | 83 to 87% | 88 to 92% |
+
+At least 99% land within one step. The lower figures allow for questions that are about
+half a level harder or easier than their label.
+
+**These are simulations, not real students.** The questions
 have not been tried on real students yet. Compare the first results with a
 teacher's opinion and move any question that turns out too easy or too hard.
 Speaking and writing are not tested.
@@ -67,10 +82,11 @@ catches ordinary editing; it is not cryptographic proof.
 - Texts of the site: `public/js/i18n.js`
 - Questions: `bank/*.txt` (the first choice is the right one; the site shuffles
   them), then `node tools/build.mjs`
-- Recordings, after changing a listening text: `node tools/voices.mjs`
+- Recordings, after changing a listening text: delete its MP3 in `public/audio/`,
+  then `node tools/voices.mjs <piper> <voices folder>`
 
 ## Credits
 
 Voices made with [Piper](https://github.com/rhasspy/piper): Alba (CC BY 4.0),
 LJSpeech (public domain), SIWIS (CC BY 4.0), davefx (CC0), Thorsten (CC0).
-Font: Cairo (SIL Open Font License).
+Font: Alexandria (SIL Open Font License).

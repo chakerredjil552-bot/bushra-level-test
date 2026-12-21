@@ -1,9 +1,22 @@
 (function () {
   'use strict';
-  const C = window.BSCONFIG, E = window.BSEngine, G = window.BSGuard, S = window.BSScene;
+  const C = window.BSCONFIG, E = window.BSEngine, G = window.BSGuard, S = window.BSScene, ICON = window.BSICONS;
   const HELLO = { en: 'Hello', fr: 'Bonjour', es: '¡Hola!', de: 'Hallo' };
+  const BIG = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const $ = (s, r) => (r || document).querySelector(s);
-  const app = $('#app'), top = $('#top'), foot = $('#foot'), coverEl = $('#cover');
+  const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
+  const app = $('#app'), top = $('#top'), rail = $('#rail'), foot = $('#foot'), coverEl = $('#cover');
+
+  // Shown during the whole test, always in Arabic.
+  const HONEST = [
+    'لا تغشّ. هذا الاختبار ليعطيك مستواك الحقيقي.',
+    'كن صادقًا مع نفسك، فالنتيجة لك أنت.',
+    'الغش يعطيك رقمًا، والصدق يعطيك مستواك.',
+    'لا تعرف الجواب؟ اضغط «لا أعرف» وواصل.',
+    'إذا غششت ستدخل فوجًا أصعب من مستواك.',
+    'لا قاموس ولا ترجمة. اعتمد على نفسك.',
+    'خذ نفسًا وركّز. أنت تقيس نفسك، لا غيرك.'
+  ];
 
   // ---------- small helpers ----------
   const store = {
@@ -13,40 +26,49 @@
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fill = (s, o) => s.replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0;[a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const say = t => { $('#live').textContent = t; };
+  const say = s => { $('#live').textContent = s; };
+  const icon = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
+  const count = plan => plan.reduce((a, s) => a + s.steps * (s.id === 'use' ? 1 : 2), 0);
 
   let ui = store.get('ui', null);
   if (!window.BSI18N[ui]) { const n = (navigator.language || 'ar').slice(0, 2); ui = window.BSI18N[n] ? n : 'ar'; }
   let T = window.BSI18N[ui];
   const t = (k, o) => o ? fill(T[k], o) : T[k];
 
-  const ICON = {
-    wa: '<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.8 1.6c.1.3 0 .5-.1.7l-.6.7c.6 1.300 1.600 2.300 2.900 2.900l.7-.6c.2-.2.500-.2.700-.1l1.600.8c.4.2.4.700.1 1-.600.800-1.500 1.200-2.500 1-2.800-.600-5-2.800-5.600-5.600-.2-1 .2-1.900 1-2.500Z" fill="currentColor"/>',
-    ig: '<rect x="3.500" y="3.500" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="16.800" cy="7.200" r="1.200" fill="currentColor"/>',
-    fb: '<path d="M12 3.500c-4.900 0-8.700 3.500-8.700 8 0 2.500 1.100 4.700 3 6.100V21l2.900-1.600c.9.200 1.800.400 2.800.400 4.900 0 8.700-3.600 8.700-8.100s-3.800-8.200-8.700-8.200Z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="m7 13.800 3.700-3.900 2.700 2.100 3.500-2.100-3.700 3.900-2.700-2.100Z" fill="currentColor"/>',
-    call: '<path d="M6 3.500h3l1.600 4-2 1.500a11 11 0 0 0 5.400 5.400l1.500-2 4 1.600v3c0 1.100-.9 2-2 2A14.500 14.500 0 0 1 4 5.500c0-1.100.9-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/>',
-    pin: '<path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="9.500" r="2.500" fill="currentColor"/>',
-    play: '<path d="M8 5v14l11-7Z" fill="currentColor"/>',
-    snd: '<path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500Z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.500 6.500a7.500 7.500 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/>',
-    clock: '<circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="1.800"/><path d="M12 7v5l3.500 2" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/>'
-  };
-  const icon = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
-
-  // ---------- screens ----------
-  let redraw = null, killScene = null, exam = null;
+  // ---------- frame: header, side buttons, footer ----------
+  let redraw = null, kill = [], exam = null, view = 'home';
   function show(html, cls, again) {
-    if (killScene) { killScene(); killScene = null; }
+    kill.forEach(f => f()); kill = [];
     redraw = again || null;
     document.body.className = cls || '';
     app.innerHTML = html;
-    window.scrollTo(0, 0);
+    scrollTo({ top: 0, behavior: 'instant' });
+    kill.push(S.reveal(app));
   }
-
+  const theme = () => document.documentElement.dataset.theme;
+  function paintTheme() {
+    const dark = theme() === 'dark';
+    $('meta[name=theme-color]').content = dark ? '#071521' : '#d5ecf3';
+    $$('[data-theme-btn]').forEach(b => { b.innerHTML = icon(dark ? 'sun' : 'moon'); b.setAttribute('aria-label', t(dark ? 'toLight' : 'toDark')); b.title = t(dark ? 'toLight' : 'toDark'); });
+  }
+  const NAV = [['home', 'home', 'navHome'], ['test', 'test', 'navTest'], ['levels', 'levels', 'navLevels'], ['how', 'how', 'navHow'], ['results', 'results', 'navResults'], ['contact', 'chat', 'navContact']];
+  function mark(id) { $$('[data-nav]').forEach(b => b.setAttribute('aria-current', b.dataset.nav === id)); }
+  function go(id) {
+    if (id === 'results') return history_();
+    const jump = () => { const el = id === 'home' ? document.body : id === 'contact' ? foot : $('#' + id); el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+    if (id !== 'contact' && view !== 'home') { home(); requestAnimationFrame(jump); } else jump();
+  }
   function chrome() {
     document.documentElement.lang = ui; document.documentElement.dir = T.dir;
-    top.innerHTML = `<a class="brand" href="./"><img src="img/logo-320.png" alt="" width="52" height="52"><span>${T.schoolName}</span></a>
-      <div class="ui" role="group" aria-label="Language">${['ar', 'fr', 'en'].map(l => `<button type="button" data-ui="${l}" aria-pressed="${l === ui}">${{ ar: 'ع', fr: 'FR', en: 'EN' }[l]}</button>`).join('')}</div>`;
-    top.querySelectorAll('[data-ui]').forEach(b => b.onclick = () => { ui = b.dataset.ui; T = window.BSI18N[ui]; store.set('ui', ui); chrome(); if (redraw) redraw(); });
+    const tools = `<button type="button" class="round" data-theme-btn></button><div class="ui" role="group" aria-label="Language">${['ar', 'fr', 'en'].map(l => `<button type="button" data-ui="${l}" lang="${l}" aria-pressed="${l === ui}">${{ ar: 'ع', fr: 'FR', en: 'EN' }[l]}</button>`).join('')}</div>`;
+    top.innerHTML = `<button type="button" class="brand"><img src="img/logo-320.png" alt="" width="46" height="46"><span>${T.schoolName}</span></button><div class="tools">${tools}</div>`;
+    rail.setAttribute('aria-label', T.schoolName);
+    rail.innerHTML = NAV.map(([id, ic, k]) => `<button type="button" data-nav="${id}">${icon(ic)}<span>${t(k)}</span></button>`).join('');
+    $('.brand').onclick = () => go('home');
+    $$('[data-nav]').forEach(b => b.onclick = () => go(b.dataset.nav));
+    $$('[data-ui]').forEach(b => b.onclick = () => { ui = b.dataset.ui; T = window.BSI18N[ui]; store.set('ui', ui); chrome(); if (redraw) redraw(); });
+    $$('[data-theme-btn]').forEach(b => b.onclick = () => { const n = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = n; try { localStorage.setItem('bs_theme', n); } catch (e) {} paintTheme(); });
+    paintTheme(); mark(view);
     foot.innerHTML = `<h2>${t('find')}</h2><nav>
       <a href="${C.map}" target="_blank" rel="noopener">${icon('pin')}<span>${t('city')}</span></a>
       <a href="tel:${C.phone}">${icon('call')}<bdi dir="ltr">${C.phoneLabel}</bdi></a>
@@ -56,51 +78,67 @@
       <a href="${C.site}" target="_blank" rel="noopener"><span>${t('website')}</span></a></nav>`;
   }
 
+  // ---------- home ----------
   function home() {
-    const last = store.get('results', [])[0];
-    const secs = C.sections.map(s => `<li><b>${t(s.id)}</b><span>${t(s.id + 'Info', { n: s.steps, m: s.minutes })}</span></li>`).join('');
-    show(`<section class="hero">
-        <div class="hero-text">
-          <h1>${t('title')}</h1><p class="lead">${t('lead')}</p>
-          <h2 id="pick">${t('choose')}</h2>
-          <div class="langs">${['en', 'fr', 'es', 'de'].map(l => `<button type="button" class="lang ${l}" data-lang="${l}"><span class="hello" lang="${l}" dir="ltr">${HELLO[l]}</span><span class="lname">${T.langs[l]}</span><small>${E.SPLIT[l] ? t('steps', { n: 12 }) : t('stepsSix')}</small></button>`).join('')}</div>
-          ${last ? `<p class="last">${t('last')}: <b>${T.langs[last.lang]} <bdi>${last.level}</bdi></b></p>` : ''}
-        </div>
-        <div class="hero-scene" id="scene"></div>
-      </section>
-      <section class="how"><h2>${t('partsTitle')}</h2><ol>${secs}</ol><p>${t('adapt')}</p></section>`, 'home', home);
-    killScene = S.home($('#scene'), 'A1, A2, B1, B2, C1, C2');
-    app.querySelectorAll('[data-lang]').forEach(b => b.onclick = () => rules(b.dataset.lang));
+    view = 'home';
+    show(`<section class="hero"><div id="land"></div>
+        <div class="hero-text"><h1>${t('title')}</h1><p>${t('lead')}</p><button type="button" class="btn main" id="cta">${t('start')}</button></div>
+        <p class="peak">${t('peak')}</p></section>
+      <section class="pick" id="test"><h2 class="rv">${t('choose')}</h2>
+        <div class="langs">${['en', 'fr', 'es', 'de'].map((l, i) => `<button type="button" class="lang rv ${l}" data-lang="${l}" style="--d:${i}"><span class="hello" lang="${l}" dir="ltr">${HELLO[l]}</span><span class="lname">${T.langs[l]}</span><span class="range" dir="ltr">${E.SPLIT[l] ? 'A1.1 → C2.2' : 'A1 → C2'}</span>${S.ridge(3 + i * 5)}</button>`).join('')}</div></section>
+      <section class="stage" id="levels"><div class="pin"><div class="wash"></div>
+        <div class="stage-text"><h2>${t('climb')}</h2><p class="hint">${t('climbLead')}</p><div class="cards">${BIG.map((b, i) => `<article data-l="${i}"><b dir="ltr">${b}</b><p>${T.can[b]}</p></article>`).join('')}</div></div>
+        <div class="mount" id="mount"></div></div></section>
+      <section class="how" id="how"><h2 class="rv">${t('how')}</h2>
+        <div class="facts">${[1, 2, 3, 4].map(n => `<div class="fact rv" style="--d:${n % 2}"><h3>${t('how' + n)}</h3><p>${t(`how${n}t`)}</p></div>`).join('')}</div>
+        <div class="two">${['fast', 'full'].map((m, i) => `<div class="rv" style="--d:${i}"><h3>${t(m)}</h3><p class="big">${t(m + 'Info')}</p><p>${t(m + 'Why')}</p></div>`).join('')}</div></section>`, 'home', home);
+    const cards = $$('.cards article');
+    kill.push(S.motion({
+      layers: S.hero($('#land'), t('peak')), heroText: $('.hero-text'), stage: $('#levels'),
+      climber: S.climb($('#mount'), BIG, 'A1 → C2'), onLevel: i => cards.forEach((c, k) => { c.classList.toggle('on', k === i); c.classList.toggle('gone', k < i); })
+    }));
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) mark(e.target.id || 'home'); }), { rootMargin: '-45% 0px -50% 0px' });
+    $$('main > section').concat(foot).forEach(s => io.observe(s)); foot.dataset.id = 'contact';
+    kill.push(() => io.disconnect());
+    $('#cta').onclick = () => go('test');
+    $$('[data-lang]').forEach(b => b.onclick = () => setup(b.dataset.lang));
+    mark('home');
   }
 
-  function rules(lang, typed) {
-    show(`<section class="sheet rules ${lang}">
-        <button type="button" class="link" id="back">${t('back')}</button>
-        <p class="tag"><span lang="${lang}" dir="ltr">${HELLO[lang]}</span> ${T.langs[lang]}</p>
-        <h1>${t('rulesTitle')}</h1>
-        <ul>${T.rules.map(r => `<li>${r}</li>`).join('')}</ul>
+  // ---------- before the test ----------
+  function setup(lang, typed, mode) {
+    view = 'test'; mode = mode || 'fast';
+    show(`<section class="setup ${lang}">
+        <div class="setup-side"><button type="button" class="link" id="back">${t('back')}</button>
+          <p class="hello" lang="${lang}" dir="ltr">${HELLO[lang]}</p><p class="lname">${T.langs[lang]}</p>
+          <h2>${t('rulesTitle')}</h2><ol>${T.rules.map(r => `<li>${r}</li>`).join('')}</ol>${S.ridge(8)}</div>
         <form id="f" novalidate>
-          <label for="name">${t('nameLabel')}</label>
+          <p class="honest" lang="ar" dir="rtl">${HONEST[0]}</p>
+          <fieldset><legend>${t('mode')}</legend>${['fast', 'full'].map(m => `<label class="mode"><input type="radio" name="mode" value="${m}" ${m === mode ? 'checked' : ''}><span><b>${t(m)}</b><span class="info">${t(m + 'Info')}</span><small>${t(m === 'full' ? 'fullWhy' : 'fastWhy')}</small></span></label>`).join('')}</fieldset>
+          <p class="fine" id="hour" ${mode === 'full' ? '' : 'hidden'}>${t('hour')}</p>
+          <label for="name" class="lb">${t('nameLabel')}</label>
           <input id="name" maxlength="30" autocomplete="given-name" placeholder="${esc(t('namePh'))}" value="${esc(typed !== undefined ? typed : store.get('name', ''))}" aria-describedby="nn ne">
           <p class="err" id="ne" role="alert"></p><p class="fine" id="nn">${t('nameNote')}</p>
-          <div class="row"><button type="submit" class="btn gold" id="go">${t('go')}</button><button type="button" class="btn ghost" id="snd">${icon('snd')}${t('sound')}</button></div>
-        </form></section>`, 'plain', () => rules(lang, $('#name').value));
-    $('#back').onclick = home;
+          <div class="row"><button type="submit" class="btn main" id="go">${t('go')}</button><button type="button" class="btn" id="snd">${icon('snd')}${t('sound')}</button></div>
+        </form></section>`, 'plain', () => setup(lang, $('#name').value, $('[name=mode]:checked').value));
+    mark('test');
+    $('#back').onclick = () => go('test');
     $('#snd').onclick = chime;
+    $$('[name=mode]').forEach(r => r.onchange = () => { $('#hour').hidden = r.value !== 'full'; });
     $('#f').onsubmit = async ev => {
       ev.preventDefault();
-      const name = $('#name').value.replace(/\s+/g, ' ').trim();
+      const name = $('#name').value.replace(/\s+/g, ' ').trim(), m = $('[name=mode]:checked').value;
       if (!name) { $('#ne').textContent = t('nameErr'); $('#name').focus(); return; }
       store.set('name', name);
-      const go = $('#go'); go.disabled = true; go.textContent = t('loading');
+      const b = $('#go'); b.disabled = true; b.textContent = t('loading');
       // Full screen must be requested straight from the click, so the bank loads alongside.
-      const load = loadBank(lang).then(b => b, () => null);
+      const load = loadBank(lang).then(x => x, () => null);
       document.activeElement.blur();
       const ok = await G.start({ onEnd: ended, onCover, onUncover });
       const bank = await load;
       if (!ok) return;
-      if (!bank) { G.stop(); rules(lang, name); $('#ne').textContent = t('loadErr'); return; }
-      begin(lang, name, bank);
+      if (!bank) { G.stop(); setup(lang, name, m); $('#ne').textContent = t('loadErr'); return; }
+      begin(lang, name, bank, m);
     };
   }
 
@@ -110,7 +148,6 @@
     setTimeout(() => a.close(), 1500);
   }
 
-  // ---------- question bank ----------
   function loadBank(lang) {
     const open = () => {
       const K = 'bushra-khenchela-40', raw = atob(window.BSBANK[lang]), d = new Uint8Array(raw.length);
@@ -126,67 +163,75 @@
   }
 
   // ---------- the test ----------
-  function begin(lang, name, bank) {
-    exam = { lang, name, bank, answers: [], used: new Set(), seen: new Set(store.get('seen_' + lang, [])), sec: -1, step: 0, left: 0, tick: null, times: [], audio: null };
+  function begin(lang, name, bank, mode) {
+    const plan = C.modes[mode];
+    exam = { lang, name, bank, mode, plan, asked: count(plan), answers: [], used: new Set(), seen: new Set(store.get('seen_' + lang, [])), sec: -1, step: 0, left: 0, tick: null, times: [], audio: null, tip: 0 };
     watermark(name);
+    show(`<section class="ex ${lang}"><aside>
+        <p class="ex-lang"><b>${T.langs[lang]}</b><span>${t(mode)}</span></p>
+        <div class="clock">${icon('clock')}<bdi id="clock"></bdi></div>
+        <ol class="parts">${plan.map(s => `<li data-s="${s.id}"><span>${t(s.id)}</span><i><b></b></i></li>`).join('')}</ol>
+        <p class="num"><bdi id="num"></bdi></p>
+        <button type="button" class="link" id="quit">${t('quit')}</button></aside>
+      <div class="ex-main"><p class="honest" id="tip" lang="ar" dir="rtl"></p><div id="q"></div></div></section>`, 'exam');
+    $('#quit').onclick = askQuit;
     nextSection();
   }
-  const total = C.sections.reduce((a, s) => a + s.steps, 0);
-  const doneSteps = () => C.sections.slice(0, exam.sec).reduce((a, s) => a + s.steps, 0) + exam.step;
+  function tip() { const p = $('#tip'); p.textContent = HONEST[exam.tip++ % HONEST.length]; p.classList.remove('swap'); void p.offsetWidth; p.classList.add('swap'); }
 
-  function nextSection(note) {
-    stopClock(); stopAudio();
+  function nextSection(late) {
+    stopClock(); stopAudio(); exam.key = null;
     exam.sec++; exam.step = 0;
-    const s = C.sections[exam.sec];
+    const s = exam.plan[exam.sec];
     if (!s) return finish();
     exam.left = s.minutes * 60;
-    const key = s.id[0].toUpperCase() + s.id.slice(1);
-    show(`<section class="intro">
-        ${note ? `<p class="note">${note}</p>` : ''}
-        <p class="part">${t('section', { a: exam.sec + 1, b: C.sections.length })}</p>
-        <h1>${t(s.id)}</h1><p class="lead">${t('intro' + key)}</p>
-        <p class="time">${icon('clock')} ${t(s.id + 'Info', { n: s.steps, m: s.minutes })}</p>
-        <button type="button" class="btn gold" id="go">${t('begin')}</button>
-        <p class="fine">${t('paused')}</p></section>`, 'dark');
-    $('#go').onclick = () => {
-      show(`<section class="exam">
-          <div class="bar"><div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i><svg viewBox="-26 -22 60 44" aria-hidden="true"><path d="M30 0-24-20-12 0Z" fill="#fff"/><path d="M30 0-24 20-12 0Z" fill="#d9ccf5"/></svg></div>
-          <div class="clock">${icon('clock')}<bdi id="clock"></bdi></div><button type="button" class="link" id="quit">${t('quit')}</button></div>
-          <div id="q"></div></section>`, 'dark');
-      $('#quit').onclick = askQuit;
-      drawClock(); startClock(); nextStep();
-    };
+    drawClock(); drawProgress(); tip();
+    const key = s.id[0].toUpperCase() + s.id.slice(1), run = exam;
+    $('#q').innerHTML = `<div class="intro"><p class="part">${t('section', { a: exam.sec + 1, b: exam.plan.length })}</p><h1>${t(s.id)}</h1>
+        ${late ? `<p class="late">${t('timeUp')}</p>` : ''}
+        <p>${t('intro' + key)}</p><p class="fine">${t(s.id + 'Info', { n: s.steps, m: s.minutes })}</p>
+        <button type="button" class="btn main" id="go">${t('begin')}</button><p class="fine" id="auto"></p></div>`;
+    // No pause between sections: the next one starts by itself.
+    let n = C.breakSeconds, timer;
+    const startNow = () => { clearInterval(timer); if (exam !== run) return; startClock(); nextStep(); };
+    const draw = () => { $('#auto').textContent = t('autoIn', { n }); };
+    draw();
+    timer = exam.tick = setInterval(() => { if (exam !== run) return clearInterval(timer); if (--n <= 0) startNow(); else draw(); }, 1000);
+    $('#go').onclick = startNow;
+    scrollTo(0, 0);
   }
 
-  function startClock() { let last = Date.now(); exam.tick = setInterval(() => { const now = Date.now(); exam.left -= (now - last) / 1000; last = now; drawClock(); if (exam.left <= 0) nextSection(t('timeUp')); }, 250); }
+  function startClock() { let last = Date.now(); stopClock(); exam.tick = setInterval(() => { const now = Date.now(); exam.left -= (now - last) / 1000; last = now; drawClock(); if (exam.left <= 0) nextSection(true); }, 250); }
   function stopClock() { if (exam) { clearInterval(exam.tick); exam.tick = null; } }
   function drawClock() {
-    const c = $('#clock'); if (!c) return;
-    const s = Math.max(0, Math.ceil(exam.left));
-    c.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`;
-    c.parentNode.classList.toggle('low', s <= 60);
+    const s = Math.max(0, Math.ceil(exam.left)), txt = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`, c = $('#clock');
+    if (c.textContent !== txt) { c.textContent = txt; c.parentNode.classList.toggle('low', s <= 60); }
   }
-  function drawProgress() { const p = doneSteps() / total * 100, k = $('.track'); k.style.setProperty('--p', p + '%'); k.setAttribute('aria-valuenow', Math.round(p)); }
+  function drawProgress() {
+    $$('.parts li').forEach((li, i) => { li.classList.toggle('now', i === exam.sec); li.classList.toggle('done', i < exam.sec); $('b', li).style.transform = `scaleX(${i < exam.sec ? 1 : i > exam.sec ? 0 : exam.step / exam.plan[i].steps})`; });
+    $('#num').textContent = `${exam.answers.length} / ${exam.asked}`;
+  }
 
   function nextStep() {
-    const s = C.sections[exam.sec];
+    const s = exam.plan[exam.sec];
     if (exam.step >= s.steps) return nextSection();
     const it = E.pick(exam.bank[s.id], E.estimate(exam.answers), exam.used, exam.seen);
     if (!it) return nextSection();
-    exam.used.add(it.id); exam.seen.add(it.id);
+    exam.used.add(it.id); exam.seen.delete(it.id); exam.seen.add(it.id);
     drawProgress();
     if (s.id === 'use') return ask({ b: it.b, skill: it.skill, q: it.q, o: it.o }, '', () => { exam.step++; nextStep(); });
     const left = { n: C.maxPlays }, qs = it.qs;
     let i = 0;
-    const go = () => {
+    const next = () => {
       if (i >= qs.length) { stopAudio(); exam.step++; return nextStep(); }
       const q = qs[i++];
-      ask({ b: it.b, skill: s.id[0], q: q.q, o: q.o, part: `${i}/${qs.length}`, keep: i > 1 },
+      ask({ b: it.b, skill: s.id[0], q: q.q, o: q.o, keep: i > 1 },
         s.id === 'reading' ? `<div class="passage" lang="${exam.lang}" dir="ltr">${esc(it.text)}</div>`
-          : `<div class="player"><button type="button" id="play">${icon('play')}</button><div class="wave" aria-hidden="true">${'<i></i>'.repeat(24)}</div><p id="plays"></p></div>`, go);
-      if (s.id === 'listening') player(it, left, () => { stopAudio(); exam.step++; nextStep(); });
+          : `<div class="player"><button type="button" id="play">${icon('play')}</button><div class="wave" aria-hidden="true">${'<i></i>'.repeat(20)}</div><p id="plays"></p></div>`, next);
+      // A recording that will not play must not count against the student.
+      if (s.id === 'listening') player(it, left, () => { stopAudio(); exam.asked -= qs.length - i + 1; exam.step++; nextStep(); });
     };
-    go();
+    next();
   }
 
   function player(it, left, skip) {
@@ -209,22 +254,22 @@
 
   function ask(q, extra, done) {
     const host = $('#q'), began = Date.now(), opts = shuffle(q.o), right = q.o[0];
+    if (exam.answers.length % 3 === 2) tip();
     const stem = esc(q.q).replace('___', '<span class="gap" aria-label="…"></span>');
-    host.innerHTML = `<div class="card ${extra ? 'wide' : ''} ${q.keep ? 'keep' : ''}">${extra}
-        <div class="ask"><p class="count">${t('question')} <bdi>${exam.answers.length + 1}</bdi></p>
-        <h2 lang="${exam.lang}" dir="ltr" id="stem">${stem}</h2>
-        <div class="opts" role="radiogroup" aria-labelledby="stem" lang="${exam.lang}" dir="ltr">${opts.map((o, i) => `<button type="button" role="radio" aria-checked="false" data-i="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>
-        <div class="row end"><button type="button" class="btn ghost light" id="idk">${t('idk')}</button><button type="button" class="btn gold" id="ok" disabled>${t('next')}</button></div></div></div>`;
+    host.innerHTML = `<div class="card ${extra ? 'wide' : ''} ${q.keep ? 'keep' : ''}" style="--wx:${Math.random() * 300 | 0}px;--wy:${Math.random() * 170 | 0}px">${extra}
+        <div class="ask"><h2 lang="${exam.lang}" dir="ltr" id="stem">${stem}</h2>
+        <div class="opts" role="radiogroup" aria-labelledby="stem" lang="${exam.lang}" dir="ltr">${opts.map((o, i) => `<button type="button" role="radio" aria-checked="false" data-i="${i}" style="--d:${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join('')}</div>
+        <div class="row end"><button type="button" class="btn" id="idk">${t('idk')}</button><button type="button" class="btn main" id="ok" disabled>${t('next')}</button></div></div></div>`;
     let pick = -1, sent = false;
-    const btns = [...host.querySelectorAll('.opts button')], gap = $('.gap', host);
-    const choose = i => { if (sent || !btns[i]) return; pick = i; btns.forEach((b, k) => { b.setAttribute('aria-checked', k === i); }); if (gap) { gap.textContent = opts[i]; gap.classList.add('full'); } $('#ok').disabled = false; };
+    const btns = $$('.opts button', host), gap = $('.gap', host);
+    const choose = i => { if (sent || !btns[i]) return; pick = i; btns.forEach((b, k) => b.setAttribute('aria-checked', k === i)); if (gap) { gap.textContent = opts[i]; gap.classList.add('full'); } $('#ok').disabled = false; };
     const send = i => {
       if (sent || G.covered) return; sent = true;
       exam.answers.push({ b: q.b, skill: q.skill, ok: i >= 0 && opts[i] === right });
       if (i >= 0) exam.times.push(Date.now() - began);
       exam.key = null;
-      const card = $('.card', host); card.classList.add('out');
-      const run = exam; setTimeout(() => { if (exam === run && document.contains(card)) done(); }, 220);
+      const card = $('.card', host), run = exam; card.classList.add('out');
+      setTimeout(() => { if (exam === run && document.contains(card)) { if (!q.keep) scrollTo(0, 0); done(); } }, 200);
     };
     btns.forEach((b, i) => { b.onclick = () => choose(i); });
     $('#ok').onclick = () => send(pick);
@@ -236,7 +281,7 @@
 
   function askQuit() {
     const d = document.createElement('dialog');
-    d.innerHTML = `<p>${t('quitAsk')}</p><div class="row"><button type="button" class="btn gold" id="no">${t('quitNo')}</button><button type="button" class="btn ghost" id="yes">${t('quitYes')}</button></div>`;
+    d.innerHTML = `<p>${t('quitAsk')}</p><div class="row"><button type="button" class="btn main" id="no">${t('quitNo')}</button><button type="button" class="btn" id="yes">${t('quitYes')}</button></div>`;
     document.body.appendChild(d); d.showModal(); d.onclose = () => d.remove();
     $('#no', d).onclick = () => d.close();
     $('#yes', d).onclick = () => { d.close(); G.stop(); ended('quit'); };
@@ -245,71 +290,75 @@
   // ---------- protection callbacks ----------
   function watermark(name) {
     const d = new Date(), txt = `${name}  ${d.toLocaleDateString('fr-DZ')} ${d.toTimeString().slice(0, 5)}`;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170"><text x="150" y="90" text-anchor="middle" transform="rotate(-24 150 85)" font-family="Tahoma,Arial,sans-serif" font-size="16" font-weight="700" fill="#6a45b8" fill-opacity=".13">${esc(txt)}</text></svg>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170"><text x="150" y="90" text-anchor="middle" transform="rotate(-24 150 85)" font-family="Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#5b8fa3" fill-opacity=".17">${esc(txt)}</text></svg>`;
     document.documentElement.style.setProperty('--wm', `url("data:image/svg+xml,${encodeURIComponent(svg)}")`);
   }
   function onCover(kind, left, warnings) {
     if (exam && exam.audio) exam.audio.pause();
     const text = { away: 'coverAway', fs: 'coverFs', shot: 'coverShot', back: 'coverBack' }[kind];
     coverEl.hidden = false; document.documentElement.classList.add('covered');
-    coverEl.innerHTML = `<div><h2>${t('cover')}</h2><p>${t(text, { n: left })}</p><p class="warn">${t('warn', { a: warnings, b: C.maxWarnings })}</p><button type="button" class="btn gold" id="res">${t('resume')}</button></div>`;
+    coverEl.innerHTML = `<div><h2>${t('cover')}</h2><p>${t(text, { n: left })}</p><p class="warn">${t('warn', { a: warnings, b: C.maxWarnings })}</p><button type="button" class="btn main" id="res">${t('resume')}</button><p class="honest" lang="ar" dir="rtl">${HONEST[0]}</p></div>`;
     $('#res').onclick = G.resume;
   }
   function onUncover() { coverEl.hidden = true; document.documentElement.classList.remove('covered'); }
 
   function clean() {
-    stopClock(); stopAudio(); onUncover(); document.querySelectorAll('dialog').forEach(d => d.remove());
-    if (exam) store.set('seen_' + exam.lang, [...exam.seen].slice(-70));
+    stopClock(); stopAudio(); onUncover(); $$('dialog').forEach(d => d.remove());
+    if (exam) store.set('seen_' + exam.lang, [...exam.seen].slice(-130));
   }
   function ended(reason) {
-    clean(); const lang = exam && exam.lang; exam = null;
+    clean(); const lang = exam && exam.lang, mode = exam && exam.mode; exam = null; view = 'ended';
     const key = { left: 'endLeft', warnings: 'endWarnings', closed: 'endClosed', quit: 'endQuit', few: 'endFew' }[reason];
     const draw = () => {
-      show(`<section class="sheet ended"><h1>${reason === 'few' ? T.langs[lang] : t('endTitle')}</h1><p class="lead">${t(key)}</p>
-        <div class="row"><button type="button" class="btn gold" id="again">${t('again')}</button>${lang ? `<button type="button" class="btn ghost" id="hm">${t('home')}</button>` : ''}</div></section>`, 'plain', draw);
-      $('#again').onclick = () => lang ? rules(lang) : home();
+      show(`<section class="sheet"><h1>${reason === 'few' ? T.langs[lang] : t('endTitle')}</h1><p class="lead">${t(key)}</p>
+        <div class="row"><button type="button" class="btn main" id="again">${t('again')}</button>${lang ? `<button type="button" class="btn" id="hm">${t('home')}</button>` : ''}</div></section>`, 'plain', draw);
+      mark('');
+      $('#again').onclick = () => lang ? setup(lang, undefined, mode) : go('test');
       if (lang) $('#hm').onclick = home;
     };
     draw();
   }
 
   // ---------- result ----------
-  // The code ties name, language, level, date and warnings together, so an edited
-  // message is noticed. It is a tripwire, not cryptographic proof.
+  // The code ties name, language, level, date, warnings and answers together, so an
+  // edited message is noticed. It is a tripwire, not cryptographic proof.
   function hash(s) {
     let a = 0xdeadbeef, b = 0x41c6ce57; s = 'bs40|' + s.normalize('NFC');
     for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
     a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909); b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
     return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36).toUpperCase().slice(-7).padStart(7, '0');
   }
-  const codeFor = (name, lang, level, day, w) => { const h = `${lang.toUpperCase()}-${level.replace('.', '')}-${day}-${w}`; return `BS-${h}-${hash(name + '|' + h)}`; };
 
   function finish() {
     if (exam.answers.length < C.minAnswers) { G.stop(); return ended('few'); }
-    const warnings = G.warnings, x = exam, r = E.result(x.answers, x.lang);
+    const warnings = G.warnings, x = exam, r = E.result(x.answers, x.lang, x.asked);
     G.stop(); clean(); exam = null;
     const med = x.times.slice().sort((a, b) => a - b)[x.times.length >> 1] || 9999;
     const d = new Date(), pad = n => String(n).padStart(2, '0');
-    const day = `${String(d.getFullYear()).slice(2)}${pad(d.getMonth() + 1)}${pad(d.getDate())}`;
-    const rec = { name: x.name, lang: x.lang, level: r.level, index: r.index, names: r.names, skills: r.skills, confidence: r.confidence, starter: r.starter, warnings, fast: x.times.length > 9 && med < 2000, date: `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`, code: codeFor(x.name, x.lang, r.level, day, warnings) };
-    store.set('results', [rec].concat(store.get('results', [])).slice(0, 5));
-    result(rec, true);
+    const head = `${x.lang.toUpperCase()}-${r.level.replace('.', '')}-${String(d.getFullYear()).slice(2)}${pad(d.getMonth() + 1)}${pad(d.getDate())}-${warnings}-${x.mode === 'full' ? 'L' : 'Q'}${r.answered}`;
+    const rec = { name: x.name, lang: x.lang, mode: x.mode, answered: r.answered, asked: r.asked, level: r.level, index: r.index, names: r.names, skills: r.skills, confidence: r.confidence, starter: r.starter, warnings, quick: x.times.length > 9 && med < 2000, date: `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()}`, code: `BS-${head}-${hash(x.name + '|' + head)}` };
+    store.set('results', [rec].concat(store.get('results', [])).slice(0, 10));
+    result(rec);
   }
 
-  function result(r, first) {
-    const big = r.level.slice(0, 2), names = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-    const bars = ['g', 'v', 'r', 'l'].filter(k => r.skills[k]).map(k => { const s = r.skills[k]; return `<li><span>${t(k)}</span><div class="meter" dir="ltr"><i style="--w:${Math.max(4, Math.min(100, s.x / 6 * 100)).toFixed(1)}%"></i></div><b><bdi>${s.level}</bdi></b></li>`; }).join('');
-    show(`<section class="res"><div class="res-top"><h1>${t('resTitle', { name: `<bdi>${esc(r.name)}</bdi>`, lang: ui === 'fr' ? T.langs[r.lang].toLowerCase() : T.langs[r.lang] })}</h1>
-          <p class="badge" dir="ltr">${r.level}</p><p class="can">${r.starter ? t('starter') : T.can[big]}</p></div>
-        <div id="scene" class="res-scene"></div></section>
+  function result(r) {
+    view = 'results';
+    const inText = l => ui === 'fr' ? T.langs[l].toLowerCase() : T.langs[l];
+    const nums = { a: `<bdi>${r.answered}</bdi>`, b: `<bdi>${r.asked}</bdi>` };
+    const bars = ['g', 'v', 'r', 'l'].filter(k => r.skills[k]).map(k => { const s = r.skills[k]; return `<li><span>${t(k)}</span><div class="meter" dir="ltr"><i style="--w:${Math.max(.04, Math.min(1, s.x / 6)).toFixed(3)}"></i></div><b dir="ltr">${s.level}</b></li>`; }).join('');
+    show(`<section class="res ${r.lang}"><div class="wash"></div><div class="res-text"><h1>${t('resTitle', { name: `<bdi>${esc(r.name)}</bdi>`, lang: inText(r.lang) })}</h1>
+          <p class="badge" dir="ltr">${r.level}</p><p class="can">${r.starter ? t('starter') : T.can[r.level.slice(0, 2)]}</p>
+          <p class="count">${t(r.answered < r.asked ? 'lateNote' : 'doneNote', nums)}</p></div>
+        <div class="mount" id="mount"></div></section>
       <section class="send"><h2>${t('sendTitle')}</h2>
         <div class="contacts"><a class="c wa" id="wa" target="_blank" rel="noopener">${icon('wa')}${t('wa')}</a><button type="button" class="c" id="ig">${icon('ig')}${t('ig')}</button><button type="button" class="c" id="fb">${icon('fb')}${t('fb')}</button><a class="c" href="tel:${C.phone}">${icon('call')}${t('call')}</a></div>
         <p class="fine" id="cn">${t('copyNote')}</p><textarea id="tx" readonly hidden></textarea></section>
-      <section class="detail"><h2>${t('skills')}</h2><ul class="bars">${bars}</ul><div class="axis" dir="ltr">${names.map(n => `<span>${n}</span>`).join('')}</div>
-        <p>${T.conf[r.confidence]}</p><p>${t('note')}</p><button type="button" class="btn ghost" id="other">${t('other')}</button></section>`, 'result', () => result(r));
-    killScene = S.land($('#scene'), r.names, r.index, `${T.langs[r.lang]} ${r.level}`, () => { document.body.classList.add('landed'); if (first) S.starburst(); });
+      <section class="detail ${r.lang}"><h2>${t('skills')}</h2><ul class="bars">${bars}</ul><div class="axis" dir="ltr">${BIG.map(n => `<span>${n}</span>`).join('')}</div>
+        <p>${T.conf[r.confidence]}</p><p>${t('note')}</p><button type="button" class="btn" id="other">${t('other')}</button></section>`, 'result', () => result(r));
+    mark('results');
+    kill.push(S.land($('#mount'), r.names, r.index, `${T.langs[r.lang]} ${r.level}`, () => $('.res').classList.add('landed')));
 
-    const msg = fill(T.msg, { name: r.name, lang: T.langs[r.lang], level: r.level, date: r.date, warnings: r.warnings, code: r.code, fast: r.fast ? T.fast : '', skills: Object.keys(r.skills).map(k => `${t(k)} ${r.skills[k].level}`).join(' / ') });
+    const msg = fill(T.msg, { name: r.name, lang: T.langs[r.lang], level: r.level, mode: t(r.mode), count: `${r.answered}/${r.asked}`, date: r.date, warnings: r.warnings, code: r.code, fast: r.quick ? T.quickAnswers : '', skills: Object.keys(r.skills).map(k => `${t(k)} ${r.skills[k].level}`).join(' / ') });
     $('#wa').href = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`;
     const chat = async url => {
       let ok = false;
@@ -322,30 +371,43 @@
     };
     $('#ig').onclick = () => chat(`https://ig.me/m/${C.instagram}`);
     $('#fb').onclick = () => chat(`https://m.me/${C.facebookId}`);
-    $('#other').onclick = home;
+    $('#other').onclick = () => go('test');
+  }
+
+  function history_() {
+    view = 'results';
+    const list = store.get('results', []).filter(r => r.mode && T.langs[r.lang]);
+    show(`<section class="sheet"><h1>${t('results')}</h1>${list.length ? `<ul class="hist">${list.map((r, i) => `<li class="rv ${r.lang}"><b dir="ltr">${r.level}</b><span><strong>${T.langs[r.lang]}</strong><small>${esc(r.name)}, ${t(r.mode)}, <bdi>${r.date}</bdi></small></span><button type="button" class="btn" data-r="${i}">${t('open')}</button></li>`).join('')}</ul>`
+      : `<p class="lead">${t('noResults')}</p><div class="row"><button type="button" class="btn main" id="st">${t('start')}</button></div>`}</section>`, 'plain', history_);
+    $$('[data-r]').forEach(b => b.onclick = () => result(list[+b.dataset.r]));
+    if ($('#st')) $('#st').onclick = () => go('test');
+    mark('results');
   }
 
   // ---------- teacher page: index.html#check ----------
   function check() {
-    show(`<section class="sheet"><h1>${t('checkTitle')}</h1><form id="f"><label for="m">${t('checkLead')}</label><textarea id="m" rows="10" dir="auto"></textarea>
-      <div class="row"><button class="btn gold">${t('checkBtn')}</button></div><p id="out" role="status"></p></form></section>`, 'plain', check);
+    view = 'check';
+    show(`<section class="sheet"><h1>${t('checkTitle')}</h1><form id="f"><label for="m" class="lb">${t('checkLead')}</label><textarea id="m" rows="11" dir="auto"></textarea>
+      <div class="row"><button class="btn main">${t('checkBtn')}</button></div><p id="out" role="status"></p></form></section>`, 'plain', check);
+    mark('');
     $('#f').onsubmit = e => {
       e.preventDefault();
-      const txt = $('#m').value, out = $('#out'), m = txt.match(/BS-((EN|FR|ES|DE)-([ABC][12])([12]?)-(\d\d)(\d\d)(\d\d)-(\d+))-([0-9A-Z]{7})/);
+      const txt = $('#m').value, out = $('#out'), m = txt.match(/BS-((EN|FR|ES|DE)-([ABC][12])([12]?)-(\d\d)(\d\d)(\d\d)-(\d+)-([LQ])(\d+))-([0-9A-Z]{7})/);
       if (!m) { out.className = 'bad'; out.textContent = t('checkNone'); return; }
       const level = m[3] + (m[4] ? '.' + m[4] : ''), date = `${m[7]}/${m[6]}/20${m[5]}`;
       const lines = txt.split('\n').map(l => l.replace(/^[^:]*:/, '').trim());
       // The code must match the name, and the visible lines must agree with the code.
-      const ok = lines.some(n => n && hash(n + '|' + m[1]) === m[9]) && lines.includes(level) && lines.includes(date) && lines.includes(m[8]);
+      const ok = lines.some(n => n && hash(n + '|' + m[1]) === m[11]) && lines.includes(level) && lines.includes(date) && lines.includes(m[8]) && new RegExp(`(^|\\D)${m[10]}/\\d+$`, 'm').test(txt);
       out.className = ok ? 'good' : 'bad';
-      out.textContent = ok ? t('checkOk', { lang: T.langs[m[2].toLowerCase()], level, date, warnings: m[8] }) : t('checkBad');
+      out.textContent = ok ? t('checkOk', { lang: T.langs[m[2].toLowerCase()], level, date, warnings: m[8], mode: t(m[9] === 'L' ? 'full' : 'fast'), answered: m[10] }) : t('checkBad');
     };
   }
 
   // ---------- start ----------
+  history.scrollRestoration = 'manual';
   chrome();
   if (G.wasInterrupted()) ended('closed');
   else if (location.hash === '#check') check();
   else home();
-  window.addEventListener('hashchange', () => { if (!exam) (location.hash === '#check' ? check : home)(); });
+  addEventListener('hashchange', () => { if (!exam) (location.hash === '#check' ? check : home)(); });
 })();

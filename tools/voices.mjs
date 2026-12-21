@@ -16,6 +16,7 @@ const wav = path.join(os.tmpdir(), 'bs-voice.wav');
 
 for (const lang of ['en', 'fr', 'es', 'de']) {
   parse(lang).bank.listening.forEach((t, i) => {
+    if (fs.existsSync(path.join(out, t.id + '.mp3'))) return; // delete the MP3 to record it again
     const model = path.join(voices, (lang === 'en' && i % 2 ? 'en2' : lang) + '.onnx');
     const p = spawnSync(piper, ['--model', model, '--output_file', wav, '--length_scale', String(PACE[t.level.slice(0, 2)]), '--sentence_silence', '0.45'], { input: t.text + '\n' });
     if (p.status !== 0) throw new Error(String(p.stderr));

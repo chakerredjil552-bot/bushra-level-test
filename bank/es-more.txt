@@ -1,0 +1,161 @@
+== use
+A1 g Ellos ___ de Colombia. | son | es | están | somos
+A1 g ¿De ___ eres? | dónde | qué | quién | cuándo
+A1 g Tengo ___ hermana. | una | un | unos | el
+A1 v El número después de diecinueve es ___. | veinte | doce | treinta | dieciocho
+A1 v Duermo en la ___. | habitación | cocina | calle | mesa
+A1 g ¿Tú ___ español? | hablas | habla | hablo | hablar
+A1 g Mis padres ___ en casa. | están | son | está | hay
+A1 v Tengo sed. Quiero ___. | agua | pan | queso | un libro
+A1 g Estas ___ son de Ana. | llaves | llave | libro | coche
+A1 g A ellos les ___ los perros. | gustan | gusta | gusto | gustamos
+A2 g Mi hermana es la ___ alta de la familia. | más | muy | mayor | tan
+A2 g Ayer no ___ nada en la cena. | comí | como | comeré | comiendo
+A2 g ¿Me ___ decir la hora, por favor? | puede | poder | pudiendo | podido
+A2 g Nos ___ a las ocho todos los días. | levantamos | levantan | levantar | levantáis
+A2 g Este regalo es ___ ti. | para | por | de | a
+A2 v Hace sol, así que me pongo las ___ de sol. | gafas | botas | manos | camas
+A2 v Quiero ___ una mesa para cuatro personas, a las nueve. | reservar | servir | gastar | contar
+A2 g —¿Quién te ha dado el libro? —___ ha dado mi tía. | Me lo | Lo me | Te lo | Se me
+A2 g ¡Qué frío! Parece que ___ a nevar. | va | es | hace | está
+A2 v Mi primo trabaja en un hospital: es ___. | enfermero | camarero | cartero | albañil
+B1 g Me alegro de que ___ aquí. | estés | estás | estarás | estar
+B1 g Si fueras más paciente, ___ mejor. | aprenderías | aprenderás | aprendes | aprendieras a
+B1 g Llevo tres horas ___ el autobús. | esperando | esperar | esperado | espero
+B1 g Aunque estaba cansada, ___ a trabajar. | fue | iría | vaya | ir
+B1 g Es necesario que nosotros ___ la verdad. | sepamos | sabemos | sabremos | saber
+B1 g Cuando era joven, ___ mucho; ahora ya no. | viajaba | viajé una vez | he viajado | viajo
+B1 v El jefe está de mal ___ hoy. | humor | dolor | amor | color
+B1 v No aguanto más: estoy ___ de este ruido. | harto | lleno | contento | capaz
+B1 v ¿Puedes echarme una ___ con las maletas? | mano | pierna | nariz | cabeza
+B1 g No conozco a nadie que ___ ruso. | hable | habla | hablará | hablaba
+B2 g Ojalá ___ más tiempo para verte ayer. | hubiera tenido | tenga | tendría | tuve
+B2 g Me pidió que le ___ el informe cuanto antes. | enviara | envío | enviaré | enviar
+B2 g Por más que lo ___, no lo consigue. | intenta | intentar | intentado | intentando
+B2 g El director, ___ hijo estudia aquí, dio un discurso. | cuyo | que | cual | de quien
+B2 g Una vez ___ el contrato, no hay marcha atrás. | firmado | firmar | firmando | firme
+B2 v Ha metido la ___ al contarle el secreto. | pata | mano | cabeza | boca
+B2 v El precio de la gasolina se ha ___ por las nubes. | puesto | dejado | hecho | volado
+B2 v Este problema no tiene nada que ___ contigo. | ver | decir | mirar | saber
+B2 v Se quedó en ___ y no supo qué decir. | blanco | negro | verde | azul
+B2 g Lo hizo sin que nadie se lo ___. | pidiera | pedía | pidió | pediría
+C1 g Sea cual ___ el resultado, estaré orgulloso. | sea | es | será | fue
+C1 g No bien ___ a casa, sonó el teléfono. | llegó | llegue | llegará | llegando
+C1 g Habría que ___ lo dicho antes de que sea tarde. | corregir | corrigiendo | corrijamos | corregido
+C1 g ___ de lo que digan, seguiré adelante. | Independientemente | Independiente | Por mucho | Aunque
+C1 v Sus declaraciones han levantado ___ entre los vecinos. | ampollas | heridas | granos | costras
+C1 v La reunión se alargó más de la ___. | cuenta | suma | razón | medida
+C1 v Es un tema delicado: hay que ir con pies de ___. | plomo | hierro | barro | madera
+C1 v El acusado se ___ inocente. | declaró | aclaró | denunció | disculpó
+C1 v La empresa ha ___ en quiebra. | entrado | puesto | ido | llegado
+C1 v Tiene mucha ___ dura: nunca se disculpa. | cara | frente | mano | piel
+C2 g Quien mucho ___, poco aprieta. | abarca | abraza | aparca | abre
+C2 g No fuera a ser que ___ tarde, salió dos horas antes. | llegara | llegaba | llegó | llegaría
+C2 v Su actitud ___ en la insolencia. | raya | rasca | rueda | rema
+C2 v Le hicieron la vida ___ hasta que dimitió. | imposible | impasible | imperiosa | implacable
+C2 v El conferenciante se fue por los ___ de Úbeda. | cerros | montes | valles | campos
+C2 v Ese argumento no se ___ en pie. | tiene | da | mete | hace
+C2 v La crítica fue ___: no salvó ni un solo capítulo. | demoledora | halagüeña | tibia | benévola
+C2 v Actuó con ___: nadie supo nunca de su ayuda. | discreción | indiscreción | jactancia | alarde
+C2 v El acuerdo pende de un ___. | hilo | cable | clavo | gancho
+C2 g ___ sabido la verdad, otro gallo nos cantara. | Hubiéramos | Habríamos | Habíamos | Hemos
+
+== reading
+# A1
+Esta es mi clase. Hay dieciocho alumnos. La profesora se llama Carmen y es muy simpática. En la clase hay una ventana grande y muchos dibujos. Mi mejor amigo es Leo.
+? ¿Cómo es la profesora? | Simpática | Seria | Alta | Joven
+? ¿Quién es Leo? | Un amigo | El profesor | Un perro | Un hermano
+# A1
+Tienda de ropa La Moda. Abrimos de lunes a sábado, de diez a ocho. Los domingos cerramos. Esta semana, dos camisetas por quince euros. Estamos al lado del cine.
+? ¿Qué día está cerrada la tienda? | El domingo | El sábado | El lunes | Ninguno
+? ¿Dónde está la tienda? | Cerca del cine | Lejos del cine | En el mercado | En la estación
+# A2
+El verano pasado fui a Granada con mis primas. El hotel era barato, pero estaba lejos del centro y no había ascensor. Lo mejor fue la visita a la Alhambra: nos levantamos a las seis para no hacer cola. El último día perdí el móvil, pero un camarero lo encontró y me lo guardó. ¡Qué suerte!
+? ¿Qué problema tenía el hotel? | Estaba lejos. | Era muy caro. | No tenía habitaciones. | Era ruidoso.
+? ¿Qué hizo el camarero? | Guardó el móvil. | Robó el móvil. | Llamó a las primas. | Vendió las entradas.
+# A2
+Se busca persona para pasear a mi perro, Rocky, por las mañanas, de lunes a viernes. Es un perro tranquilo, pero grande, así que es mejor tener experiencia. Pago ocho euros por hora. Si te interesa, escríbeme un mensaje; no llames, por favor, porque trabajo de noche y por el día duermo.
+? ¿Por qué no hay que llamar? | La persona duerme de día. | No tiene teléfono. | El perro se pone nervioso. | Trabaja por las mañanas.
+? ¿Qué se necesita? | Experiencia con perros grandes | Un coche | Trabajar los sábados | Tener un perro
+# B1
+Mi abuela aprendió a usar el móvil a los ochenta años. Al principio nos llamaba por error a cualquier hora y mandaba mensajes vacíos. Ahora tiene un grupo con sus amigas del pueblo, donde comparten recetas y fotos antiguas. Dice que lo mejor no es hablar con los nietos, sino haber encontrado a una compañera de escuela a la que no veía desde hacía sesenta años.
+? ¿Qué pasaba al principio? | Cometía muchos errores con el teléfono. | No quería usar el teléfono. | Perdía el teléfono. | Solo mandaba fotos.
+? ¿Qué es lo que más valora la abuela? | Haber recuperado una amistad | Hablar con sus nietos | Aprender recetas nuevas | Vivir en el pueblo
+# B1
+Un instituto de mi ciudad ha prohibido los móviles también en el recreo. Los alumnos protestaron las primeras semanas. Sin embargo, según los profesores, el patio ha cambiado: hay más partidos, más conversaciones y también más ruido. Algunos padres siguen sin estar de acuerdo, porque quieren poder localizar a sus hijos en cualquier momento.
+? ¿Qué efecto ha tenido la medida? | Los alumnos se relacionan más. | El patio está más silencioso. | Los alumnos estudian en el recreo. | Los profesores usan más el móvil.
+? ¿Por qué se quejan algunos padres? | No pueden contactar con sus hijos. | Hay demasiado ruido. | Los móviles son caros. | Los partidos son peligrosos.
+# B2
+Se suele decir que tardamos veintiún días en crear un hábito. La cifra procede de un cirujano que, en los años sesenta, observó cuánto tardaban sus pacientes en acostumbrarse a su nuevo rostro. Nada que ver con ir al gimnasio. Un estudio posterior calculó una media de sesenta y seis días, con enormes diferencias entre personas. La buena noticia es que saltarse un día no arruina el proceso; la mala, que tampoco lo hace más corto.
+? ¿Qué dice el texto sobre la cifra de veintiún días? | Se basa en algo distinto. | Está demostrada. | Es demasiado alta. | La inventó un gimnasio.
+? ¿Qué pasa si uno falla un día? | No tiene consecuencias graves. | Hay que empezar de nuevo. | El proceso se acorta. | Se pierden sesenta y seis días.
+# B2
+Las ciudades compiten por llamarse «inteligentes». Instalan sensores en los contenedores, farolas que se encienden solas y pantallas que anuncian cuántos minutos faltan para el autobús. Todo eso está muy bien, aunque los vecinos que entrevistamos coincidían en una petición menos futurista: bancos donde sentarse. Quizá la inteligencia de una ciudad se mida mejor por la cantidad de gente mayor que se ve en sus calles.
+? ¿Qué pedían los vecinos? | Algo sencillo y práctico | Más pantallas | Autobuses más rápidos | Farolas nuevas
+? ¿Qué propone el autor como medida de la inteligencia urbana? | Que las personas mayores usen la calle | El número de sensores | El ahorro de energía | La puntualidad del transporte
+# C1
+La lista de tareas es un género de ficción. Quien la redacta por la mañana inventa a un personaje: alguien diligente, que contesta correos a la primera y no se distrae con las palomas del alféizar. A mediodía el protagonista ha sido sustituido por el autor. De ahí esa pequeña trampa, tan extendida, de añadir a la lista lo que ya se ha hecho, para tener el placer de tacharlo.
+? ¿Por qué es la lista «un género de ficción»? | Describe a una persona que no somos. | La escriben los novelistas. | Contiene mentiras sobre otros. | Nadie la lee.
+? ¿Para qué se añaden tareas ya hechas? | Para sentirse satisfecho | Para engañar al jefe | Para no olvidarlas | Para trabajar menos
+# C1
+Dicen los puristas que el doblaje es una mutilación. No les falta razón: se pierde la voz, que es la mitad del actor. Pero convendría escuchar también a mi madre, que descubrió a Bergman en un cine de barrio sin saber leer con soltura. Para ella los subtítulos habrían sido una puerta cerrada con mucha elegancia. Toda fidelidad deja a alguien fuera; la cuestión es saber a quién.
+? ¿Qué función tiene el ejemplo de la madre? | Mostrar que el doblaje permite el acceso a más gente | Demostrar que Bergman es aburrido | Criticar los cines de barrio | Defender los subtítulos
+? ¿Qué posición adopta el autor? | Matizada: ve ventajas y pérdidas | Totalmente contraria al doblaje | Indiferente | Favorable a los puristas
+# C2
+Al conversador brillante se le perdona todo salvo que calle. Se le invita como se contrata una orquesta, y si una noche llega cansado y se limita a comer, los anfitriones cambian miradas de acreedor. Él lo sabe, y por eso ensaya en el taxi la improvisación de los postres. Hay ingenios que mueren así, de éxito, sin haber podido permitirse jamás una opinión corriente ni una frase a medio hacer.
+? ¿Qué revela «ensaya en el taxi la improvisación»? | Su espontaneidad es una obligación preparada. | Es un músico profesional. | Desconfía del conductor. | Le gusta llegar pronto.
+? ¿Cuál es, según el texto, el precio del ingenio? | No poder ser nunca una persona normal | Perder a los amigos | Tener que pagar la cena | Olvidar las anécdotas
+# C2
+Se nos previene contra las comparaciones, que son odiosas, y sin embargo no hacemos otra cosa: pensar es comparar. Lo odioso no es el cotejo sino el fallo, esa prisa por levantar el brazo de uno de los púgiles cuando apenas ha sonado la campana. Comparar bien exige demorarse en lo que cada cosa tiene de irreductible, hasta que la pregunta por la mejor se vuelva, si no absurda, al menos de mala educación.
+? ¿Qué es lo criticable, según el autor? | La precipitación en juzgar | El hecho de comparar | El boxeo | La falta de educación de los demás
+? ¿Cuál sería el resultado de una buena comparación? | Dejaría de importar cuál es superior. | Habría un ganador claro. | Las cosas parecerían iguales. | Nadie volvería a pensar.
+
+== listening
+# A1
+Hola, me llamo Marta. Tengo diecinueve años y soy estudiante. Vivo en Valencia. Me gusta bailar y tengo dos gatos.
+? ¿Cuántos años tiene Marta? | Diecinueve | Dieciséis | Nueve | Noventa
+? ¿Qué animales tiene? | Dos gatos | Dos perros | Un gato | Doce gatos
+# A1
+El autobús para la playa es el número siete. Sale a las once y cuarto. El billete cuesta dos euros. La parada está delante del hotel.
+? ¿Qué autobús va a la playa? | El siete | El once | El dos | El cuatro
+? ¿Dónde está la parada? | Delante del hotel | En la playa | Detrás del hotel | En la estación
+# A2
+Hola, soy Raúl, el vecino del tercero. Mira, creo que te has dejado las llaves en la puerta. Las tengo yo, no te preocupes. Estoy en casa hasta las seis; después voy al gimnasio, pero se las puedo dejar a mi mujer. ¡Hasta luego!
+? ¿Qué ha encontrado Raúl? | Unas llaves | Una puerta abierta | Un móvil | Una mochila
+? ¿Qué pasará después de las seis? | Las llaves las tendrá su mujer. | Raúl las dejará en el gimnasio. | No habrá nadie en casa. | Raúl llamará otra vez.
+# A2
+Bienvenidos al zoo. Hoy los osos no se pueden ver, porque están en el veterinario. A las doce damos de comer a los pingüinos, junto al lago. Por favor, no den comida a los animales. La tienda está a la salida y cierra a las siete.
+? ¿Qué pueden ver los visitantes a las doce? | La comida de los pingüinos | A los osos | Al veterinario | Un espectáculo en la tienda
+? ¿Qué está prohibido? | Dar comida a los animales | Hacer fotos | Ir al lago | Entrar en la tienda
+# B1
+Yo era la persona más desordenada del mundo. Un día no encontré el pasaporte y perdí un vuelo que me había costado un dineral. A partir de entonces, cada noche dedico diez minutos a dejar todo en su sitio. No soy perfecta, mi armario sigue siendo un desastre, pero no he vuelto a perder nada importante.
+? ¿Qué hizo cambiar a esta persona? | Perder un avión | Una discusión | Comprar un armario | Un consejo de un amigo
+? ¿Qué reconoce? | Todavía no es del todo ordenada. | Sigue perdiendo cosas importantes. | Ya no viaja. | Ordena solo los domingos.
+# B1
+Os cuento cómo va lo del huerto. Hemos plantado tomates y lechugas, pero los caracoles se han comido casi todo. Un señor del barrio nos ha recomendado poner cáscaras de huevo alrededor. No sé si funciona, pero es gratis. Necesitamos voluntarios para regar en agosto, porque la mayoría estamos fuera.
+? ¿Qué problema han tenido? | Los caracoles | La falta de agua | El precio de las semillas | Los vecinos
+? ¿Qué necesitan para agosto? | Gente que riegue | Más tomates | Huevos | Dinero
+# B2
+Cuando dije en casa que dejaba la abogacía para ser carpintero, mi madre preguntó si estaba enfermo. Y no fue por amor a la madera, como cuentan luego las revistas. Fue porque un día me di cuenta de que llevaba nueve años sin terminar nada: un caso llevaba a otro caso. Una mesa, en cambio, se acaba. La miras, le das un golpecito y te vas a comer.
+? ¿Por qué dejó su profesión? | Quería ver el resultado de su trabajo. | Siempre había soñado con la madera. | Estaba enfermo. | Ganaba poco.
+? ¿Qué dice de las revistas? | Dan una versión romántica de su historia. | Lo ayudaron a decidirse. | Publicaron sus muebles. | Lo criticaron.
+# B2
+Dicen que ahora las series son mejores que el cine. Puede ser. Pero hay algo de lo que no se habla: la obligación de alargar. Una historia que pedía dos horas se convierte en diez, y entonces aparecen el primo misterioso y el viaje que no lleva a ninguna parte. No me quejo de que sean largas, me quejo de que se note.
+? ¿Qué critica esta persona? | El relleno innecesario | La mala calidad de los actores | El precio del cine | Las historias cortas
+? ¿Qué representa «el primo misterioso»? | Un personaje añadido para ganar tiempo | El mejor personaje de la serie | Un actor famoso | Un espectador
+# C1
+Me piden que hable de mis fracasos «para inspirar a los jóvenes», y yo acepto, pero con una condición: que me dejen contar también la suerte. Porque presenté mi primera novela a once editoriales y la duodécima la leyó porque se le había estropeado el televisor. Si omito el televisor, el cuento queda más ejemplar, desde luego. Solo que entonces ya no es una lección, es una estafa.
+? ¿Por qué insiste en mencionar el televisor? | Para reconocer el papel del azar | Para criticar a la editorial | Para hacer reír a los jóvenes | Para vender más novelas
+? ¿Qué sería «una estafa»? | Atribuir el éxito solo al esfuerzo | Publicar sin permiso | Cobrar por dar charlas | Hablar de los fracasos
+# C1
+Los mapas antiguos dibujaban monstruos donde se acababa el conocimiento. Nos parecen ingenuos, pero yo les encuentro una honradez que hemos perdido. Hoy el mapa no tiene bordes, todo está medido, y cuando un modelo no sabe algo, lo rellena con una estimación razonable del mismo color que lo demás. A mí me tranquilizaba más el dragón: al menos avisaba.
+? ¿Qué valora la persona en los mapas antiguos? | Que señalaban lo que no se sabía | Que eran más bonitos | Que eran más exactos | Que asustaban a los viajeros
+? ¿Qué critica de los modelos actuales? | Ocultan su incertidumbre. | Usan demasiados colores. | Son lentos. | Contienen monstruos.
+# C2
+Se me acusa de pesimista, y no sin cierta ternura, como quien señala una mancha en la corbata. Aclaremos: el pesimista cree que las cosas irán mal; yo me limito a preguntar quién ha revisado los frenos. Es curioso que, en este país, la persona que menciona el precipicio pase por enemiga del paisaje. Prometo, eso sí, celebrar las vistas con todos ustedes. En cuanto nos detengamos.
+? ¿Cómo se ve a sí misma la persona que habla? | Como alguien prudente, no pesimista | Como un enemigo del progreso | Como un experto en coches | Como un pesimista convencido
+? ¿Qué insinúa la última frase? | Nadie está frenando ante el peligro. | El viaje ha sido agradable. | Las vistas no valen la pena. | Quiere abandonar el país.
+# C2
+De la amistad se han escrito maravillas, casi todas por personas que comían solas. Yo, que he tenido la fortuna de conservar a tres amigos durante medio siglo, sospecho que el secreto es bastante menos noble de lo que se cuenta: vivimos en ciudades distintas y tenemos mala memoria. Lo primero evita el roce; lo segundo, el inventario. El cariño, que lo hay, y mucho, se las arregla en los huecos.
+? ¿Qué tono emplea la persona? | Humorístico y afectuoso | Amargo | Solemne | Indiferente
+? ¿Para qué sirve la «mala memoria»? | Para no llevar cuenta de los agravios | Para olvidar los cumpleaños | Para inventar recuerdos | Para hacer nuevos amigos

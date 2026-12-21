@@ -1,4 +1,4 @@
-// Checks bank/*.txt and packs it into public/js/bank-*.js
+// Checks bank/*.txt (each language has two files, joined here) and packs it into public/js/bank-*.js
 // Usage: node tools/build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,7 @@ const E = globalThis.BSEngine;
 const KEY = 'bushra-khenchela-40';
 
 export function parse(lang) {
-  const text = fs.readFileSync(path.join(ROOT, 'bank', lang + '.txt'), 'utf8').replace(/\r/g, '');
+  const files = [`${lang}.txt`, `${lang}-more.txt`];
   const names = E.levels(lang);
   const out = { use: [], reading: [], listening: [] };
   const problems = [];
@@ -25,8 +25,8 @@ export function parse(lang) {
     return o;
   };
 
-  text.split('\n').forEach((line, i) => {
-    const where = `${lang}.txt:${i + 1}`;
+  for (const file of files) fs.readFileSync(path.join(ROOT, 'bank', file), 'utf8').replace(/\r/g, '').split('\n').forEach((line, i) => {
+    const where = `${file}:${i + 1}`;
     if (!line.trim()) return;
     if (line.startsWith('== ')) { section = line.slice(3).trim(); set = null; if (!out[section]) problems.push(`${where}: unknown section`); return; }
     if (section === 'use') {
@@ -55,7 +55,7 @@ export function parse(lang) {
     if (t.qs.length !== 2 || !t.text) problems.push(`${t.id}: needs a text and 2 questions`);
   for (const n of names) for (const s of Object.keys(out)) {
     const c = out[s].filter(x => x.level === n).length;
-    const want = s === 'use' ? (E.SPLIT[lang] ? 8 : 14) : (E.SPLIT[lang] ? 1 : 2);
+    const want = s === 'use' ? (E.SPLIT[lang] ? 16 : 24) : (E.SPLIT[lang] ? 2 : 4);
     if (c < want) problems.push(`${lang} ${n} ${s}: ${c} items, want ${want}`);
   }
   return { bank: out, problems };

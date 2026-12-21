@@ -1,0 +1,197 @@
+== use
+A1.1 g They ___ my friends. | are | is | am | be
+A1.1 g ___ are you from? | Where | What | Who | When
+A1.1 g This is ___ apple. | an | a | two | some
+A1.1 v My mother's mother is my ___. | grandmother | sister | aunt | daughter
+A1.1 v A dog is an ___. | animal | orange | uncle | office
+A1.1 g I have ___ brothers. | two | a | one | an
+A1.1 v The number after nineteen is ___. | twenty | eighteen | twelve | thirty
+A1.1 g We ___ students, not teachers. | are | is | am | has
+A1.2 g She ___ like fish. | doesn't | don't | isn't | not
+A1.2 g There ___ a park near my house. | is | are | has | have
+A1.2 g My birthday is ___ June. | in | on | at | of
+A1.2 g This is my sister. ___ name is Amel. | Her | His | She | Their
+A1.2 v I'm hungry. Let's ___ something. | eat | drink | read | wear
+A1.2 v You sleep in the ___. | bedroom | kitchen | garage | garden
+A1.2 g How ___ are these shoes? | much | many | old years | long time
+A1.2 g ___ is my coat and that is yours. | This | These | Those | There
+A2.1 g She ___ TV when I arrived. | was watching | watches | is watching | watch
+A2.1 g This is the ___ film of the year. | best | better | good | most good
+A2.1 g ___ you buy bread yesterday? | Did | Do | Were | Have
+A2.1 g There are ___ people here today. It's almost empty. | few | much | little | any
+A2.1 v I ___ a shower every morning. | have | make | do | go
+A2.1 v It's raining. Don't forget your ___. | umbrella | sunglasses | pillow | ticket office
+A2.1 g He drives very ___. | carefully | careful | care | more careful
+A2.1 g You ___ eat so much sugar. It's bad for you. | shouldn't | needn't to | aren't | don't can
+A2.2 g Have you finished your homework ___? | yet | still | ago | since
+A2.2 g I'm tired ___ I went to bed late. | because | so | but | although
+A2.2 g She's as ___ as her sister. | tall | taller | tallest | more tall
+A2.2 g He went to the shop ___ some milk. | to buy | for buy | buying to | for to buy
+A2.2 v We ___ a great time at the party. | had | did | made | passed
+A2.2 v The plane ___ off an hour late. | took | went out | flew up | left
+A2.2 g I ___ my keys, so I can't get in. | have lost | lose | was losing | am losing
+A2.2 g Nobody ___ the answer. | knows | know | are knowing | don't know
+B1.1 g English ___ in many countries. | is spoken | speaks | is speaking | spoken
+B1.1 g I ___ here for ten years and I still love it. | have been living | live | am living | was living
+B1.1 g You ___ pay now; you can do it tomorrow. | don't have to | mustn't to | haven't | don't must
+B1.1 g The film was ___ boring that I fell asleep. | so | such | too | very
+B1.1 v Could you ___ me a favour? | do | make | give to | have
+B1.1 v Our flight was cancelled ___ to the storm. | due | because | thanks for | reason
+B1.1 g He told me ___ worry. | not to | don't | to not to | no
+B1.1 v I need to ___ up my mind before Friday. | make | do | take | put
+B1.2 g I wish I ___ speak Chinese. | could | can | will | may
+B1.2 g This is the house ___ I was born. | where | which | that | what
+B1.2 g She must ___ tired after such a long trip. | be | being | is | to be
+B1.2 g ___ it was raining, we went for a walk. | Even though | Despite | In spite of | However
+B1.2 v He ___ his success to hard work. | owes | lends | thanks | pays for
+B1.2 v They called ___ the match because of the snow. | off | out | up | down
+B1.2 g I'll call you as soon as I ___. | arrive | will arrive | arrived | would arrive
+B1.2 v Can you give me some ___ about universities? | advice | advices | advise | an advice
+B2.1 g By next June, she ___ her degree. | will have finished | will finish already | finishes | has finished
+B2.1 g You ___ have seen Ali at the party; he's abroad. | can't | mustn't | shouldn't | needn't
+B2.1 g I'd rather you ___ anyone about this. | didn't tell | not tell | won't tell | haven't told
+B2.1 g ___ the traffic, we arrived on time. | Despite | Although | Even | Because
+B2.1 v It never ___ my mind that she might be lying. | crossed | passed | entered into | went
+B2.1 v The two brothers don't get ___ very well. | on | off | up | over
+B2.1 v Her job involves dealing ___ complaints. | with | to | about | on
+B2.1 g He asked whether I ___ the report the day before. | had read | have read | read it | would read
+B2.2 g Only when I got home ___ that my wallet was missing. | did I realise | I realised | I did realise | had realised I
+B2.2 g The more you practise, ___ it becomes. | the easier | easier | the easiest | more easy
+B2.2 g He is said ___ a fortune in the 1990s. | to have made | to make | having made | that he made
+B2.2 g It's no use ___ about it now. | complaining | to complain | complain | complained
+B2.2 v She has a good ___ of the subject. | grasp | catch | hold on | grip to
+B2.2 v He was ___ of stealing the money. | accused | blamed | charged | criticised
+B2.2 v Prices have ___ sharply, so fewer people can afford to buy. | risen | raised | arisen | aroused
+B2.2 v We should take his age into ___. | account | mind | thought | view
+C1.1 g ___ you need any help, don't hesitate to call. | Should | Would | Had | Were
+C1.1 g Not until the 1950s ___ widely available. | did it become | it became | it did become | became it
+C1.1 g Much ___ I admire her work, I can't agree with her here. | as | though | that | so
+C1.1 v The project was ___ with problems from day one. | beset | upset | offset | reset
+C1.1 v She made a ___ effort to be polite, though she was furious. | conscious | conscientious | consistent of | conscience
+C1.1 v His remarks ___ a storm of protest. | provoked | convoked | revoked | invoked
+C1.1 v The committee has yet to ___ a decision. | reach | arrive | catch | attain to
+C1.1 g The minister resigned, ___ surprised no one. | which | what | that | it
+C1.2 g ___ as it may seem, he had never seen the sea. | Strange | Strangely | However strange | So strange
+C1.2 g I would sooner ___ than ask him for money. | starve | to starve | starving | starved
+C1.2 g On no account ___ the machine unattended. | must you leave | you must leave | you leave | do leave you
+C1.2 v The new evidence ___ doubt on his story. | casts | throws up | puts | drops
+C1.2 v They managed to ___ out a compromise after hours of talks. | hammer | nail | drill | saw
+C1.2 v Her argument is flawed, but it does have some ___. | merit | credit card | favour | gain
+C1.2 v He was reluctant to ___ any information about his past. | divulge | indulge | diverge | deluge
+C1.2 v The company is in ___ straits after losing its main client. | dire | dear | dour | dull
+C2.1 g ___ the rain to stop, we could still catch the last train. | Were | Had | Should | If
+C2.1 g Such ___ the demand that the book was reprinted twice in a week. | was | it was | had | were it
+C2.1 v He has an ___ dislike of being told what to do. | ingrained | engraved | ingratiated | ungrained
+C2.1 v The senator's comments were taken out of ___ by the press. | context | contest | content | concept
+C2.1 v The ruling sets a dangerous ___. | precedent | president | precedence | pretext
+C2.1 v She ___ over the mistake in a single sentence, hoping no one would notice. | glossed | glanced | glazed | gleamed
+C2.1 v His enthusiasm began to ___ once the novelty wore off. | wane | wax | warp | wade
+C2.1 g Would that he ___ here to see this! | were | is | will be | being
+C2.2 v The two sides are still poles ___ on the question of pay. | apart | away | aside | asunder
+C2.2 v Her account was ___ of any emotion. | devoid | avoid | void to | bereaved
+C2.2 v The minister was accused of ___ the figures to suit his argument. | massaging | caressing | kneading | stroking
+C2.2 v He is a man of few words, ___ to the point of rudeness. | taciturn | garrulous | gregarious | loquacious
+C2.2 v The scheme came to ___ when the investors withdrew. | grief | sorrow | pain | mourning
+C2.2 v I wouldn't ___ much store by what he says. | set | put on | lay down | give
+C2.2 g ___ but for the grace of God go I. | There | Here | So | Thus
+C2.2 v The professor gave the theory short, almost ___, treatment: two dismissive lines. | cursory | cursive | discursive | precursory
+
+== reading
+# A1.1
+This is my school. It is big and new. My class is on the first floor. There are twenty students in my class. Our teacher is Mrs Hill. She is very nice.
+? How many students are in the class? | Twenty | Twelve | Two | Ten
+? Who is Mrs Hill? | The teacher | A student | The mother | A doctor
+# A1.2
+Flat for rent. Two bedrooms, a kitchen and a small balcony. It is near the bus station and the market. No pets, please. Call Mr Brown after 6 p.m.
+? What is near the flat? | A market | A school | A beach | A hospital
+? When can you call Mr Brown? | In the evening | In the morning | At noon | At any time
+# A2.1
+Last summer my family and I went camping in the mountains. On the first night it rained a lot and our tent was full of water, so we slept in the car. The next day the sun came out and we walked to a beautiful lake. We want to go back next year, but with a better tent!
+? Why did they sleep in the car? | The tent was wet. | They had no tent. | They were lost. | It was too hot.
+? What do they plan to do? | Go there again | Buy a new car | Stay in a hotel | Swim in a different lake
+# A2.2
+Do you want to learn to cook? Our Saturday classes are for complete beginners. You don't need to bring anything: we give you the food and an apron. At the end of each class we all eat together. Classes are small, only eight people, so please book at least one week before. If you cancel later than that, we can't give your money back.
+? What should students bring? | Nothing | An apron | Some food | A friend
+? What happens if you cancel two days before? | You lose your money. | You get your money back. | You can change the day. | You pay double.
+# B1.1
+I have been a volunteer at an animal shelter for six months. Most people imagine that I spend my time playing with puppies. In reality, I mainly clean cages and wash bowls. The hardest part is not the work but saying goodbye when an animal finds a family. My friends ask why I continue. The answer is simple: when a frightened dog finally comes to you by itself, you forget the smell.
+? What does the writer mostly do at the shelter? | Cleaning | Playing with animals | Finding new families | Training dogs
+? What does the writer find most difficult? | Seeing the animals leave | The smell | The long hours | Frightened dogs
+# B1.2
+Our town library nearly closed three years ago. Fewer and fewer people were borrowing books, and the council wanted to save money. Instead of protesting, the librarians changed the place. They now lend tools, sewing machines and even musical instruments, and there is a repair workshop every Thursday. Visitors have doubled. Oddly enough, so has the number of books borrowed.
+? How did the librarians react to the threat of closure? | They offered new services. | They organised a protest. | They raised prices. | They bought more books.
+? What surprised the writer? | People are borrowing more books too. | People prefer tools to books. | The workshop is on Thursdays. | The council wants to close it again.
+# B2.1
+Learning to do nothing is harder than it sounds. In one experiment, participants were left alone in a room for up to fifteen minutes with no phone, no book and a button that gave them a mild electric shock. All had said beforehand that they would pay to avoid the shock. Nevertheless, a quarter of the women and two thirds of the men pressed the button, some of them repeatedly. An unpleasant distraction, it seems, is better than none.
+? What is surprising about the participants' behaviour? | They chose something they had wanted to avoid. | They refused to enter the room. | They paid to leave early. | They fell asleep.
+? What does the experiment suggest? | Many people struggle to be alone with their thoughts. | Phones cause stress. | Electric shocks are not painful. | Women are more easily bored than men.
+# B2.2
+Zoos have spent decades reinventing themselves as arks. Gone are the bars and the tea parties; in their place are breeding programmes and earnest panels about habitat loss. Yet of the thousands of species kept in captivity, only a small share is threatened in the wild, and fewer still have ever been returned to it. This need not mean that zoos are useless. A child who has stood nose to nose with a gorilla may grow up to care. But let us call that education, and not rescue.
+? What does the writer question? | The claim that zoos save species | The idea that zoos educate children | The safety of modern cages | The cost of breeding programmes
+? What is the writer's overall view of zoos? | They have value, but not the one they advertise. | They should be closed. | They were better in the past. | They are successful arks.
+# C1.1
+We speak of "falling" asleep, as though sleep were a hole left carelessly open in the floor of the evening. The insomniac knows better. For him sleep is not a fall but an appointment, and one at which the other party reserves the right not to appear. The more punctual he is, the more elaborate his preparations, the more surely he will be stood up. It comes, when it comes, to those who had stopped watching the door.
+? What does the text say about trying hard to sleep? | It makes sleep less likely. | It is the best cure for insomnia. | It helps if one is punctual. | It is dangerous.
+? Who is "the other party"? | Sleep | A doctor | A friend | The insomniac
+# C1.2
+The museum label is a minor literary form with major pretensions. In sixty words it must identify, date, contextualise and, increasingly, apologise. Visitors, studies tell us, give the painting eight seconds and the label ten, which suggests that we no longer trust our eyes without a written warrant. One curator of my acquaintance, asked to shorten her texts still further, proposed removing the paintings instead. She was, I believe, only half joking.
+? What does the comparison of eight and ten seconds suggest? | People rely on explanation more than on looking. | Labels are too short. | Paintings are becoming simpler. | Visitors read badly.
+? What was the point of the curator's remark? | To mock the priority given to text | To save money for the museum | To complain about the visitors' noise | To defend longer visits
+# C2.1
+It is the fate of the aphorist to be quoted by precisely those people against whom his aphorisms were aimed. The banker frames the moralist's sneer at money; the general keeps on his desk a paperweight deploring war. Nor is this hypocrisy, which would at least imply some discomfort. It is rather that a well-turned phrase, like a well-cut coat, flatters whoever puts it on, and nobody, admiring the fit, thinks to ask for whom it was originally made.
+? What irony does the writer describe? | The targets of a criticism happily adopt it. | Moralists secretly love money. | Generals write the best aphorisms. | Aphorisms are quickly forgotten.
+? Why does the writer reject the word "hypocrisy"? | The people concerned feel no conflict at all. | They are trying to improve. | They deliberately lie. | They dislike being quoted.
+# C2.2
+There is a species of humility that consists in confessing to faults one is rather proud of. "I'm hopelessly disorganised," sighs the artist, inviting us to infer genius; "I'm afraid I work too hard," murmurs the applicant, inviting us to infer the opposite of fear. The genuine article is less quotable. It is apt to surface unbidden, at three in the morning, and it does not, as a rule, survive being told to others, for in the telling it begins, however faintly, to preen.
+? What does the writer say happens to real humility when it is expressed? | It starts to turn into vanity. | It becomes stronger. | It is mistaken for fear. | It is immediately believed.
+? What does the applicant want us to infer? | That they are an excellent worker | That they are exhausted | That they are nervous | That they need help
+
+== listening
+# A1.1
+Hi, I'm Kate. I'm a student. I'm twenty years old. I live in London with two friends. I like music and football.
+? Who does Kate live with? | Two friends | Her parents | Her brother | Nobody
+? How old is Kate? | Twenty | Twelve | Twenty-two | Thirty
+# A1.2
+OK, so the bus to the airport is number nine. It leaves at a quarter past ten. The ticket is three pounds. You can buy it on the bus.
+? Which bus goes to the airport? | Number nine | Number five | Number ten | Number three
+? Where can you buy the ticket? | On the bus | At the airport | In a shop | At the station
+# A2.1
+Hello, this is Doctor Green's office. I'm calling about your appointment on Monday. I'm sorry, but the doctor is away that day. Can you come on Tuesday at half past nine instead? Please call us back before five o'clock today. Thank you.
+? Why is the appointment changing? | The doctor isn't there on Monday. | The patient is ill. | The office is closed for ever. | The patient was late.
+? What should the patient do today? | Phone the office | Go to the doctor | Send an email | Wait until Tuesday
+# A2.2
+I love my new job at the bookshop. The money isn't great, but the people are friendly and I can borrow any book for free. The only problem is Saturday. It's our busiest day, so I can never go to my brother's football matches any more.
+? What does the speaker like about the job? | Reading books without paying | The high salary | Having free weekends | Working alone
+? What is the disadvantage? | Working on Saturdays | Unfriendly customers | Old books | A long journey
+# B1.1
+When I was a child, my grandfather had a rule: no phones or television at dinner. We thought it was terribly unfair. Everybody had to say one good thing and one bad thing about their day. Now I have children of my own, and guess what? We do exactly the same. They complain, just like I did, but last week my son asked for ten more minutes at the table.
+? What did the speaker think of the rule as a child? | It was unfair. | It was fun. | It was useful. | It was normal.
+? What does the end of the story show? | The son is beginning to enjoy it. | The son wants to watch television. | The speaker has stopped the rule. | The grandfather was wrong.
+# B1.2
+If you're thinking of studying abroad, here's my advice: don't choose a city just because it's famous. I went to a small town that nobody had heard of. There were very few foreigners, so I had to speak the language from the first day. My friends who went to the capital had more fun, probably, but they spent the year talking to each other in English.
+? Why did the speaker's language improve? | There was no choice but to use it. | The courses were better. | The capital was close. | Friends helped with it.
+? What does the speaker suggest about the friends in the capital? | They learned less of the language. | They were lonely. | They didn't enjoy themselves. | They moved to a small town.
+# B2.1
+Everyone tells you that running your own business means freedom. Well, I've swapped one boss for about two hundred, because that's how many clients I have, and they all think they're the only one. Would I go back? No. But what I value isn't the freedom, which is largely a myth. It's that when something goes wrong, at least it's my own mistake, and I can fix it without a meeting.
+? What does the speaker say about freedom? | It is mostly an illusion. | It is the best part. | Clients respect it. | It comes with experience.
+? What does the speaker appreciate? | Being directly responsible | Having many bosses | Attending fewer clients | Working shorter days
+# B2.2
+The report's headline figure, that crime has fallen by twelve per cent, is perfectly accurate and quite misleading. It has fallen, because two categories of offence were moved to a separate list last spring. Compare like with like, and you find practically no change at all. I don't accuse anyone of lying. I'd simply point out that nobody rushed to explain it until a journalist asked.
+? Why did the figure go down? | The way of counting changed. | There were more police officers. | Fewer people reported crimes. | The journalist made an error.
+? What does the speaker imply? | The authorities were happy to let people misunderstand. | The report contains false numbers. | Crime is actually rising fast. | Journalists exaggerate.
+# C1.1
+People often congratulate me on having a gift for languages, and I've learned to say thank you, though it irritates me slightly. A gift is something you're handed. I spent four winters in a freezing room with a dictionary and a radio I could barely understand. What people call talent is very often just stubbornness seen from a distance, when the boring parts have dropped out of sight.
+? Why is the speaker irritated by the compliment? | It ignores the work involved. | It is insincere. | It comes too late. | It is about the wrong language.
+? How does the speaker define talent? | Persistence that others didn't witness | Something you are born with | The ability to avoid boredom | Living far from home
+# C1.2
+I'm wary of the phrase "the right side of history". It presumes that history has made up its mind, and, rather conveniently, that it agrees with the speaker. Every generation has been serenely confident of its own verdicts, and a good many of those verdicts now make us wince. I don't say we should have no convictions. I say we should hold them the way one holds a borrowed vase: firmly, but aware that somebody may ask for it back.
+? What does the speaker dislike about the phrase? | It assumes certainty about the future's judgement. | It is used only by historians. | It is grammatically wrong. | It is too modest.
+? What does the image of the borrowed vase recommend? | Conviction combined with humility | Giving up one's opinions | Respect for old objects | Following the majority
+# C2.1
+The trouble with being told to "be authentic" is that the instruction defeats itself. The moment I set about it, I have an audience, even if it's only me, and I'm back in costume. I've noticed that the people who strike us as most themselves are generally thinking about something else entirely: bees, or bridges, or whether the soup has caught. Selfhood seems to be rather like peripheral vision. Look straight at it and there's nothing there.
+? Why does the advice "be authentic" fail? | Trying makes one self-conscious. | Most people are dishonest. | Audiences dislike it. | It requires a costume.
+? What do bees, bridges and soup have in common here? | They absorb a person's attention. | They are symbols of nature. | They are examples of bad advice. | They are difficult to see.
+# C2.2
+I'm grateful to the chair for her generous introduction, much of which was news to me. She describes a career that proceeds, with a certain inexorable logic, from one distinction to the next. I can only say it felt nothing like that from the inside, where it chiefly resembled a man falling downstairs and being complimented, at the bottom, on his timing. I mention it for the benefit of the younger people here, who may be under the impression that the rest of us had a plan.
+? How does the speaker present their own career? | As a series of accidents that looked deliberate | As the result of careful planning | As a complete failure | As a story the chair invented
+? Why does the speaker tell the young listeners this? | To reassure them that uncertainty is normal | To warn them against ambition | To correct a factual mistake | To advise them to plan better
