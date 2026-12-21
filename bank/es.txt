@@ -1,0 +1,185 @@
+== use
+A1 g Yo ___ estudiante. | soy | estoy | es | eres
+A1 g Mi hermana ___ quince años. | tiene | es | está | tengo
+A1 g ___ libros son nuevos. | Los | El | Las | La
+A1 g ¿Cómo te ___? | llamas | llama | llamo | llaman
+A1 v El día después del lunes es el ___. | martes | jueves | domingo | miércoles
+A1 v El hermano de mi padre es mi ___. | tío | primo | abuelo | sobrino
+A1 g Nosotros ___ en Argelia. | vivimos | viven | vivo | vivís
+A1 g El libro ___ en la mesa. | está | es | hay | son
+A1 v Para comer sopa necesito una ___. | cuchara | silla | cama | puerta
+A1 g Me ___ el chocolate. | gusta | gusto | gustas | gustan
+A1 v Compro el pan en la ___. | panadería | farmacia | biblioteca | iglesia
+A1 g En mi calle ___ un parque muy grande. | hay | está | es | tiene
+A1 g Ella no ___ carne. | come | comes | comer | como
+A1 v Hace mucho frío. Ponte el ___. | abrigo | bañador | plato | zumo
+A2 g Ayer ___ al cine con mis amigos. | fui | voy | iré | ir
+A2 g Mi casa es más grande ___ la tuya. | que | de | como | tan
+A2 g Cuando era niño, ___ al fútbol todos los días. | jugaba | jugué | juego | he jugado
+A2 g Este fin de semana voy ___ visitar a mis abuelos. | a | de | en | por
+A2 g —¿Has visto a Ana? —No, no ___ he visto. | la | le | lo | se
+A2 g Llevo dos años ___ español. | estudiando | estudiar | estudiado | estudio
+A2 v He perdido el autobús y he llegado ___. | tarde | temprano | pronto | despacio
+A2 v Me duele la cabeza; voy a tomar una ___. | pastilla | camisa | llave | calle
+A2 g ¿___ estado alguna vez en Madrid? | Has | Eres | Tienes | Haces
+A2 v ¿Me puedes ___ tu bolígrafo? Te lo devuelvo ahora. | prestar | pedir | comprar | perder
+A2 g No hay ___ en la oficina; todos se han ido. | nadie | alguien | nada | ninguno
+A2 g Mañana ___ que levantarme a las seis. | tengo | debo | hay | puedo
+A2 v Lo contrario de «barato» es ___. | caro | bajo | rico | lleno
+A2 g Se ___ la mano mientras cocinaba. | quemó | quemaba | quema | quemará
+B1 g Quiero que ___ a mi fiesta. | vengas | vienes | vendrás | venir
+B1 g Si tengo tiempo, te ___ esta noche. | llamaré | llamaría | llamara | llamaba
+B1 g Cuando llegué a la estación, el tren ya ___. | había salido | ha salido | salga | saldrá
+B1 g Gracias ___ tu ayuda. | por | para | a | con
+B1 g Busco un piso que ___ dos habitaciones. | tenga | tendrá | tenía | tener
+B1 g No creo que ___ mañana. | llueva | llueve | lloverá | llover
+B1 v Quiero dejar ___ fumar. | de | a | por | en
+B1 v Me doy ___ de que he cometido un error. | cuenta | cara | idea | nota
+B1 v Siempre me ___ de menos cuando viajo. Son mi familia. | echan | hacen | tienen | tiran
+B1 g Cuando ___ mayor, seré médica. | sea | soy | seré | era
+B1 g El puente ___ construido en 1920. | fue | estuvo | era sido | ha
+B1 v He suspendido el examen; tengo que ___ en septiembre. | repetirlo | aprobado | faltarlo | olvidarlo
+B1 g Me dijo que ___ al día siguiente. | volvería | volviendo | volví | volver
+B1 g Hace tres años ___ vivo en esta ciudad. | que | desde | de | cuando
+B2 g Si ___ más dinero, viajaría por todo el mundo. | tuviera | tendría | tengo | tenga
+B2 g Aunque ___ mañana, iremos de excursión. Nos da igual el tiempo. | llueva | lloviendo | llovería | llover
+B2 g Me molestó que no me ___ la verdad. | dijeras | dices | dirías | decías
+B2 g Si lo hubiera sabido, no ___ venido. | habría | había | he | haya
+B2 g Te lo presto con tal de que me lo ___ pronto. | devuelvas | devuelves | devolverás | devolver
+B2 v El acuerdo entrará en ___ el próximo mes. | vigor | fuerza | acción | poder
+B2 v A pesar de las críticas, el director siguió ___ con su plan. | adelante | arriba | encima | detrás
+B2 g Es la persona con ___ trabajo. | la que | lo que | cual | cuya
+B2 v Su explicación no tiene ni ___ ni cabeza. | pies | manos | ojos | dedos
+B2 g No fue Juan quien llamó, ___ Pedro. | sino | pero | sino que | si no
+B2 g Habla como si lo ___ todo. | supiera | sabe | sepa | sabría
+B2 v La empresa tuvo que ___ a veinte trabajadores por falta de dinero. | despedir | despedirse | desprender | deshacer
+B2 g Para cuando llegues, ya ___ la cena. | habré preparado | preparé | haya preparado | preparaba
+B2 v No soporto a Luis: me cae muy ___. | mal | malo | mala | malamente de
+C1 g De haberlo sabido, te lo ___ dicho. | habría | había | haya | hube
+C1 g Por mucho que ___, no me convencerás. | insistas | insistes | insistirás | insistir
+C1 v El ministro intentó restar ___ al escándalo. | importancia | relevante | gravemente | cuenta
+C1 v No te andes por las ___ y dime qué ha pasado. | ramas | hojas | nubes | flores
+C1 g Dondequiera que ___, siempre encuentra amigos. | vaya | irá | ir | yendo
+C1 v La policía dio con el ___ del ladrón gracias a un vecino. | paradero | parador | paro | parapeto
+C1 g No es que no ___ ir, es que no puedo. | quiera | quiero | querré | querría
+C1 v Sus palabras fueron muy ___; nadie pudo rebatirlas. | contundentes | concurrentes | contingentes | confidentes
+C1 g Que yo ___, nadie ha dimitido todavía. | sepa | sé | sabía | sabré
+C1 v El proyecto salió ___ gracias al esfuerzo de todos. | adelante | delante | enfrente | encima
+C1 g Se marchó sin que nadie se ___ cuenta. | diera | daba | dio | daría
+C1 v Hay que tener en cuenta los pros y los ___. | contras | contrarios | opuestos | encontrados
+C1 g Es el autor ___ novela ganó el premio. | cuya | que su | de quien | cuyo
+C1 v Llegó con la excusa de siempre, y ya nadie le hizo ___. | caso | cara | casa | cosa
+C2 v El testigo cayó en varias contradicciones y su versión acabó por ___. | desmoronarse | desternillarse | desperezarse | desvivirse
+C2 v Ante la insistencia de la prensa, el alcalde se salió por la ___. | tangente | ventana | esquina | diagonal
+C2 g Así lo ___ el mismísimo rey, no pienso obedecer. | ordene | ordena | ordenaba | ordenará
+C2 v Es un hombre muy ___; no suelta ni una moneda. | cicatero | huraño | taimado | tosco
+C2 g ___ lo que hubiere, seguiremos juntos. | Haya | Hay | Habrá | Hubo
+C2 v Le dieron ___ por liebre: el cuadro era una copia. | gato | perro | conejo | zorro
+C2 v Su discurso, lleno de rodeos y adornos, resultó ___. | ampuloso | conciso | escueto | lacónico
+C2 g No ___ sino lamentar lo ocurrido. | cabe | vale | sirve | basta
+C2 v El juez actuó con ___, sin favorecer a ninguna de las partes. | ecuanimidad | animosidad | parcialidad | ambigüedad
+C2 v Tras años de rencillas, decidieron hacer borrón y cuenta ___. | nueva | limpia | cero | clara
+C2 g De no ser porque me ___ a tiempo, habría caído. | avisaron | avisen | avisarían | avisar
+C2 v La noticia corrió como la ___ por todo el pueblo. | pólvora | lluvia | sangre | espuma
+C2 v El informe ___ en los mismos errores que el anterior. | incurre | recurre | concurre | discurre
+C2 v Aceptó el cargo a ___, sin ocultar su disgusto. | regañadientes | sabiendas | rajatabla | hurtadillas
+
+== reading
+# A1
+Me llamo Lucía y tengo doce años. Vivo en Sevilla con mis padres y mi abuela. Tengo un perro pequeño que se llama Toby. Me gusta mucho nadar.
+? ¿Con quién vive Lucía? | Con sus padres y su abuela | Con sus hermanos | Con sus tíos | Con una amiga
+? ¿Quién es Toby? | Un perro | Un hermano | Un gato | Un amigo
+# A1
+Pablo trabaja en un restaurante. Empieza a las once de la mañana y termina a las cinco. Va al trabajo en bicicleta. Los lunes no trabaja: estudia inglés y come con su madre.
+? ¿Cómo va Pablo al trabajo? | En bicicleta | En autobús | En coche | A pie
+? ¿Qué hace Pablo los lunes? | Estudia | Trabaja hasta las cinco | Va al restaurante a trabajar | Compra una bicicleta
+# A2
+Hola, Marta: gracias por invitarme, pero el sábado no puedo ir porque mi hermano se casa. Va a ser una fiesta muy grande, con más de cien personas. ¿Quieres que nos veamos el martes? Podemos ir al museo, que es gratis por la tarde. Un beso, Elena.
+? ¿Por qué no puede ir Elena el sábado? | Tiene una boda. | Tiene que trabajar. | Está enferma. | Va al museo.
+? ¿Qué propone Elena? | Hacer algo otro día | Invitar a cien personas | Ir al museo el sábado | Pagar la entrada de Marta
+# A2
+Piscina municipal: aviso. Durante el mes de julio, la piscina abrirá una hora antes, a las nueve. Los niños menores de diez años tienen que venir con un adulto. Es obligatorio ducharse antes de entrar en el agua. No se puede comer cerca de la piscina, pero hay mesas en el jardín.
+? ¿Qué cambia en julio? | La hora de apertura | El precio | La edad mínima | El lugar de las duchas
+? ¿Dónde se puede comer? | En el jardín | Al lado del agua | En las duchas | En ningún sitio
+# B1
+Hace un año vendí el coche. Al principio lo hice por dinero, porque el seguro y la gasolina me costaban demasiado. Ahora voy a todas partes en bici o en tren, y he descubierto barrios de mi ciudad que no conocía. No todo es perfecto: cuando llueve, me acuerdo del coche con cariño. Pero no pienso comprar otro.
+? ¿Por qué vendió el coche? | Le salía muy caro. | Tuvo un accidente. | Se mudó de ciudad. | No le gustaba conducir.
+? ¿Qué opina ahora de su decisión? | Está contento, a pesar de algún inconveniente. | Se arrepiente y quiere otro coche. | Le da igual. | Piensa que fue un error.
+# B1
+Cada vez hay más pueblos que ofrecen casas casi gratis a familias dispuestas a mudarse. La idea parece estupenda, pero no siempre funciona. Muchas familias se marchan después del primer invierno, no por el frío, sino porque no hay trabajo ni una buena conexión a internet. Los pueblos que han tenido éxito son los que primero mejoraron sus servicios y después buscaron vecinos.
+? ¿Por qué se van muchas familias? | Faltan empleo y servicios. | Hace demasiado frío. | Las casas son muy caras. | Los vecinos no son amables.
+? ¿Qué hicieron bien algunos pueblos? | Mejorar las condiciones antes de atraer gente | Regalar más casas | Buscar vecinos en invierno | Prohibir que la gente se marchara
+# B2
+Durante décadas se nos ha repetido que el desayuno es la comida más importante del día. Pocos saben que buena parte de esa idea la difundieron los propios fabricantes de cereales. Los estudios más recientes son bastante más prudentes: a algunas personas les sienta bien desayunar y a otras no les aporta gran cosa. Lo que sí parece claro es que saltárselo para después devorar bollería a media mañana no es una estrategia brillante.
+? ¿Quién contribuyó a popularizar la idea? | La industria alimentaria | Los médicos deportivos | Las escuelas | Los estudios recientes
+? ¿Qué postura mantienen los estudios recientes? | Depende de cada persona. | Es imprescindible desayunar. | Es perjudicial desayunar. | Conviene comer bollería a media mañana.
+# B2
+La llegada de turistas ha salvado de la ruina a más de un casco histórico. Sería injusto negarlo. Ahora bien, cuando la última panadería se convierte en tienda de recuerdos y los vecinos ya solo se cruzan con maletas, cabe preguntarse qué es exactamente lo que se ha salvado. Las fachadas relucen, sí; detrás, cada vez más ventanas llevan meses sin encenderse.
+? ¿Qué reconoce el autor? | Que el turismo ha tenido efectos positivos | Que los turistas son maleducados | Que las fachadas están abandonadas | Que las panaderías venden más
+? ¿Qué sugiere la última frase? | Los vecinos están desapareciendo del centro. | Los edificios necesitan electricidad. | Los turistas duermen poco. | Las obras aún no han terminado.
+# C1
+Se suele elogiar al viajero que «no parece turista», como si el turista fuera siempre el otro. Conviene recordar que quien presume de haber encontrado la última playa virgen es, por lo general, el primero en contarlo, y con ello firma su sentencia. El turista de chanclas y mapa, al menos, no se engaña acerca de lo que es. Hay más honradez en su fila de museo que en muchas aventuras de catálogo.
+? ¿Qué critica el autor? | La superioridad que sienten ciertos viajeros | La falta de cultura de los turistas | El precio de los museos | El mal estado de las playas
+? ¿Qué quiere decir «con ello firma su sentencia»? | Al divulgar el lugar, contribuye a estropearlo. | El viajero acaba en los tribunales. | El viajero deja de viajar. | La playa queda protegida por la ley.
+# C1
+Las palabras envejecen de manera desigual. Algunas mueren jóvenes, víctimas de la moda que las encumbró; otras se jubilan con discreción en los pueblos, donde todavía hay quien las saca a pasear. Los académicos, a quienes se atribuye la potestad de matarlas o resucitarlas, se limitan en realidad a levantar acta. Una palabra no desaparece porque la borren del diccionario: la borran porque ya se había ido.
+? ¿Cuál es, según el texto, el papel de los académicos? | Constatar los cambios | Decidir qué palabras viven | Proteger las palabras rurales | Crear palabras de moda
+? ¿Qué ocurre con algunas palabras de moda? | Desaparecen pronto. | Se conservan en los pueblos. | Nunca llegan a usarse. | Entran siempre en el diccionario.
+# C2
+Hay quien cultiva la puntualidad como otros la calumnia: para dejar en evidencia al prójimo. Llega diez minutos antes, se instala en la espera como en un trono y desde allí administra miradas al reloj. No le mueve el respeto por el tiempo ajeno, por más que lo proclame, sino el modesto placer de ser acreedor de alguien. Privadlo de impuntuales y lo habréis dejado sin oficio.
+? ¿Qué motiva, según el autor, a este tipo de persona puntual? | Sentirse moralmente superior a los demás | El respeto sincero por los otros | El miedo a llegar tarde | La necesidad de estar solo
+? ¿Qué implica la última frase? | Necesita que otros lleguen tarde. | Perderá su trabajo por esperar. | Debería dedicarse a otra profesión. | Enseña a los demás a ser puntuales.
+# C2
+De los clásicos se dice que nunca terminan de decir lo que tienen que decir; lo que suele callarse es que rara vez se les deja empezar. Llegan a nuestras manos tan envueltos en prólogos, efemérides y veneración que abrirlos parece una descortesía. No es el olvido lo que los amenaza, sino esa reverencia que los embalsama. A un muerto ilustre se le llevan flores; a un vivo, en cambio, se le lleva la contraria.
+? ¿Cuál es, según el autor, el verdadero peligro para los clásicos? | El exceso de respeto | El olvido de los lectores | La falta de prólogos | Las malas traducciones
+? ¿Qué actitud defiende la última frase? | Discutir con los clásicos | Rendir homenaje a los autores | Leer solo a autores vivos | Rechazar los libros antiguos
+
+== listening
+# A1
+Hola, soy Carlos. Soy de México, pero vivo en Madrid. Soy cocinero. Tengo una hija de cuatro años.
+? ¿De dónde es Carlos? | De México | De Madrid | De Perú | De Argentina
+? ¿Cuántos años tiene su hija? | Cuatro | Catorce | Cinco | Tres
+# A1
+Buenos días. Quiero un café con leche y una tostada, por favor. No, zumo no, gracias. ¿Cuánto es? ¿Tres euros cincuenta? Aquí tiene.
+? ¿Qué bebe la persona? | Café con leche | Zumo | Té | Agua
+? ¿Cuánto paga? | 3,50 € | 3,15 € | 13,50 € | 5,30 €
+# A2
+Hola, Javi, soy Laura. Mira, el concierto de esta noche no es a las ocho, es a las nueve y media. Así que podemos cenar antes. ¿Quedamos a las siete y media delante del banco? Yo llevo las entradas. ¡Hasta luego!
+? ¿A qué hora empieza el concierto? | A las nueve y media | A las ocho | A las siete y media | A las nueve
+? ¿Dónde van a quedar? | Delante del banco | En el restaurante | En el concierto | En casa de Laura
+# A2
+Atención, por favor. El tren con destino a Valencia sale hoy del andén seis, no del andén cuatro. El tren saldrá con quince minutos de retraso. El vagón cafetería está cerrado, pero pueden comprar bebidas en la estación.
+? ¿Qué ha cambiado? | El andén | El destino | El día | El precio
+? ¿Qué problema hay en el tren? | No se puede comprar comida. | No hay asientos. | No tiene luz. | No va a Valencia.
+# B1
+Yo empecé a tocar el piano con cuarenta y cinco años. Mis hijos se reían, claro. El primer profesor me dijo que era demasiado mayor, así que me busqué otro. No voy a dar conciertos, ya lo sé, pero cuando llego cansada del trabajo y toco media hora, se me olvida todo. Ojalá hubiera empezado antes, aunque nunca es tarde.
+? ¿Qué hizo cuando el primer profesor la desanimó? | Cambió de profesor. | Dejó el piano. | Aprendió sola. | Se enfadó con sus hijos.
+? ¿Para qué le sirve tocar el piano? | Para relajarse | Para ganar dinero | Para dar conciertos | Para enseñar a sus hijos
+# B1
+Os recuerdo que la excursión del jueves se ha cambiado al viernes, porque el jueves van a cortar la carretera por obras. Saldremos a la misma hora, a las ocho, desde la puerta del instituto. Traed agua y calzado cómodo. La comida la pone la escuela, pero si alguien tiene alguna alergia, que me lo diga hoy mismo.
+? ¿Por qué se ha cambiado el día? | Por unas obras en la carretera | Por el mal tiempo | Por un examen | Por falta de autobuses
+? ¿Quién tiene que hablar hoy con el profesor? | Quien tenga alergia a algún alimento | Quien no tenga agua | Quien llegue tarde | Quien no pueda pagar
+# B2
+Me preguntan mucho cómo consigo escribir una novela cada dos años, como si hubiera un secreto. No lo hay. Me siento todos los días a la misma hora, con ganas o sin ellas, y la mayoría de lo que escribo lo tiro. La inspiración existe, no digo que no, pero es muy impuntual. Si la esperara, todavía estaría en el primer capítulo.
+? ¿Qué importancia da la persona a la inspiración? | Secundaria: lo esencial es la constancia. | Es lo más importante. | Niega que exista. | Solo aparece en el primer capítulo.
+? ¿Qué hace con la mayor parte de lo que escribe? | Lo desecha. | Lo publica. | Lo guarda para otra novela. | Lo enseña a sus amigos.
+# B2
+El ayuntamiento dice que las cámaras son para nuestra seguridad. No digo que no ayuden. Pero yo llevo treinta años en este barrio, y lo que lo hacía seguro eran las tiendas abiertas y la gente en la calle. Han cerrado la mitad de los comercios por los alquileres, y ahora nos ponen cámaras para vigilar unas aceras vacías. Me parece empezar la casa por el tejado.
+? Según esta persona, ¿qué hacía seguro el barrio? | La vida en la calle y los comercios | Las cámaras | La policía | Los alquileres altos
+? ¿Qué piensa de las cámaras? | No atacan la causa del problema. | Son demasiado caras. | Son ilegales. | Funcionan mejor que las tiendas.
+# C1
+Nos hemos acostumbrado a hablar del fracaso como si fuera una vitamina. Hay congresos enteros en los que empresarios triunfantes cuentan lo mucho que aprendieron arruinándose. Me encantaría, por una vez, escuchar a alguien que se arruinó y punto. Porque el fracaso enseña, no lo dudo, pero la matrícula no cuesta igual para todos: hay quien cae sobre un colchón y hay quien cae sobre el asfalto.
+? ¿Qué critica la persona que habla? | Una visión idealizada del fracaso | La falta de empresarios | El precio de los estudios | Que se hable poco del fracaso
+? ¿Qué significa la imagen del colchón y el asfalto? | No todos tienen los mismos medios para recuperarse. | Hay fracasos más divertidos que otros. | Hay que descansar tras un fracaso. | Los empresarios duermen mal.
+# C1
+Cuando restauras un cuadro, la tentación es que quede precioso. Y precisamente ahí está el peligro. Si mi trabajo se nota, malo; si nadie sospecha siquiera que he pasado por allí, casi peor, porque entonces he engañado a quien lo mira. Lo que buscamos es que de lejos no moleste y que de cerca se confiese. Es un oficio extraño: consiste en intervenir pidiendo perdón.
+? ¿Cómo debe ser una buena restauración según la experta? | Discreta de lejos, pero reconocible de cerca | Totalmente invisible | Muy llamativa | Más bella que el original
+? ¿Por qué sería malo que nadie la notara? | Sería una forma de engaño. | No se podría cobrar. | El cuadro perdería color. | El restaurador no sería famoso.
+# C2
+Su señoría nos ha obsequiado con cuarenta minutos de cifras, y yo se lo agradezco, porque pocas veces se ha callado tanto hablando tan largo. Ha dicho cuánto, ha dicho cuándo, y hasta ha dicho a qué hora. Lo que no ha dicho es quién lo paga. Será un descuido. Uno, que es de natural crédulo, está dispuesto a creer en los descuidos; en lo que ya le cuesta creer es en su asombrosa regularidad.
+? ¿Qué insinúa la persona que habla? | La omisión ha sido intencionada. | Las cifras son falsas. | El discurso ha sido demasiado corto. | El otro político es muy olvidadizo por su edad.
+? ¿Cuál es el tono de la intervención? | Irónico | Conciliador | Entusiasta | Neutro
+# C2
+De mi abuelo se decía que era hombre de pocas palabras, y se decía con admiración, como si detrás de cada silencio hubiera una catedral. Yo, que me senté a su lado muchas tardes, tengo mis dudas. A veces había una catedral, sí, y a veces no había más que un señor cansado que no había oído la pregunta. Hemos hecho del silencio un prestigio, y nadie se atreve ya a preguntarle si está vacío.
+? ¿Qué cuestiona la persona que habla? | Que el silencio sea siempre señal de profundidad | Que su abuelo fuera creyente | Que hablar poco sea de mala educación | Que las familias recuerden a sus mayores
+? ¿Qué representa la «catedral»? | Una supuesta riqueza interior | Un lugar que visitaba el abuelo | La religión de la familia | El cansancio de la vejez

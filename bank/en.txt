@@ -1,0 +1,197 @@
+== use
+A1.1 g She ___ a teacher. | is | are | am | be
+A1.1 g I ___ from Algeria. | am | is | are | be
+A1.1 v My father's sister is my ___. | aunt | uncle | cousin | niece
+A1.1 g This is Karim. ___ is my brother. | He | She | It | His
+A1.1 v The day after Monday is ___. | Tuesday | Thursday | Sunday | Wednesday
+A1.1 g There are two ___ in the room. | chairs | chair | a chair | chaires
+A1.1 v You drink water from a ___. | glass | plate | fork | knife
+A1.1 g ___ is your name? | What | Who | Where | How
+A1.2 g He ___ coffee every morning. | drinks | drink | drinking | are drink
+A1.2 g ___ you like football? | Do | Does | Are | Is
+A1.2 g I can ___ English and French. | speak | to speak | speaking | speaks
+A1.2 g The keys are ___ the table. | on | at | of | to
+A1.2 v It's very cold today. Put on your ___. | coat | sandals | sunglasses | swimsuit
+A1.2 v We buy bread at the ___. | bakery | library | pharmacy | post office
+A1.2 g I get up ___ seven o'clock. | at | on | in | to
+A1.2 g There isn't ___ milk in the fridge. | any | some | a | many
+A2.1 g We ___ to the beach last Saturday. | went | go | gone | have gone
+A2.1 g My brother is ___ than me. | taller | tall | the tallest | more tall
+A2.1 g Where ___ you yesterday evening? | were | was | are | did
+A2.1 g Take an umbrella. It ___ right now. | is raining | rains | rain | rained
+A2.1 v The train was late, so we ___ the start of the film. | missed | lost | forgot | left
+A2.1 v Can I ___ your pen for a minute? I'll give it back. | borrow | lend | sell | rent
+A2.1 g How ___ sugar do you need? | much | many | few | long
+A2.1 g I ___ my homework tomorrow morning. | am going to do | did | have done | was doing
+A2.2 g I have ___ been to London, but I'd like to go. | never | ever | yet | already
+A2.2 g If it rains tomorrow, we ___ at home. | will stay | stayed | would stay | have stayed
+A2.2 g You ___ wear a seat belt. It's the law. | must | might | can | would
+A2.2 g I was cooking when the phone ___. | rang | rings | ring | has rung
+A2.2 v I'm really ___ in history. I read about it all the time. | interested | interesting | interest | interests
+A2.2 v Please ___ off the lights when you leave. | turn | make | do | close
+A2.2 g She has lived here ___ 2015. | since | for | from | during
+A2.2 g This is the man ___ sold me the car. | who | which | whose | what
+B1.1 g If I ___ more time, I would learn Italian. | had | have | would have | will have
+B1.1 g The bridge ___ in 1890. | was built | built | has built | was building
+B1.1 g I used to ___ a lot of sweets as a child. | eat | eating | ate | eaten
+B1.1 g She asked me where I ___. | lived | do live | live I | living
+B1.1 v He ___ up smoking two years ago and feels much better. | gave | took | made | turned
+B1.1 v I'm looking ___ to seeing you next week. | forward | ahead | after | up
+B1.1 g He avoids ___ by bus because he gets sick. | travelling | to travel | travel | to travelling
+B1.1 v The radio was broken, so the shop gave me a full ___. | refund | receipt | bill | fine
+B1.2 g By the time we arrived, the film ___. | had already started | has already started | already starts | was already start
+B1.2 g You ___ have told me earlier! Now it's too late. | should | must | can | shall
+B1.2 g He speaks English well, ___ he has never lived abroad. | although | despite | because | unless
+B1.2 g I'm still not used to ___ up so early. | getting | get | got | have got
+B1.2 v We've ___ out of milk. Can you buy some? | run | gone | got | taken
+B1.2 v The manager is ill, so the meeting has been put ___ until Friday. | off | out | up | down
+B1.2 g My car needs ___. | repairing | repaired | to repair | repair it
+B1.2 v She has a lot of ___ in teaching: she started twenty years ago. | experience | experiences | experiments | expertises
+B2.1 g If you had called me, I ___ you. | would have helped | helped | had helped | will have helped
+B2.1 g He denied ___ the window. | breaking | to break | to have broken | break
+B2.1 g This time next week we ___ on the beach. | will be lying | lay | lie | have lain
+B2.1 g The suspect is believed ___ the country last night. | to have left | to leave | leaving | that he left
+B2.1 v Orders fell sharply and the factory had to lay ___ fifty workers. | off | out | down | up
+B2.1 v His explanation didn't make ___ to me. | sense | meaning | reason | mind
+B2.1 g Not only ___ late, but he also forgot the documents. | was he | he was | did he | he did
+B2.1 v There was ___ traffic on the motorway this morning. | heavy | strong | big | hard
+B2.2 g I wish I ___ so much last night; I feel awful. | hadn't eaten | didn't eat | haven't eaten | wouldn't eat
+B2.2 g Hardly ___ the house when it started to snow. | had we left | we had left | we left | have we left
+B2.2 g The doctor recommended that he ___ more exercise. | take | taking | to take | to have taken
+B2.2 g The report, ___ was published in May, caused a scandal. | which | that | what | it
+B2.2 v The new law will come into ___ next January. | force | power | work | strength
+B2.2 v I can't put up ___ this noise any longer. | with | to | for | against
+B2.2 v During the meeting she came ___ with a brilliant solution. | up | over | on | across
+B2.2 g It's high time you ___ looking for a job. | started | have started | will start | starting
+C1.1 g ___ had I seen such a beautiful landscape. | Never before | Before never | Ever before | Not ever
+C1.1 g Had I known about the delay, I ___ home so early. | wouldn't have left | won't leave | hadn't left | didn't leave
+C1.1 v The evidence was ___; nobody could doubt his guilt. | overwhelming | overcoming | overlooking | overtaking
+C1.1 v "It's nothing serious," said the minister, playing ___ the crisis. | down | up | out | off
+C1.1 g He talks as though he ___ everything, which he certainly doesn't. | knew | has known | will know | had been knowing
+C1.1 v Her latest novel has received widespread critical ___. | acclaim | claim | applaud | proclaim
+C1.1 g So ___ that the match had to be cancelled. | heavy was the rain | the rain was heavy | heavy the rain was | was heavy the rain
+C1.1 v I'll do it, but I have serious ___ about the plan. | reservations | reserves | conservations | preservations
+C1.2 g Were the company ___ bankrupt, thousands would lose their jobs. | to go | going | gone | go
+C1.2 g Under no circumstances ___ this door be opened. | should | it should | that | does
+C1.2 v The talks reached a ___, with neither side willing to give way. | deadlock | deadline | landmark | milestone
+C1.2 v He has a ___ for finding bargains wherever he goes. | knack | hint | clue | grip
+C1.2 v The scandal ___ his reputation for good. | tarnished | garnished | vanished | banished
+C1.2 g Try ___ he might, he couldn't lift the box. | as | that | so | even
+C1.2 g The painting, ___ by the museum for years, turned out to be a fake. | treasured | treasuring | was treasured | had treasured
+C1.2 v The teacher's comments were meant to ___ debate, not to end it. | foster | hinder | refrain | deter
+C2.1 v We can't keep avoiding the problem: it's time to grasp the ___. | nettle | thorn | rose | needle
+C2.1 v His speech was so ___ that half the audience fell asleep. | soporific | euphoric | prolific | scenic
+C2.1 g Little ___ that the decision would change her life. | did she suspect | she suspected | had suspected she | she did suspect
+C2.1 g Be that as it ___, we still have to pay. | may | can | will | does
+C2.1 v The witness's account was ___ with inconsistencies. | riddled | muddled | rippled | fiddled
+C2.1 v She's a ___ reader: she gets through five books a week. | voracious | ferocious | spacious | vicarious
+C2.1 v The plan was ___ from the start and never stood a chance. | doomed | deemed | dimmed | dawned
+C2.1 g ___ it not been for your help, I would have failed. | Had | If | Should | Were
+C2.2 v He was ___ about his role in the affair, answering every question evasively. | cagey | candid | brazen | jaunty
+C2.2 v The critic damned the play with faint ___. | praise | applause | honour | approval
+C2.2 v The two accounts of the accident simply don't ___. | tally | rally | dally | sully
+C2.2 v The proposal was given short ___ by the committee and never discussed again. | shrift | thrift | drift | shift
+C2.2 g Far ___ it from me to criticise, but the roof is leaking. | be | is | was | being
+C2.2 v The film is little more than a ___ attempt to cash in on nostalgia. | crass | brisk | terse | lithe
+C2.2 v After weeks of ___, unable to choose, she finally accepted the job. | vacillating | vacating | validating | ventilating
+C2.2 g He is not so much a writer ___ a businessman who happens to write. | as | than | rather | like
+
+== reading
+# A1.1
+Hello! My name is Lina. I am ten years old. I live in Khenchela with my mother, my father and my two brothers. I have a small white cat. Her name is Luna.
+? How many brothers does Lina have? | Two | One | Three | Ten
+? Who is Luna? | A cat | A sister | A friend | A mother
+# A1.2
+Sam works in a hotel. He starts at 8 o'clock and finishes at 4 o'clock. He goes to work by bus because he doesn't have a car. On Fridays he doesn't work. He plays tennis with his friend Omar and then they eat pizza.
+? How does Sam go to work? | By bus | By car | On foot | By taxi
+? What does Sam do on Fridays? | He plays a sport. | He works in a hotel. | He cooks pizza at work. | He buys a car.
+# A2.1
+Hi Nadia! Thanks for your message. Sorry I didn't answer yesterday, but I was at my cousin's wedding. It was great! We danced until midnight and the food was delicious. I'm very tired today, so I can't come to the gym. Shall we go on Wednesday instead? Love, Sara
+? Why didn't Sara answer yesterday? | She was at a family party. | She was ill. | She was at the gym. | She lost her phone.
+? What does Sara want to do? | Go to the gym another day | Go to the gym today | Dance on Wednesday | Stop going to the gym
+# A2.2
+City Library: new rules. From 1 March, you can borrow up to six books at a time, not four. You can keep them for three weeks. If you bring them back late, you will not pay any money, but you won't be able to borrow more books for seven days. Children under 12 need a card signed by a parent.
+? What happens if you return a book late? | You can't borrow books for a week. | You pay some money. | You lose your card for ever. | A parent must sign a form.
+? What is different from 1 March? | People can take more books home. | People can keep books for less time. | Children can't use the library. | The library is closed for three weeks.
+# B1.1
+When I left my office job to open a small café, my friends thought I was crazy. The first six months were awful: I worked fourteen hours a day and earned almost nothing. I nearly gave up. Then a local journalist wrote about my grandmother's cake recipe, and suddenly there was a queue outside the door. I still work hard, and I'm certainly not rich, but I wouldn't go back to an office for any money.
+? What changed the situation for the café? | An article in the press | Help from friends | A new office nearby | Shorter opening hours
+? How does the writer feel now? | Happy with the choice | Sorry to have left the office | Proud of becoming rich | Ready to give up
+# B1.2
+More and more towns are closing their centres to cars on Sundays. Shop owners often protest at first, afraid that customers will stay away. However, studies in several cities show that people who arrive on foot or by bike tend to visit more often and, over a month, spend slightly more than drivers do. The real difficulty is elsewhere: unless buses run frequently, residents of the suburbs simply cannot get in.
+? According to the text, what do the studies suggest about shop owners' fears? | They are mostly not justified. | They are completely right. | They are only true on Sundays. | They have never been examined.
+? What is the main problem with car-free Sundays? | Poor public transport for some people | Too many bikes in the centre | Lower spending by visitors | Protests from residents
+# B2.1
+For years we were told to walk 10,000 steps a day. Few people realise that the figure did not come from a laboratory but from a marketing campaign: in the 1960s a Japanese company named its new pedometer, roughly translated, "the 10,000-step meter". Recent research suggests that the health benefits rise quickly up to about 7,000 steps and then level off. That is no reason to sit down once you reach that number; it simply means that those who fall short of 10,000 need not feel they have failed.
+? Where does the 10,000-step figure come from? | An advertising idea | A medical experiment | A government rule | An athletes' habit
+? What is the writer's main message? | Walking less than 10,000 steps is still worthwhile. | Walking has no real effect on health. | People should stop after 7,000 steps. | Pedometers give wrong results.
+# B2.2
+The open-plan office was sold to us as a recipe for collaboration. Knock down the walls, the argument went, and ideas will flow. Yet when researchers fitted volunteers with sensors before and after such a move, they found that face-to-face conversation fell by around seventy per cent, while messages soared. Deprived of privacy, people built their own: headphones, fixed stares, a studied air of being busy. The savings on rent, of course, were real enough.
+? What did the researchers find? | Staff talked to each other less. | Staff sent fewer messages. | Staff became more creative. | Staff refused to wear sensors.
+? What does the last sentence imply? | The true benefit was financial. | Rent went up after the move. | Companies regretted the savings. | The study was too expensive.
+# C1.1
+It is tempting to regard the dictionary as a judge, handing down verdicts on what may and may not be said. Lexicographers themselves tend to wince at the notion. Their trade is closer to that of the naturalist, who records the species he finds without scolding them for existing. When a dictionary admits a word that purists loathe, it is not bestowing a medal; it is merely conceding that the creature has been sighted too often to ignore.
+? How do lexicographers see their role, according to the text? | As observers of usage | As guardians of correctness | As inventors of words | As critics of purists
+? What does including a hated word in a dictionary show? | That it is widely used | That it is officially approved | That it is elegant | That it will soon disappear
+# C1.2
+Nostalgia was once a diagnosis. Swiss physicians of the seventeenth century coined the term for mercenaries who sickened, and occasionally died, far from their mountains; remedies ranged from leeches to a prompt return home. Only later did the word drift from place to time, from a home one might regain to a past one cannot. It is perhaps this very impossibility that makes the modern strain so marketable. No product can disappoint us by failing to restore what we never seriously expected to get back.
+? How did the meaning of "nostalgia" change? | From longing for a place to longing for a past | From a marketing term to a medical one | From a pleasant feeling to an illness | From missing people to missing objects
+? Why, in the writer's view, does nostalgia sell so well? | Buyers don't truly expect it to deliver. | It reminds buyers of real illnesses. | It really brings the past back. | Its products are better made.
+# C2.1
+Of all the virtues, consistency is surely the most overrated. We applaud the statesman who has not altered an opinion in forty years, as though the facts had shown him the courtesy of standing equally still. The turncoat, by contrast, is pilloried, though he may have done nothing worse than notice something. I do not plead for the weathervane, which turns for no better reason than that it is pushed; I ask only that we stop mistaking rust for backbone.
+? What does "mistaking rust for backbone" criticise? | Taking an inability to change for strength of character | Changing one's mind whenever others insist | Admiring politicians who are too old | Confusing courage with cruelty
+? What is the writer's attitude to the "weathervane"? | It is not what the writer is defending. | It is the ideal politician. | It is the same as the statesman. | It is unfairly praised by voters.
+# C2.2
+The biographer's besetting temptation is to make the life rhyme: to find in the nursery the seed of the masterpiece, and in the masterpiece the ghost of the nursery. Lives, inconveniently, are lived in prose. The honest practitioner must therefore resist the very symmetries that readers relish, leaving in the longueurs, the false starts, the decade in which nothing of note occurred save rent and toothache. That such candour rarely troubles the bestseller lists should surprise no one; that it is so seldom remarked upon by reviewers is rather less forgivable.
+? What does "make the life rhyme" mean here? | Impose a neat pattern on events | Write the biography in verse | Praise the subject excessively | Compare two different lives
+? Whom does the writer chiefly blame at the end? | Reviewers, for rarely noticing honesty | Readers, for buying too few books | Publishers, for controlling the bestseller lists | Biographers, for including dull details
+
+== listening
+# A1.1
+Hello. My name is Tom. I am from Canada. I am a doctor. I have one son. His name is Ben, and he is six.
+? What is Tom's job? | Doctor | Teacher | Driver | Cook
+? How old is Ben? | Six | Five | Seven | Sixteen
+# A1.2
+Good morning. I'd like a cheese sandwich and a small orange juice, please. No coffee, thank you. How much is it? Four pounds fifty? Here you are.
+? What does the person want to drink? | Orange juice | Coffee | Water | Tea
+? How much does it cost? | £4.50 | £4.15 | £5.40 | £14.50
+# A2.1
+Hi Mark, it's Julie. I'm at the station, but my train is forty minutes late because of the snow. Don't wait for me at the café. I'll take a taxi and meet you at the cinema at eight. See you there!
+? Why is Julie late? | Because of the weather | Because she missed the train | Because the taxi didn't come | Because she is at the café
+? Where will Julie and Mark meet? | At the cinema | At the station | At the café | In a taxi
+# A2.2
+Welcome to the City Museum. Today the second floor is closed because we are painting the rooms. The guided tour starts at half past ten here at the main entrance. It's free, but you have to take a ticket from the desk. Please don't use flash when you take photos.
+? What must visitors do to join the tour? | Get a ticket | Pay at the desk | Go to the second floor | Book the day before
+? What does the speaker say about photos? | They are allowed without flash. | They are not allowed. | They cost extra. | They are allowed on the second floor only.
+# B1.1
+I started running because my doctor told me to, and honestly I hated it. After two minutes I couldn't breathe. What helped was finding a group near my house. When people are waiting for you, you can't just stay in bed. Now, a year later, I've finished my first ten-kilometre race. I was nearly the last one, but I've never been so proud.
+? What helped the speaker to continue running? | Running with other people | Advice from the doctor | Buying better shoes | Winning a race
+? What does the speaker say about the race? | It went slowly but felt great. | It was cancelled. | It was too easy. | It was a disappointment.
+# B1.2
+This is a message for passengers on flight two one six to Madrid. The flight has been delayed by about two hours due to a technical problem, not the weather as we announced earlier. You can collect a free meal voucher at gate fourteen if you show your boarding card. If you have a connecting flight, please don't queue here; go directly to the transfer desk on the ground floor.
+? What was wrong in the earlier announcement? | The reason for the delay | The flight number | The gate number | The length of the delay
+? Who should go to the ground floor? | People taking another flight afterwards | People who want a meal | People without a boarding card | Everybody on the flight
+# B2.1
+People assume that because I make documentaries about animals, I must be incredibly patient. The truth is that I'm terribly restless. What I've learned isn't patience, it's planning. If you know that the foxes come out at dusk, there's no point in sitting in the mud from noon. My worst habit, actually, is that I get so caught up in the filming that I forget to simply look at what's in front of me.
+? What does the speaker say about patience? | It is not really the quality they rely on. | It is the secret of the job. | It can be learned from foxes. | It is more important than planning.
+? What does the speaker regret? | Not always enjoying the moment | Arriving too late to film | Working with animals | Planning too much
+# B2.2
+Now, the council's proposal to charge visitors for entering the old town has been presented as a green measure. I'm not convinced. If the aim were really to cut pollution, you would tax the cruise ships, which bring in most of it, rather than the family that comes in by train for the afternoon. I'm not against a fee as such. I'd just like someone to be honest about what it's for, which, as far as I can see, is filling a hole in the budget.
+? What does the speaker think the fee is really for? | Raising money | Reducing pollution | Limiting cruise ships | Helping families
+? What is the speaker's position on fees in general? | Acceptable if the purpose is clear | Always wrong | Necessary for train passengers | Too low to be useful
+# C1.1
+When we interviewed the volunteers a year later, something odd emerged. Those who had been paid for taking part remembered the experiment as dull, whereas those who had received next to nothing described it as rather fascinating. It's a classic pattern. If you can't point to the money, you have to come up with some other reason for having given up your afternoon, and the most flattering one is that you were enjoying yourself.
+? Which volunteers remembered the experiment more positively? | Those who were hardly paid | Those who were well paid | Those interviewed twice | Those who left early
+? How does the speaker explain this? | They needed to justify their time to themselves. | They had been given an easier task. | They wanted to be invited again. | They were naturally more curious.
+# C1.2
+I've been asked whether translation is a form of betrayal, and I usually say that I should be so lucky. Betrayal implies intimacy, a secret you were trusted with. Most days it's closer to moving house: you wrap everything carefully, you label the boxes, and still, when you unpack at the other end, the lamp that looked splendid in the old living room is suddenly absurd in the new one. So you put it somewhere else. The clumsy translator is the one who insists on keeping it by the window.
+? What does the lamp stand for? | An expression that doesn't work in the new language | An error made by the author | A word that has been lost | The translator's personal style
+? What marks a bad translator, according to the speaker? | Refusing to adapt | Changing too much | Working too quickly | Not knowing the author
+# C2.1
+There's a certain kind of apology that has flourished of late, the one that begins, "I'm sorry if anyone was offended." It's a marvellous piece of engineering, really. That little "if" casts doubt on whether any harm was done, while "anyone" suggests that the injured party is some hypersensitive soul whose existence remains to be proven. By the end of the sentence, the speaker has not so much owned up as graciously forgiven the rest of us for making a fuss.
+? What is the speaker's tone? | Ironic | Admiring | Regretful | Neutral
+? According to the speaker, what does this kind of apology really do? | Shifts the fault onto those who complained | Admits the full extent of the harm | Identifies the injured person | Puts an end to the argument fairly
+# C2.2
+My predecessor in this chair was fond of saying that economics had predicted nine of the last five recessions. It got a laugh, and it let us all off the hook. But I've come to think the joke is subtly pernicious. It implies that our failing is one of excess zeal, that we cry wolf. The record shows quite the reverse: on the eve of nearly every downturn, the consensus was serene. We don't cry wolf. We compliment the wolf on its coat.
+? Why does the speaker object to the joke? | It misrepresents the kind of mistake economists make. | It insults the previous professor. | It is no longer found funny. | It exaggerates the number of recessions.
+? What does "we compliment the wolf on its coat" suggest? | Economists fail to recognise danger. | Economists warn too often. | Economists are paid by the powerful. | Economists enjoy taking risks.

@@ -1,0 +1,197 @@
+== use
+A1.1 g Je ___ algérien. | suis | es | est | ai
+A1.1 g Elle ___ douze ans. | a | est | as | fait
+A1.1 g C'est ___ maison. | une | un | des | le
+A1.1 v Le jour après lundi, c'est ___. | mardi | jeudi | dimanche | mercredi
+A1.1 g Comment ___-tu ? | t'appelles | s'appelle | appelle | vous appelez
+A1.1 v La sœur de ma mère est ma ___. | tante | cousine | grand-mère | nièce
+A1.1 g Nous ___ français à l'école. | parlons | parlez | parlent | parle
+A1.1 v Pour écrire, j'utilise un ___. | stylo | verre | lit | manteau
+A1.2 g Je ne mange ___ de viande. | pas | non | rien | aucun
+A1.2 g Il va ___ marché le samedi. | au | à la | à | aux
+A1.2 g Ce soir, nous ___ regarder un film. | allons | avons | sommes | allez
+A1.2 g Je voudrais ___ eau, s'il vous plaît. | de l' | du | des | de la
+A1.2 g Marie et Paul ___ leurs devoirs. | font | faites | fait | faisons
+A1.2 v On achète des médicaments à la ___. | pharmacie | boulangerie | librairie | gare
+A1.2 v Il pleut : prends ton ___. | parapluie | maillot de bain | oreiller | assiette
+A1.2 g Voici Léa et ___ frère. | son | sa | ses | la
+A2.1 g Hier, elle ___ au cinéma. | est allée | a allé | est allé | va aller
+A2.1 g Mon sac est ___ lourd que le tien. | plus | très | mieux | beaucoup
+A2.1 g Quand j'étais petit, je ___ dans un village. | vivais | vis | vivrai | vivre
+A2.1 g — Tu connais Karim ? — Oui, je ___ connais bien. | le | lui | l' | la
+A2.1 v J'ai raté le bus, alors je suis arrivé en ___. | retard | avance | heure | temps
+A2.1 v Le contraire de « vendre », c'est ___. | acheter | prêter | donner | perdre
+A2.1 g Nous avons ___ nos amis à la gare. | attendu | attendre | attendé | attendus
+A2.1 g J'habite ici ___ trois ans. | depuis | pendant que | dans | il y a
+A2.2 g Demain, il ___ beau dans le sud. | fera | faisait | a fait | ferais
+A2.2 g C'est le film ___ j'ai vu hier. | que | qui | dont | où
+A2.2 g — Tu vas à la poste ? — Oui, j'___ vais. | y | en | le | lui
+A2.2 g S'il fait beau demain, nous ___ à la plage. | irons | irions | allions | sommes allés
+A2.2 g J'ai téléphoné à ma mère et je ___ ai tout raconté. | lui | la | l' | leur
+A2.2 v Je n'ai pas d'argent sur moi. Tu peux m'en ___ ? Je te rends tout demain. | prêter | emprunter | louer | voler
+A2.2 v Il a mal aux dents, il doit aller chez le ___. | dentiste | boucher | coiffeur | facteur
+A2.2 g Il est tombé pendant qu'il ___ du vélo. | faisait | fait | fera | a fait
+B1.1 g Il faut que tu ___ à l'heure. | sois | es | seras | être
+B1.1 g Si j'avais de l'argent, je ___ un tour du monde. | ferais | ferai | faisais | fasse
+B1.1 g C'est un problème ___ on parle beaucoup. | dont | que | qui | auquel
+B1.1 g Le musée ___ par le ministre hier. | a été inauguré | est inauguré | a inauguré | inaugurait
+B1.1 v J'ai enfin ___ mon permis de conduire ! | obtenu | soutenu | détenu | retenu
+B1.1 v Elle a ___ d'emploi : elle travaille maintenant dans une banque. | changé | échangé | remplacé | tourné
+B1.1 g Il m'a demandé ___ je voulais boire. | ce que | que | qu'est-ce que | quoi
+B1.1 g Elle est partie sans ___ au revoir. | dire | disant | dit | à dire
+B1.2 g Quand je suis arrivé, le train ___ déjà parti. | était | est | a | avait
+B1.2 g Bien qu'il ___ malade, il est venu travailler. | soit | est | sera | était
+B1.2 g Je te donnerai la réponse dès que je l'___. | aurai | ai | aurais | aie
+B1.2 g Elle s'est blessée en ___ le sport. | pratiquant | pratiquer | pratiqué | pratiquante
+B1.2 v Je n'arrive pas à me ___ à la chaleur. | habituer | habiter | habiller | servir
+B1.2 v Il a pris une décision sans ___ compte de mon avis. | tenir | avoir | faire | mettre
+B1.2 g Les fleurs que j'ai ___ sont fanées. | achetées | acheté | achetés | acheter
+B1.2 v En raison de la grève, plusieurs trains ont été ___. | supprimés | effacés | éteints | vidés
+B2.1 g Si tu m'avais prévenu, je ___ venu te chercher. | serais | serai | étais | aurais
+B2.1 g Voici le collègue avec ___ je travaille. | qui | que | dont | quoi
+B2.1 g Il a agi ainsi de peur qu'on ne le ___. | reconnaisse | reconnaît | reconnaîtra | reconnaissait
+B2.1 g Je doute qu'elle ___ la vérité. | sache | sait | saura | savait
+B2.1 v Malgré les critiques, le maire refuse de ___ en question son projet. | remettre | tenir | rendre | prendre
+B2.1 v Cette entreprise fait ___ à de graves difficultés. | face | tête | front | part
+B2.1 g Plus on attend, ___ ce sera difficile. | plus | le plus | mieux | autant
+B2.1 v Le témoin a fini par ___ qu'il avait menti. | avouer | accuser | vouer | louer
+B2.2 g La réunion à ___ j'ai assisté était interminable. | laquelle | lequel | quelle | dont
+B2.2 g Il est parti sans que personne ne s'en ___ compte. | rende | rend | rendait | rendra
+B2.2 g ___ riche qu'il soit, il n'est pas heureux. | Si | Bien | Quoi | Même
+B2.2 g C'est le seul livre qui ___ vraiment ému. | m'ait | m'a eu | m'aurai | m'avoir
+B2.2 v Le gouvernement a pris des ___ pour limiter l'inflation. | mesures | mesurages | marches | allures
+B2.2 v Son discours était truffé ___ erreurs. | d' | par des | aux | en
+B2.2 v Il ne faut pas ___ les choses en noir : tout s'arrangera. | voir | mettre | prendre | faire
+B2.2 g D'après le journal, l'accident ___ trois blessés hier soir. | aurait fait | ferait | fasse | fera
+C1.1 g Quoi que vous ___, il ne changera pas d'avis. | disiez | dites | direz | disez
+C1.1 g À peine ___-il sorti que l'orage éclata. | était | a | soit | sera
+C1.1 v Ses arguments, bien que séduisants, ne ___ pas à l'examen. | résistent | persistent | insistent | désistent
+C1.1 v Il a essayé de noyer le ___ pour éviter de répondre. | poisson | bateau | chat | canard
+C1.1 g Nul n'est ___ ignorer la loi. | censé | sensé | pensé | censuré
+C1.1 v Cette réforme a ___ un tollé dans tout le pays. | suscité | ressuscité | incité | sollicité
+C1.1 g Elle s'est ___ les mains avant de passer à table. | lavé | lavée | lavées | laver
+C1.1 g Pour peu qu'on lui ___ confiance, il fait des merveilles. | fasse | fait | fera | ferait
+C1.2 g Eût-il été prévenu, il ne ___ pas venu. | serait | sera | est | soit
+C1.2 g Il n'est pas de jour ___ elle ne pense à lui. | où | quand | dont | lequel
+C1.2 v Le ministre a ___ court à la rumeur en publiant les chiffres. | coupé | mis | taillé | tranché
+C1.2 v Son humour ___ ne fait pas l'unanimité : il blesse souvent. | caustique | acoustique | rustique | mystique
+C1.2 v Les deux récits ne ___ pas : l'un des témoins ment. | concordent | concourent | concèdent | conjuguent
+C1.2 g Les efforts qu'il a ___ pour réussir sont admirables. | dû faire | dus faire | dû faits | dus faits
+C1.2 v Il a été nommé à ce poste de but en ___, sans explication. | blanc | noir | clair | franc
+C1.2 g Il s'en est fallu de peu qu'elle ne ___ le train. | manque | manquait | manquera | manquerait
+C2.1 v Loin d'être laconique, son compte rendu est d'une ___ épuisante. | prolixité | proximité | concision | probité
+C2.1 v Il s'est fait ___ par des promesses mirobolantes. | berner | cerner | hiverner | ternir
+C2.1 g Il aurait fallu que nous le ___ plus tôt. | sussions | savions | saurions | sûmes
+C2.1 g Force ___ de constater que le projet a échoué. | est | fait | soit | a
+C2.1 v À force d'atermoiements, le comité a laissé le conflit ___. | s'envenimer | s'enivrer | s'enticher | s'enrôler
+C2.1 v Elle a accepté cette corvée de guerre ___. | lasse | lâche | basse | vaine
+C2.1 v Ce n'est qu'un ___ : l'argument paraît juste, mais il est trompeur. | sophisme | aphorisme | syllabisme | solécisme
+C2.1 g Cette erreur, pour minime qu'elle ___, a tout compromis. | fût | était | fut | serait
+C2.2 v Le vieil avocat, ___ à toutes les ruses, ne se laissa pas surprendre. | rompu | perclus | féru | imbu
+C2.2 v Ses propos ___ cachaient mal une profonde hostilité. | patelins | pantelants | mutins | palatins
+C2.2 g Il n'en ___ mais : l'erreur ne venait pas de lui. | pouvait | savait | voulait | devait
+C2.2 v Le critique n'a eu de cesse de ___ les travers de son époque. | brocarder | broder | brader | bricoler
+C2.2 g ___ s'en faut qu'il ait terminé : il n'en est qu'au début. | Tant | Autant | Si | Plus
+C2.2 v Il a battu sa ___ en public, reconnaissant enfin ses torts. | coulpe | coupe | couple | croupe
+C2.2 v Sa réputation était ___ : on la disait achetée. | sujette à caution | sujette au caution | objet de caution | en caution de sujet
+C2.2 g Vous eussiez dû venir, ne ___-ce qu'un instant. | fût | fut | soit | était
+
+== reading
+# A1.1
+Bonjour ! Je m'appelle Yanis. J'ai onze ans et j'habite à Alger. J'ai une sœur, elle s'appelle Inès. Mon sport préféré, c'est le football. J'ai un chien noir, Max.
+? Quel âge a Yanis ? | Onze ans | Dix ans | Douze ans | Un an
+? Qui est Max ? | Un chien | Un frère | Un ami | Un professeur
+# A1.2
+Samia travaille dans une école. Le matin, elle prend le bus à sept heures et demie. À midi, elle mange à la cantine avec les enfants. Le vendredi, elle ne travaille pas : elle fait les courses et elle prépare un gâteau pour sa famille.
+? Où mange Samia à midi ? | À l'école | Au restaurant | À la maison | Dans le bus
+? Que fait Samia le vendredi ? | Elle cuisine. | Elle travaille. | Elle mange à la cantine. | Elle prend le bus de sept heures.
+# A2.1
+Salut Mehdi ! Merci pour ton invitation, mais je ne peux pas venir samedi : mes grands-parents arrivent de Constantine et nous allons déjeuner ensemble. Est-ce que tu es libre dimanche après-midi ? On peut aller à la piscine. Mon frère peut nous emmener en voiture. À bientôt ! Rayan
+? Pourquoi Rayan ne vient-il pas samedi ? | Il voit sa famille. | Il va à la piscine. | Il est à Constantine. | Il n'a pas de voiture.
+? Que propose Rayan ? | De faire une activité un autre jour | De déjeuner chez Mehdi | D'aller à Constantine | De venir samedi soir
+# A2.2
+Résidence Les Oliviers. Chers voisins, l'ascenseur sera en panne du 3 au 6 mai. Un technicien doit changer une pièce importante. Si vous avez des difficultés pour monter vos courses, appelez le gardien : il vous aidera entre 9 h et 18 h. Merci de ne pas laisser de vélos dans l'escalier pendant cette période.
+? Que se passe-t-il du 3 au 6 mai ? | On ne peut pas utiliser l'ascenseur. | Le gardien est absent. | L'escalier est fermé. | Il est interdit de faire des courses.
+? Que peut faire le gardien ? | Aider à porter les courses | Réparer l'ascenseur | Garder les vélos | Travailler la nuit
+# B1.1
+Il y a deux ans, j'ai décidé de ne plus acheter de vêtements neufs. Au début, c'était pour faire des économies. Puis j'ai pris goût aux marchés et aux boutiques d'occasion : on y trouve des pièces originales que personne d'autre ne porte. Mes amis se moquaient de moi ; maintenant, ils me demandent des adresses. La seule chose que j'achète encore neuve, ce sont les chaussures.
+? Pourquoi l'auteur a-t-il commencé ? | Pour dépenser moins | Pour imiter ses amis | Pour protéger la nature | Pour ouvrir une boutique
+? Comment les amis ont-ils réagi avec le temps ? | Ils s'y intéressent à présent. | Ils se moquent encore de lui. | Ils ne lui parlent plus. | Ils lui vendent leurs vêtements.
+# B1.2
+Dans certaines écoles, les élèves cultivent un potager. On pourrait croire que c'est une simple distraction. Pourtant, les enseignants remarquent que des enfants peu à l'aise en classe y prennent confiance : ils mesurent, comptent, observent, sans avoir l'impression de travailler. Reste un obstacle : pendant les vacances d'été, quand les légumes ont le plus besoin d'eau, il n'y a plus personne pour les arroser.
+? Quel avantage les enseignants constatent-ils ? | Certains élèves prennent de l'assurance. | Les élèves mangent mieux. | Les élèves se reposent. | Les cours sont plus courts.
+? Quelle est la difficulté mentionnée ? | L'entretien du jardin en été | Le prix des légumes | Le manque de place | Le refus des parents
+# B2.1
+On accuse volontiers les écrans de nous voler le sommeil à cause de leur lumière bleue. L'explication est commode, mais incomplète. Plusieurs chercheurs estiment que cette lumière ne retarde l'endormissement que de quelques minutes. Ce qui nous tient éveillés, c'est surtout ce que nous y faisons : un message professionnel, une série au suspense bien dosé, une dispute en ligne. Autrement dit, des lunettes filtrantes ne serviront pas à grand-chose si l'on continue de lire ses courriels au lit.
+? Que pense l'auteur de l'effet de la lumière bleue ? | Il est réel mais limité. | Il est la cause principale. | Il n'a jamais été étudié. | Il est bénéfique.
+? Que conseille indirectement le texte ? | De changer ses habitudes avant de dormir | D'acheter des lunettes filtrantes | De regarder des séries plus calmes | De travailler plus tard
+# B2.2
+Le télétravail devait vider les métropoles ; il a surtout redessiné leurs banlieues. Ceux qui ont franchi le pas ne se sont guère installés au fond des campagnes, mais à une heure de train, assez loin pour avoir un jardin, assez près pour honorer la réunion du mardi. Les petites villes concernées s'en félicitent, tandis que leurs habitants de longue date, eux, voient les loyers s'envoler et goûtent modérément ce regain d'intérêt.
+? Où se sont surtout installés les télétravailleurs ? | À distance raisonnable des grandes villes | Au cœur des campagnes isolées | Dans le centre des métropoles | À l'étranger
+? Que ressentent les anciens habitants ? | Un certain mécontentement | Un grand enthousiasme | Une totale indifférence | De la fierté
+# C1.1
+On prête aux proverbes une sagesse que leur seule ancienneté semble garantir. Il suffit pourtant de les mettre côte à côte pour que l'édifice vacille : « l'habit ne fait pas le moine », certes, mais « on reconnaît l'arbre à ses fruits » ; « qui se ressemble s'assemble », à moins que les contraires ne s'attirent. Le proverbe ne nous guide pas ; il vient, après coup, donner à nos choix l'allure d'une évidence.
+? Que démontre l'auteur en juxtaposant des proverbes ? | Qu'ils se contredisent | Qu'ils viennent tous du même pays | Qu'ils sont mal traduits | Qu'ils sont trop anciens pour être compris
+? Selon l'auteur, à quoi sert réellement un proverbe ? | À justifier une décision déjà prise | À prendre de meilleures décisions | À transmettre une morale stable | À convaincre un adversaire
+# C1.2
+La ruine n'émeut que si elle est vieille. Personne ne s'attarde, rêveur, devant un centre commercial éventré ; on détourne les yeux, on réclame les bulldozers. C'est que la ruine antique nous flatte : elle a l'élégance de désigner d'autres coupables que nous, des barbares, des siècles. Le bâtiment abandonné d'avant-hier, lui, a la grossièreté d'être notre contemporain et de nous présenter la facture.
+? Pourquoi la ruine récente nous dérange-t-elle ? | Elle nous renvoie à notre propre responsabilité. | Elle est dangereuse pour les passants. | Elle coûte cher à détruire. | Elle ressemble trop aux ruines antiques.
+? Que signifie ici « nous présenter la facture » ? | Nous mettre face aux conséquences de nos actes | Nous demander de payer une visite | Nous rappeler le prix des travaux antiques | Nous proposer un achat
+# C2.1
+Il est des modesties qui sont des embuscades. « Je n'y connais rien », glisse l'érudit avant de vous ensevelir sous trois siècles de références ; et vous voilà doublement vaincu, par son savoir d'abord, par sa grâce ensuite. On pardonnerait plus aisément au fat, dont la vanité, étalée au grand jour, a du moins la politesse de prêter à rire. L'autre exige que l'on admire jusqu'à l'effort qu'il fait pour n'être pas admiré.
+? Quelle attitude l'auteur dénonce-t-il ? | La fausse modestie | L'ignorance | La vantardise naïve | La timidité
+? Pourquoi le « fat » est-il jugé préférable ? | Son défaut est visible et ridicule. | Il est réellement plus savant. | Il est plus poli avec les érudits. | Il cherche à se corriger.
+# C2.2
+On ne relit pas, dit-on, deux fois le même livre ; formule qui a le tort de flatter le lecteur, comme si lui seul avait mûri. Il arrive pourtant que ce soit l'inverse et que le livre, resté jeune, nous toise. Telle page que nous annotions jadis d'un « bien vu ! » protecteur nous découvre aujourd'hui l'étendue de ce que nous n'y avions point vu. On referme alors le volume avec l'inconfort de qui, croyant rendre visite à un ancien élève, se retrouve au tableau.
+? Que reproche l'auteur à la formule citée ? | De supposer que seul le lecteur progresse | De décourager la relecture | D'être mal attribuée | De nier la valeur des livres anciens
+? Que suggère l'image finale ? | Le lecteur redevient celui qui a tout à apprendre. | Le lecteur est fier de ses anciens élèves. | Le livre a perdu son autorité. | Le lecteur regrette ses années d'école.
+
+== listening
+# A1.1
+Bonjour, je m'appelle Claire. Je suis professeur. J'habite à Lyon. J'ai deux enfants : un garçon et une fille.
+? Quelle est la profession de Claire ? | Professeur | Médecin | Vendeuse | Infirmière
+? Combien d'enfants a-t-elle ? | Deux | Un | Trois | Douze
+# A1.2
+Bonjour madame. Je voudrais un kilo de tomates et six œufs, s'il vous plaît. Non, pas de pommes aujourd'hui. Ça fait combien ? Cinq euros vingt ? Voilà.
+? Qu'est-ce que la personne achète ? | Des tomates et des œufs | Des pommes et des œufs | Des tomates et des pommes | Six kilos de tomates
+? Combien paie-t-elle ? | 5,20 € | 5,12 € | 20,05 € | 6,20 €
+# A2.1
+Salut Hugo, c'est Lucie. Je t'appelle pour ce soir. Le restaurant est complet, alors j'ai une autre idée : on mange chez moi à dix-neuf heures trente. Je prépare des pâtes. Tu peux apporter le dessert ? Merci, à ce soir !
+? Pourquoi ne vont-ils pas au restaurant ? | Il n'y a plus de place. | Il est trop cher. | Il est fermé ce soir. | Hugo est malade.
+? Que doit faire Hugo ? | Apporter le dessert | Préparer des pâtes | Réserver une table | Appeler le restaurant
+# A2.2
+Mesdames et messieurs, votre magasin ferme dans quinze minutes. Merci de vous diriger vers les caisses. Nous vous rappelons que demain, jour férié, le magasin ouvrira seulement le matin, de neuf heures à midi. Le parking restera gratuit toute la journée.
+? Que doivent faire les clients maintenant ? | Aller payer | Quitter le parking | Attendre quinze minutes | Revenir l'après-midi
+? Que se passe-t-il demain ? | Le magasin sera fermé l'après-midi. | Le magasin sera fermé toute la journée. | Le parking sera payant. | Le magasin ouvrira à midi.
+# B1.1
+Moi, j'ai appris à cuisiner assez tard, à trente ans, quand j'ai quitté la maison de mes parents. Au début, je brûlais tout ! Alors j'appelais ma mère, et elle m'expliquait les recettes au téléphone. Aujourd'hui, c'est elle qui m'appelle pour me demander comment je fais mon pain. Ça me fait rire, mais ça me touche beaucoup.
+? Comment cette personne a-t-elle appris à cuisiner ? | Grâce à sa mère, à distance | Dans une école | En regardant des vidéos | En travaillant dans une boulangerie
+? Qu'est-ce qui a changé aujourd'hui ? | C'est sa mère qui demande des conseils. | Elle ne cuisine plus. | Elle brûle encore tout. | Elle est retournée chez ses parents.
+# B1.2
+Beaucoup de gens pensent qu'il faut être doué pour apprendre une langue. Après vingt ans d'enseignement, je n'y crois plus vraiment. Ceux qui réussissent ne sont pas les plus brillants, ce sont les plus réguliers. Dix minutes par jour valent mieux que deux heures le dimanche. Et surtout, ils acceptent de faire des erreurs devant les autres, ce qui, pour un adulte, n'est pas facile.
+? Selon cette personne, qu'est-ce qui compte le plus ? | La régularité | Le talent | L'âge | Les longues séances
+? Qu'est-ce qui est difficile pour un adulte ? | Se tromper en public | Trouver dix minutes | Travailler le dimanche | Comprendre le professeur
+# B2.1
+La mairie nous présente cette nouvelle ligne de tramway comme un cadeau aux quartiers nord. Très bien. Mais regardez le plan : elle s'arrête à deux kilomètres de l'hôpital, là où les habitants en ont justement le plus besoin. On me répond que le prolongement viendra dans une deuxième phase. J'ai soixante ans, monsieur, des deuxièmes phases, j'en ai vu annoncer beaucoup, et inaugurer très peu.
+? Que reproche cette personne au projet ? | Il ne dessert pas un lieu essentiel. | Il coûte trop cher. | Il est réservé au centre-ville. | Il sera terminé trop vite.
+? Que pense-t-elle de la « deuxième phase » ? | Elle doute qu'elle se réalise. | Elle s'en réjouit. | Elle la trouve inutile. | Elle ignore son existence.
+# B2.2
+On me demande souvent si l'intelligence artificielle va remplacer les médecins. La question est mal posée. Un logiciel repère très bien une tache suspecte sur une image, parfois mieux que moi, je le reconnais volontiers. Mais annoncer un diagnostic à quelqu'un qui a peur, savoir quand se taire, ça, ce n'est pas de l'analyse d'image. Ce que j'espère, c'est que la machine me rendra du temps. Ce que je crains, c'est qu'on en profite pour me donner deux fois plus de patients.
+? Que reconnaît ce médecin ? | La machine peut être plus performante que lui sur certaines tâches. | La machine annonce mieux les diagnostics. | La machine est inutile à l'hôpital. | La machine fait peur aux patients.
+? Quelle est sa crainte ? | Que le temps gagné serve à augmenter sa charge de travail | Que les patients refusent la technologie | De perdre son emploi | De faire davantage d'erreurs
+# C1.1
+On se figure que l'archéologue rêve de trésors. Rien ne m'embarrasse davantage qu'un bel objet en or : il attire les caméras, il affole les assureurs, et il ne m'apprend à peu près rien. Donnez-moi plutôt une fosse à ordures. Dans leurs déchets, les gens ne posent pas. Ils mangent, ils cassent, ils réparent, ils trichent. L'or raconte ce qu'une société voulait paraître ; la poubelle, ce qu'elle était.
+? Pourquoi cette archéologue préfère-t-elle les déchets ? | Ils révèlent la vie réelle des gens. | Ils se vendent plus facilement. | Ils sont mieux conservés que l'or. | Ils intéressent les médias.
+? Que dit-elle des objets en or ? | Ils montrent une image que l'on voulait donner. | Ils sont souvent faux. | Ils sont trop rares pour être étudiés. | Ils ont été volés.
+# C1.2
+La lenteur est devenue un produit. On vend des stages de lenteur, des montres à une seule aiguille, des week-ends sans réseau facturés au prix fort. Loin de moi l'idée de m'en gausser : j'y ai moi-même succombé. Seulement, il me semble qu'on a pris l'affaire à l'envers. Ralentir n'a de sens que si l'on renonce à quelque chose. Or on nous propose d'ajouter la lenteur au reste, entre deux rendez-vous, comme une vitamine.
+? Quelle contradiction l'orateur souligne-t-il ? | On ajoute la lenteur à une vie toujours aussi remplie. | On vend des montres qui ne fonctionnent pas. | On critique la lenteur sans l'avoir essayée. | On paie trop peu pour se reposer.
+? Quelle est sa position personnelle ? | Il reconnaît avoir lui-même cédé à cette mode. | Il méprise ceux qui participent à ces stages. | Il organise des week-ends sans réseau. | Il refuse de ralentir.
+# C2.1
+Mon confrère nous assure, avec cette urbanité qui le caractérise, que son ouvrage ne prétend à rien. Je crains, hélas, qu'il n'y soit parvenu. Non que l'érudition fasse défaut : les notes prolifèrent, au point qu'on se surprend à y chercher refuge. Mais de thèse, point. L'auteur ouvre des portes, s'excuse du courant d'air et les referme. On sort de là parfaitement informé, et tout à fait indemne.
+? Quel est le reproche principal adressé à l'ouvrage ? | Il ne défend aucune idée. | Il manque de références. | Il est mal écrit. | Il est trop polémique.
+? Que signifie ici « tout à fait indemne » ? | Le lecteur n'a pas été bousculé dans sa pensée. | Le lecteur a échappé à un accident. | Le lecteur est pleinement convaincu. | Le lecteur a été blessé par les critiques.
+# C2.2
+On a beaucoup glosé sur le silence de l'accusé, et l'accusation s'en est repue. Permettez que je m'en étonne. Voilà un homme à qui l'on fait grief, tour à tour, de parler, puisqu'il ment, et de se taire, puisqu'il cache. Que lui reste-t-il, sinon de n'être pas là ? Et gageons que son absence, elle aussi, eût été éloquente. À ce compte, mesdames et messieurs, ce n'est plus un procès que l'on instruit, c'est un miroir que l'on tend, et chacun y lit ce qu'il avait apporté.
+? Qu'est-ce que l'avocat dénonce ? | Tout est retenu contre l'accusé, quoi qu'il fasse. | L'accusé a refusé de venir au procès. | L'accusation manque de temps. | Les témoins ont gardé le silence.
+? Que suggère l'image du miroir ? | Chacun projette ses propres préjugés. | L'accusé se contemple lui-même. | La vérité apparaît enfin clairement. | Le procès se répète à l'identique.
