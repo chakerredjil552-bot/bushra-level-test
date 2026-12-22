@@ -17,7 +17,10 @@ Then open http://localhost:4173.
 
 ## Put it online
 
-Publish only the **`public/`** folder. The other folders hold the readable
+The site is live at https://chakerredjil552-bot.github.io/bushra-level-test/ .
+Every push to `main` republishes it (`.github/workflows/pages.yml`).
+
+To host it elsewhere, publish only the **`public/`** folder. The other folders hold the readable
 questions and answers. Cloudflare Pages, Netlify and Vercel can deploy from a
 private GitHub repo: no build command, output directory `public`.
 
