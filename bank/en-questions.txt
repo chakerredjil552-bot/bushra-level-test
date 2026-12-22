@@ -1,0 +1,144 @@
+@ enr0
+? How old is Lina? | Ten | Two | Twelve | Six
+? What does the text say about the cat? | It is small. | It is black. | It is old. | It is big.
+@ enr1
+? When does Sam finish work? | At 4 o'clock | At 8 o'clock | At noon | At 5 o'clock
+? Why does Sam take the bus? | He has no car. | He likes buses. | His car is old. | The hotel is near.
+@ enr2
+? Where was Sara yesterday? | At a wedding | At the gym | At work | At school
+? Why can't Sara come to the gym today? | She is tired. | She is ill. | She is working. | She has no time.
+@ enr3
+? How long can you keep the books? | Three weeks | Seven days | Six weeks | One month
+? What do children under 12 need? | A parent's signature | A photo | Some money | An older friend
+@ enr4
+? What were the first six months like for the writer? | Very hard | Quite boring | Surprisingly easy | Well paid
+? What does "I nearly gave up" mean here? | The writer almost stopped. | The writer gave food away. | The writer earned more. | The writer finally slept.
+@ enr5
+? Why do shop owners protest at first? | They fear losing customers. | They dislike cyclists. | They want to close on Sundays. | They pay for the buses.
+? How do people on foot or by bike differ from drivers? | They come more often. | They buy nothing. | They stay in the suburbs. | They spend much less.
+@ enr6
+? What happens to the health benefits after about 7,000 steps? | They grow very little. | They disappear. | They double. | They become risky.
+? What was the pedometer's name based on? | A number of steps | A Japanese city | A scientist | A sports club
+@ enr7
+? How did employees react to losing their walls? | They found other ways to isolate themselves. | They asked to work at night. | They talked about it openly. | They left their jobs.
+? What is the writer's attitude to the original promise of open-plan offices? | Sceptical | Enthusiastic | Neutral | Nostalgic
+@ enr8
+? Why is the naturalist mentioned? | As a comparison for how dictionary makers work | As an example of a purist | As a critic of dictionaries | As the author of a dictionary
+? What does "wince at the notion" suggest about lexicographers? | The idea makes them uncomfortable. | The idea amuses them. | They have never heard it. | They are proud of it.
+@ enr9
+? Who were the first people described as nostalgic? | Soldiers far from home | Doctors in the mountains | Old people remembering youth | Sellers of old objects
+? What does "coined the term" mean? | Invented the word | Sold the medicine | Banned the word | Translated a book
+@ enr10
+? How does the writer present the person who changes opinion? | As possibly just observant | As always dishonest | As braver than any statesman | As easily pushed
+? What is ironic about "the courtesy of standing equally still"? | Facts do change. | Statesmen are polite. | Opinions never matter. | Forty years is a short time.
+@ enr11
+? What does "Lives, inconveniently, are lived in prose" mean? | Real life lacks neat patterns. | Most people dislike poetry. | Biographies are badly written. | Writers lead dull lives.
+? What should an honest biographer do? | Keep the dull and failed periods | Begin with the childhood home | Aim for the bestseller lists | Leave out the unimportant years
+@ enr12
+? What is the school like? | Big and new | Small and old | Big and old | Small and new
+? Where is the class? | On the first floor | In the garden | On the second floor | Near the door
+@ enr13
+? How many bedrooms are there? | Two | One | Three | Four
+? What can't you have in this flat? | A dog | A bed | A friend | A table
+@ enr14
+? Where did they go on the second day? | To a lake | To the sea | To a hotel | To a town
+? How was the weather on the second day? | Sunny | Rainy | Snowy | Windy
+@ enr15
+? Who are the classes for? | People who can't cook yet | Professional cooks | Children | People who sell food
+? What happens at the end of the class? | Everyone has a meal together. | Students wash the aprons. | The teacher gives a test. | Students pay for the food.
+@ enr16
+? What do most people think the writer does? | Plays with young dogs | Sells animals | Works as a vet | Cleans the building
+? Why does the writer continue? | Because of the moments when an animal trusts people | Because the work is paid | Because friends insist | Because the work is clean
+@ enr17
+? Why did the council want to close the library? | To save money | To build a workshop | Because the building was old | Because the staff protested
+? What can people do there on Thursdays? | Get things repaired | Buy instruments | Meet the council | Sell old books
+@ enr18
+? What had participants said before the experiment? | They would pay not to be shocked. | They enjoyed being alone. | They wanted to keep their phones. | They were afraid of the room.
+? What does the last sentence say about distraction? | Even a painful one can seem better than nothing. | It is always pleasant. | It should be avoided. | It only works with a phone.
+@ enr19
+? What does the text say about threatened species in zoos? | They are a small part of the animals kept. | They are the majority. | They are never bred. | They all return to the wild.
+? What do "the bars and the tea parties" refer to? | The way zoos used to be | New attractions | Food for visitors | Events for sponsors
+@ enr20
+? Who does sleep come to, according to the text? | Those who have stopped waiting for it | Those who prepare carefully | Those who are punctual | Those who watch the door
+? What does "stood up" mean here? | Left waiting | Woken early | Made to stand | Treated with respect
+@ enr21
+? What does the writer think of museum labels? | They try to do too much. | They are great literature. | They should be longer. | They are never read.
+? What does "a written warrant" suggest? | We want permission to trust what we see. | Visitors need a ticket. | Paintings need legal protection. | Labels are written by lawyers.
+@ enr22
+? What do the banker and the general have in common? | They display words that criticise them. | They write aphorisms. | They feel ashamed. | They collect paperweights.
+? What is the point of the "well-cut coat" comparison? | A good phrase makes anyone look good. | Clothes matter more than words. | Quotations are expensive. | Phrases go out of fashion.
+@ enr23
+? What does the artist really want people to think? | That they are a genius | That they are untidy | That they are humble | That they need rest
+? When does real humility tend to appear? | Unexpectedly and in private | In job interviews | When others are listening | When one is praised
+@ enl0
+? Where is Tom from? | Canada | England | America | Australia
+? What is his son's name? | Ben | Tom | Sam | Dan
+@ enl1
+? What does the person want to eat? | A cheese sandwich | A chicken sandwich | A salad | A piece of cake
+? When is this conversation? | In the morning | In the evening | At night | We don't know
+@ enl2
+? How will Julie travel to the cinema? | By taxi | By bus | On foot | By train
+? What should Mark not do? | Wait at the café | Go to the cinema | Phone Julie | Take a taxi
+@ enl3
+? Why is the second floor closed? | The rooms are being painted. | There is a private party. | It is too late. | There are no guides.
+? Where does the tour start? | At the main entrance | On the second floor | At the desk upstairs | In the garden
+@ enl4
+? Why did the speaker start running? | A doctor recommended it. | Friends invited them. | They wanted to win a race. | They lived near a group.
+? How long after starting was the race? | About a year | Ten weeks | Two months | Several years
+@ enl5
+? How long is the delay? | About two hours | Fourteen minutes | One hour | It isn't known.
+? What do passengers need to get a meal voucher? | A boarding card | A passport | A receipt | Nothing
+@ enl6
+? What is the speaker's job? | Making films about animals | Looking after foxes | Planning holidays | Teaching patience
+? Why are the foxes mentioned? | To show why planning matters | To explain a danger | To describe a failure | To show that foxes are patient
+@ enl7
+? Who causes most of the pollution, according to the speaker? | Cruise ships | Train passengers | Families | Local residents
+? How has the council presented the plan? | As good for the environment | As a way to earn money | As a tax on ships | As a gift to residents
+@ enl8
+? What did the better-paid volunteers say about the experiment? | It was boring. | It was fascinating. | It was too long. | It was badly paid.
+? How does the speaker describe this result? | As a well-known pattern | As a mistake in the data | As impossible to explain | As a complete surprise to science
+@ enl9
+? What does the speaker compare translating to? | Moving to another home | Keeping a secret | Decorating a museum | Losing a friend
+? What does a good translator do with the "lamp"? | Finds it a different place | Throws it away | Keeps it by the window | Leaves it in its box
+@ enl10
+? What does the word "if" do in this kind of apology? | It questions whether harm was done. | It makes it more sincere. | It accepts responsibility. | It asks for forgiveness.
+? Why does the speaker call it "a marvellous piece of engineering"? | To mock how cleverly it avoids blame | To praise its honesty | To describe a machine | To recommend using it
+@ enl11
+? What effect did the joke have on economists? | It excused them too easily. | It cost them their jobs. | It made them more careful. | It offended them.
+? What was the usual mood just before a downturn? | Calm confidence | Open panic | Heated debate | Deep pessimism
+@ enl12
+? Where does Kate live? | In London | In Paris | In New York | In Dublin
+? What does Kate like? | Football | Tennis | Cooking | Cats
+@ enl13
+? When does the bus leave? | At 10:15 | At 10:30 | At 9:45 | At 9:10
+? How much is the ticket? | £3 | £9 | £10 | £4
+@ enl14
+? When is the new appointment? | Tuesday at 9:30 | Monday at 9:30 | Tuesday at 5:00 | Monday at 5:00
+? Who is speaking? | Someone from the doctor's office | The doctor's patient | A friend | A teacher
+@ enl15
+? What does the speaker say about the pay? | It isn't very good. | It is excellent. | It is only paid on Saturdays. | It has gone up.
+? What did the speaker use to do on Saturdays? | Watch football matches | Read at home | Work in a library | Play with friends
+@ enl16
+? Whose rule was it? | The grandfather's | The speaker's | The father's | The son's
+? What did everyone have to talk about at dinner? | Their day | Television | Food | School results
+@ enl17
+? What kind of place did the speaker choose? | A little-known small town | A famous capital | A village near home | A tourist beach
+? What does the speaker say about friends in the capital? | They probably had more fun. | They worked harder. | They came home early. | They met few people.
+@ enl18
+? What do all the clients think? | That they are the only client | That the service is slow | That freedom is a myth | That meetings are useful
+? Would the speaker return to an ordinary job? | No | Yes, soon | Only with a good boss | They can't decide.
+@ enl19
+? What does "compare like with like" mean here? | Use the same categories for both years | Compare two similar cities | Ask the same journalist | Look only at serious crimes
+? When was the change explained? | After a journalist asked about it | In the report's introduction | Last spring | Before the report came out
+@ enl20
+? How did the speaker learn languages? | Through long, uncomfortable effort | By living with a family | Very quickly as a child | With a private teacher
+? What does "seen from a distance" suggest? | Others miss the dull work behind success. | Talent needs time to grow. | The speaker lived abroad. | Languages look easy to teachers.
+@ enl21
+? What does the speaker say about past generations? | They were sure of views we now find embarrassing. | They were wiser than us. | They had no convictions. | They avoided judging others.
+? What is the speaker NOT recommending? | Having no beliefs | Being cautious | Remembering one may be wrong | Holding beliefs firmly
+@ enl22
+? What does "I'm back in costume" mean? | I am acting again. | I have changed clothes. | I feel comfortable. | I am working in a theatre.
+? What does the comparison with peripheral vision show? | The self vanishes when examined directly. | Eyesight weakens with age. | Other people see us clearly. | We should look harder.
+@ enl23
+? What did the chair do before this speech? | Introduced the speaker with praise | Told a funny story | Criticised the speaker | Explained her own career
+? What does "much of which was news to me" suggest? | The introduction made the career sound better than it felt. | The speaker had not been listening. | The chair confused two people. | The speaker reads no newspapers.

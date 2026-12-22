@@ -10,17 +10,17 @@ window.BSCONFIG = {
   site: 'https://bushraschool.com/',
 
   // The two tests. steps = questions for "use"; texts or recordings with
-  // 2 questions each for the others. minutes = for the whole section.
+  // 4 questions each for the others. minutes = for the whole section.
+  // stage = texts per stage: the difficulty is set again after each stage.
   modes: {
     fast: [
       { id: 'use', steps: 24, minutes: 12 },
-      { id: 'reading', steps: 4, minutes: 10 },
-      { id: 'listening', steps: 4, minutes: 8 }
+      { id: 'reading', steps: 2, minutes: 9 },
+      { id: 'listening', steps: 2, minutes: 9 }
     ],
-    full: [
-      { id: 'use', steps: 60, minutes: 35 },
-      { id: 'reading', steps: 10, minutes: 30 },
-      { id: 'listening', steps: 10, minutes: 25 }
+    std: [
+      { id: 'reading', steps: 9, stage: 3, minutes: 25 },
+      { id: 'listening', steps: 9, stage: 3, minutes: 25 }
     ]
   },
   breakSeconds: 15,     // between sections, then the next one starts by itself

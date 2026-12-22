@@ -13,12 +13,17 @@ window.pilot = async (x, max = Infinity) => {
   while (document.querySelector('.ex') && n < max) {
     const go = document.querySelector('.ex #go'); if (go) { go.click(); await wait(20); continue; }
     const card = document.querySelector('.card:not(.out)'); if (!card) { await wait(30); continue; }
-    const btns = [...card.querySelectorAll('.opts button')], texts = btns.map(b => b.querySelector('span').textContent);
-    const hit = (key.get(norm(card.querySelector('h2').textContent)) || []).find(h => h[2].every(o => texts.includes(o)));
-    if (!hit) unknown++;
-    const right = hit && Math.random() < window.BSEngine.pCorrect(x, hit[1]);
-    btns[hit ? (right ? texts.indexOf(hit[0]) : texts.findIndex(t => t !== hit[0])) : 0].click();
-    card.querySelector('#ok').click(); n++;
+    const choose = (stem, items) => {
+      const texts = items.map(b => b.querySelector('span').textContent);
+      const hit = (key.get(norm(stem)) || []).find(h => h[2].every(o => texts.includes(o)));
+      if (!hit) unknown++;
+      const right = hit && Math.random() < window.BSEngine.pCorrect(x, hit[1]);
+      items[hit ? (right ? texts.indexOf(hit[0]) : texts.findIndex(t => t !== hit[0])) : 0].click(); n++;
+    };
+    if (card.classList.contains('task')) {
+      for (const f of card.querySelectorAll('fieldset')) { if (n >= max) return { n, unknown }; choose(f.querySelector('legend span').textContent, [...f.querySelectorAll('label')]); }
+    } else choose(card.querySelector('h2').textContent, [...card.querySelectorAll('.opts button')]);
+    card.querySelector('#ok').click();
     while (document.contains(card)) await wait(25);
   }
   return { n, unknown };

@@ -1,0 +1,144 @@
+@ frr0
+? Où habite Yanis ? | À Alger | À Oran | À Paris | À Annaba
+? Comment s'appelle sa sœur ? | Inès | Max | Lina | Sara
+@ frr1
+? Comment Samia va-t-elle au travail ? | En bus | À pied | En voiture | En train
+? Pour qui fait-elle un gâteau ? | Pour sa famille | Pour les enfants | Pour l'école | Pour une amie
+@ frr2
+? D'où viennent les grands-parents ? | De Constantine | D'Alger | D'Oran | De Tunis
+? Comment peuvent-ils aller à la piscine ? | En voiture, avec le frère de Rayan | En bus | À pied | Avec les grands-parents
+@ frr3
+? Que va faire le technicien ? | Remplacer une pièce | Peindre l'escalier | Garder les vélos | Porter les courses
+? Que demande-t-on aux voisins ? | De laisser l'escalier libre | De descendre leurs vélos par l'ascenseur | De payer le gardien | De rester chez eux
+@ frr4
+? Qu'est-ce que l'auteur apprécie dans les vêtements d'occasion ? | Ils sont uniques. | Ils sont neufs. | Ils viennent de ses amis. | Ils sont à la mode.
+? Qu'achète-t-il encore neuf ? | Ses chaussures | Ses manteaux | Ses livres | Rien du tout
+@ frr5
+? Quels élèves profitent particulièrement du potager ? | Ceux qui ont du mal en classe | Les plus âgés | Les meilleurs en mathématiques | Ceux qui habitent à la campagne
+? Que veut dire « sans avoir l'impression de travailler » ? | Ils apprennent sans s'en rendre compte. | Ils refusent de travailler. | Ils se reposent. | Ils trouvent le travail trop dur.
+@ frr6
+? Selon le texte, qu'est-ce qui empêche surtout de dormir ? | Le contenu de ce que l'on regarde ou lit | La couleur de l'écran | Le bruit du téléphone | La taille de l'écran
+? Que pense l'auteur des lunettes filtrantes ? | Elles sont peu utiles sans changer ses habitudes. | Elles sont indispensables. | Elles abîment les yeux. | Elles coûtent trop cher.
+@ frr7
+? Quelle prévision ne s'est pas réalisée ? | Le départ massif vers la campagne | La hausse des loyers | L'arrivée de jeunes en banlieue | La fin des réunions
+? Quel est l'effet sur le logement ? | Les loyers montent fortement. | Les maisons restent vides. | Les loyers baissent. | On ne construit plus.
+@ frr8
+? Que signifie « l'édifice vacille » ? | La sagesse des proverbes paraît fragile. | Une maison s'écroule. | Les moines protestent. | Les proverbes sont oubliés.
+? D'où vient, selon l'auteur, l'autorité des proverbes ? | De leur âge | De leur logique | De leurs auteurs célèbres | De leur drôlerie
+@ frr9
+? Quelle est la réaction habituelle devant un centre commercial abandonné ? | On veut le faire disparaître. | On le visite avec émotion. | On le photographie. | On le restaure.
+? Pourquoi la ruine antique nous flatte-t-elle ? | Elle ne nous accuse pas. | Elle est bien entretenue. | Elle coûte peu cher. | Elle est l'œuvre de nos parents.
+@ frr10
+? Pourquoi est-on « doublement vaincu » ? | Par la science de l'érudit et par son élégance | Par deux adversaires | Par la longueur et l'ennui | Par sa colère et ses insultes
+? Que veut l'érudit selon la dernière phrase ? | Qu'on admire même sa discrétion | Qu'on l'oublie | Qu'on le contredise | Qu'on l'aide
+@ frr11
+? Que découvre-t-on en relisant ses anciennes notes ? | Tout ce qu'on n'avait pas compris | Que le livre a vieilli | Des fautes de l'éditeur | Que l'on avait tout deviné
+? Quel était le ton du « bien vu ! » d'autrefois ? | Condescendant | Humble | Furieux | Indifférent
+@ frr12
+? Combien y a-t-il de chaises ? | Deux | Une | Trois | Dix
+? Qu'est-ce qu'il y a aussi dans la chambre ? | Des livres | Une télévision | Un chien | Un vélo
+@ frr13
+? À quelle heure ouvre la boulangerie ? | À 6 h | À 8 h | À 20 h | À midi
+? Que peut-on commander pour un anniversaire ? | Un gâteau | Un café | Un cadeau | Une carte
+@ frr14
+? À quelle heure sont-ils partis ? | À six heures | À huit heures | À midi | À dix heures
+? Qu'ont-ils fait en haut ? | Ils ont mangé. | Ils ont dormi. | Ils ont nagé. | Ils ont conduit.
+@ frr15
+? Combien de fois par jour le voisin vient-il ? | Deux fois | Une fois | Trois fois | Une fois par an
+? Combien coûte le service ? | Rien | Un repas | Deux euros par jour | Le prix de la nourriture
+@ frr16
+? Que voulait le père ? | Que son enfant travaille au garage | Que son enfant étudie la nuit | Ouvrir une boutique | Apprendre la pâtisserie
+? Comment l'auteur a-t-il payé ses études ? | En travaillant la nuit | Avec l'aide de son père | En vendant le garage | Grâce à une bourse
+@ frr17
+? Que font souvent ceux qui tapent à l'ordinateur ? | Ils copient sans réfléchir. | Ils résument mieux. | Ils écrivent trop peu. | Ils se relisent beaucoup.
+? Que signifie « reformuler » ? | Dire avec ses propres mots | Répéter exactement | Écrire plus vite | Corriger l'orthographe
+@ frr18
+? Les effets observés sont-ils définitifs ? | Non, on peut y remédier. | Oui, pour tout le monde. | Oui, chez les enfants. | Le texte ne le dit pas.
+? Quel avantage de se tromper de chemin est cité ? | On fait de belles découvertes. | On fait plus de sport. | On gagne du temps. | On rencontre des neurologues.
+@ frr19
+? Qu'espérait-on en rendant les musées gratuits ? | Attirer des gens qui n'y vont jamais | Gagner plus d'argent | Réduire le nombre de visiteurs | Récompenser les habitués
+? Que signifie la dernière phrase ? | Il faut aussi que les gens se sentent les bienvenus. | Il faut envoyer des cartes d'invitation. | Il faut agrandir les portes. | Il faut faire payer l'entrée.
+@ frr20
+? Pourquoi les enfants « ne songent pas à demander de reçu » ? | Ils ne comptent pas leur temps. | Ils n'ont pas d'argent. | Ils n'aiment pas les fourmis. | Ils sont mal élevés.
+? Quel paradoxe est signalé à la fin ? | On programme même l'insouciance. | On travaille en dormant. | On achète des montres aux enfants. | On perd ses reçus.
+@ frr21
+? Pourquoi le collectionneur est-il « orphelin » quand la série est complète ? | Il n'a plus rien à chercher. | Il a perdu sa famille. | Il a été volé. | Il regrette le prix payé.
+? Sur quoi son regard s'arrête-t-il ? | Sur la place vide | Sur la pièce la plus chère | Sur la plus ancienne pièce | Sur les visiteurs
+@ frr22
+? À quoi les grands noms sont-ils comparés ? | À des gardes du corps | À des masques de théâtre | À des voleurs | À des chicanes
+? Que discutera-t-on « tout au plus » face à une citation ? | L'exactitude de la source | Le courage de l'auteur | L'idée elle-même | Le style de Plutarque
+@ frr23
+? Pourquoi l'éloge funèbre se passe-t-il toujours bien ? | L'intéressé ne peut pas protester. | L'orateur est payé. | La famille l'a écrit. | Il est toujours bref.
+? Quelle attitude l'auteur recommande-t-il devant ces éloges ? | Ne pas s'en moquer | Les interdire | Les corriger publiquement | Les prendre à la lettre
+@ frl0
+? Où habite Claire ? | À Lyon | À Paris | À Lille | À Nice
+? Quels sont ses enfants ? | Un garçon et une fille | Deux garçons | Deux filles | Un garçon
+@ frl1
+? Combien d'œufs veut la personne ? | Six | Dix | Deux | Douze
+? Qu'est-ce que la personne ne veut pas ? | Des pommes | Des tomates | Des œufs | Rien
+@ frl2
+? À quelle heure est le dîner ? | À 19 h 30 | À 20 h 30 | À 18 h 30 | À 19 h
+? Qu'est-ce que Lucie va cuisiner ? | Des pâtes | Un dessert | Du poisson | Une pizza
+@ frl3
+? Dans combien de temps le magasin ferme-t-il ? | Quinze minutes | Cinq minutes | Une heure | Cinquante minutes
+? Que dit-on du parking ? | Il ne coûte rien demain. | Il est fermé demain. | Il est complet. | Il est réservé le matin.
+@ frl4
+? Quand cette personne a-t-elle commencé à cuisiner ? | En quittant ses parents | Quand elle était enfant | À vingt ans | Après avoir eu des enfants
+? Que ressent-elle quand sa mère l'appelle ? | De l'amusement et de l'émotion | De la colère | De la fatigue | De l'inquiétude
+@ frl5
+? Quel est le métier de cette personne ? | Enseignant | Médecin | Traducteur | Étudiant
+? Que pense-t-elle de « deux heures le dimanche » ? | C'est moins efficace. | C'est idéal. | C'est trop court. | C'est obligatoire.
+@ frl6
+? Où la ligne s'arrête-t-elle ? | Avant l'hôpital | Devant l'hôpital | À la mairie | Au centre-ville
+? Quel est le ton de cette personne ? | Ironique et méfiant | Enthousiaste | Indifférent | Reconnaissant
+@ frl7
+? Selon le médecin, que ne sait pas faire un logiciel ? | Accompagner un patient inquiet | Repérer une tache | Traiter une image | Travailler vite
+? Pourquoi dit-il que la question est « mal posée » ? | Le métier ne se résume pas à l'analyse. | Personne n'y répond. | Elle est trop technique. | Elle vient d'un patient.
+@ frl8
+? Que signifie « les gens ne posent pas » ? | Ils ne cherchent pas à se montrer. | Ils ne répondent pas aux questions. | Ils ne jettent rien. | Ils refusent les photos.
+? Quel inconvénient des objets en or cite-t-elle ? | Ils attirent trop l'attention. | Ils sont difficiles à dater. | Ils sont souvent faux. | Ils sont trop lourds.
+@ frl9
+? Que faut-il pour ralentir vraiment, selon l'orateur ? | Renoncer à quelque chose | Payer un stage | Acheter une montre spéciale | Partir plus souvent
+? Pourquoi parle-t-il d'une vitamine ? | Pour montrer qu'on en fait un simple supplément | Pour vanter ses effets sur la santé | Pour critiquer les médecins | Pour proposer un nouveau produit
+@ frl10
+? Que dit l'orateur des notes de l'ouvrage ? | Elles sont très nombreuses. | Elles sont fausses. | Elles manquent. | Elles sont amusantes.
+? Que veut dire « Je crains qu'il n'y soit parvenu » ? | Le livre n'apporte effectivement rien. | Le livre a trop de succès. | L'auteur a menti. | Le livre est arrivé en retard.
+@ frl11
+? Quand l'accusé se tait, que lui reproche-t-on ? | De cacher quelque chose | De mentir | De s'absenter | De dormir
+? Qui parle probablement ? | L'avocat de la défense | Le procureur | Le juge | Un journaliste
+@ frl12
+? Où habite Nadia ? | À Khenchela | À Alger | À Batna | À Lyon
+? Qu'est-ce qu'elle aime aussi ? | Lire | Danser | Cuisiner | Chanter
+@ frl13
+? De quelle voie part le train ? | De la voie quatre | De la voie dix | De la voie deux | De la voie vingt
+? Quel billet est demandé ? | Un aller simple | Un aller-retour | Deux billets | Un abonnement
+@ frl14
+? Avant quelle heure faut-il venir ? | 15 h | 12 h | 17 h | 13 h
+? Où est le sac ? | Dans l'entrée | Dans la voiture | À la maison | Dans la chambre
+@ frl15
+? Que voit-on après la pharmacie ? | La rue à prendre | La mairie | Une gare | Un parking
+? Quel jour sommes-nous probablement ? | Samedi | Lundi | Vendredi | Dimanche
+@ frl16
+? Pourquoi la voiture n'a-t-elle pas été réparée tout de suite ? | C'était trop cher. | Le garage était fermé. | Elle était trop vieille. | Elle avait disparu.
+? Quel changement cette personne a-t-elle remarqué ? | Elle dormait mieux. | Elle dépensait plus. | Elle était plus fatiguée. | Elle mangeait plus de pain.
+@ frl17
+? Où aura lieu le concert ? | Dans le gymnase d'un lycée | Dans la salle prévue | Dans la rue | Dans un théâtre
+? Que faut-il faire de son ancien billet ? | Le garder, il est toujours bon | L'échanger | Le rendre | Le jeter
+@ frl18
+? Que lisent les jeunes d'après ce libraire ? | De gros romans peu connus des critiques | Seulement des bandes dessinées | Les classiques | Rien du tout
+? Quel est son avis sur l'expression « un vrai livre » ? | Il s'en méfie. | Il l'approuve. | Il ne la comprend pas. | Il l'a inventée.
+@ frl19
+? Comment réagissent les entreprises citées ? | Elles proposent des solutions superficielles. | Elles appliquent toute l'étude. | Elles refusent l'étude. | Elles augmentent les salaires.
+? Que signifie « Soit. » ici ? | Admettons. | C'est faux. | Taisez-vous. | Je ne sais pas.
+@ frl20
+? Que répond l'oratrice d'abord à la question ? | Que la poésie ne sert à rien | Que la poésie est utile à l'école | Que la question est interdite | Qu'il faut lire davantage
+? Quels avantages du mur cite-t-elle ? | La solidité et le prix | La beauté | La lumière | La hauteur
+@ frl21
+? Comment le présentait-on dans les colloques ? | Avec un certain mépris | Avec admiration | Comme un débutant | Comme un artiste
+? Que faut-il pour bien vulgariser ? | Maîtriser plus que ce qu'on dit | Parler lentement | Supprimer le plus possible | Employer des mots savants
+@ frl22
+? Pourquoi le programme en huit semaines est-il ironique ? | Il demande des efforts pour ne plus en faire. | Il est trop cher. | Il est réservé aux jeunes. | Il ne dure pas assez.
+? Que veut dire « d'une sérénité minérale » ? | Extrêmement calme | Très froide avec les gens | Fragile | Un peu triste
+@ frl23
+? Quel ton l'orateur adopte-t-il ? | Une ironie mordante | Une colère ouverte | Une vraie culpabilité | Une admiration sincère
+? Qu'est-ce qui l'a fait évoluer ? | L'étude des dossiers | La pression de son parti | L'âge | Les conseils de son adversaire

@@ -1,0 +1,144 @@
+@ esr0
+? ¿Dónde vive Lucía? | En Sevilla | En Madrid | En Granada | En Toledo
+? ¿Qué le gusta hacer? | Nadar | Correr | Leer | Bailar
+@ esr1
+? ¿A qué hora empieza Pablo? | A las once | A las cinco | A las diez | A la una
+? ¿Dónde trabaja Pablo? | En un restaurante | En una escuela | En una tienda | En un hotel
+@ esr2
+? ¿Quién se casa? | El hermano de Elena | Marta | Elena | Un amigo de Marta
+? ¿Cuánto cuesta el museo el martes por la tarde? | Nada | Cien euros | Diez euros | No se sabe
+@ esr3
+? ¿Quién debe ir con un adulto? | Los menores de diez años | Todos los niños | Los mayores | Los que no saben nadar
+? ¿Qué hay que hacer antes de bañarse? | Ducharse | Comer | Pagar | Esperar una hora
+@ esr4
+? ¿Qué ha descubierto gracias al cambio? | Zonas nuevas de su ciudad | Un trabajo mejor | Que odia la bici | Otra ciudad
+? ¿Cuándo echa de menos el coche? | Cuando llueve | Cuando viaja en tren | Cuando paga el seguro | Nunca
+@ esr5
+? ¿Qué ofrecen algunos pueblos? | Viviendas muy baratas | Trabajo seguro | Internet gratis | Coches
+? ¿Qué dice el texto sobre el frío? | No es la causa principal de que la gente se vaya. | Es el mayor problema. | Atrae a los turistas. | Ha desaparecido.
+@ esr6
+? ¿Qué se critica en la última frase? | No desayunar y comer dulces después | Desayunar cereales | Comer a mediodía | Hacer demasiado deporte
+? ¿Qué significa «bastante más prudentes»? | No hacen afirmaciones tan rotundas. | Son más antiguos. | Son más caros. | Están equivocados.
+@ esr7
+? ¿Qué le ha pasado a la última panadería? | Ahora vende recuerdos. | Se ha ampliado. | Ha subido los precios. | La han restaurado.
+? ¿Qué se pregunta el autor? | Si de verdad se ha conservado el barrio | Cómo atraer a más turistas | Quién pinta las fachadas | Dónde comprar pan
+@ esr8
+? ¿Qué valora el autor en el turista típico? | Que no finge ser otra cosa | Que gasta más | Que viaja lejos | Que lee mapas antiguos
+? ¿A qué se refiere «aventuras de catálogo»? | A experiencias supuestamente auténticas pero compradas | A libros de viajes antiguos | A visitas a museos | A accidentes de montaña
+@ esr9
+? ¿Dónde sobreviven algunas palabras antiguas? | En el habla de los pueblos | En los periódicos | En la academia | En la publicidad
+? ¿Qué quiere decir «levantar acta»? | Registrar lo que ya ha ocurrido | Prohibir | Celebrar una reunión | Protestar
+@ esr10
+? ¿Con qué se compara la espera de esta persona? | Con un trono | Con una cárcel | Con un reloj | Con una deuda
+? ¿Qué afirma esta persona, según el autor? | Que respeta el tiempo de los demás | Que odia los relojes | Que llega tarde a propósito | Que no tiene trabajo
+@ esr11
+? ¿Qué efecto tienen los prólogos y homenajes? | Hacen que cueste acercarse a la obra. | Ayudan a entenderla. | Aumentan las ventas. | Evitan que se olvide el autor.
+? ¿Qué representan las flores en la última frase? | Un homenaje a algo sin vida | Un regalo de amor | Una crítica dura | La primavera
+@ esr12
+? ¿Cuántos alumnos hay? | Dieciocho | Ocho | Dieciséis | Ochenta
+? ¿Qué hay en la clase? | Muchos dibujos | Una televisión | Dos ventanas | Un gato
+@ esr13
+? ¿A qué hora abre la tienda? | A las diez | A las ocho | A las nueve | A las quince
+? ¿Cuánto cuestan dos camisetas esta semana? | 15 euros | 10 euros | 8 euros | 5 euros
+@ esr14
+? ¿Qué le gustó más? | La Alhambra | El hotel | El ascensor | La comida
+? ¿Por qué se levantaron tan temprano? | Para no esperar mucho | Para tomar el tren | Para buscar el móvil | Porque había ruido
+@ esr15
+? ¿Cómo es Rocky? | Grande y tranquilo | Pequeño y nervioso | Grande y agresivo | Joven y pequeño
+? ¿Cuándo hay que pasear al perro? | Por la mañana, entre semana | Por la noche | Los fines de semana | Todos los días por la tarde
+@ esr16
+? ¿Qué comparte la abuela con sus amigas? | Recetas y fotos | Llamadas por error | Libros | Mensajes vacíos
+? ¿A quién ha encontrado? | A una antigua compañera | A un nieto | A una profesora | A una vecina nueva
+@ esr17
+? ¿Qué hicieron los alumnos al principio? | Protestaron | Lo celebraron | Dejaron de ir a clase | Hablaron con los padres
+? ¿Dónde no se pueden usar ahora los móviles? | Ni en clase ni en el patio | Solo en clase | Solo en casa | Solo en los partidos
+@ esr18
+? ¿A quién observaba el cirujano? | A pacientes con una cara nueva | A deportistas | A estudiantes | A personas con sueño
+? ¿Qué dice el estudio posterior sobre la duración? | Varía mucho de una persona a otra. | Es siempre la misma. | Es menor de lo que se creía. | No se puede medir.
+@ esr19
+? ¿Qué opina el autor de los sensores y las pantallas? | Están bien, pero no son lo esencial. | Son un desastre. | Son lo más importante. | Son demasiado caros.
+? ¿Por qué llama «menos futurista» a la petición? | Porque es algo muy corriente | Porque es imposible | Porque es muy cara | Porque es antigua y absurda
+@ esr20
+? ¿Qué hace el «protagonista» de la lista? | Trabaja sin distraerse | Da de comer a las palomas | Escribe novelas | Duerme hasta mediodía
+? ¿Qué quiere decir que lo sustituye «el autor»? | Que vuelve la persona real, con sus defectos | Que otro termina el trabajo | Que alguien borra la lista | Que se contrata a un ayudante
+@ esr21
+? ¿Qué dicen los puristas? | Que el doblaje estropea la película | Que los subtítulos molestan | Que Bergman es aburrido | Que el cine de barrio es mejor
+? ¿Por qué los subtítulos habrían sido «una puerta cerrada»? | La madre leía con dificultad. | El cine estaba cerrado. | No existían entonces. | Eran demasiado pequeños.
+@ esr22
+? ¿Por qué se compara al conversador con una orquesta? | Se le invita para que entretenga. | Le gusta la música. | Habla muy alto. | Viaja con mucha gente.
+? ¿Cómo reaccionan los anfitriones si no habla? | Se sienten estafados. | Se alegran. | Lo consuelan. | Contratan músicos.
+@ esr23
+? ¿Con qué deporte se compara el juicio apresurado? | Con el boxeo | Con el fútbol | Con la carrera | Con el ajedrez
+? ¿Qué exige comparar bien? | Tomarse tiempo con lo propio de cada cosa | Elegir rápido | Buscar solo semejanzas | Preguntar a un experto
+@ esl0
+? ¿Dónde vive Carlos? | En Madrid | En México | En Barcelona | En Lima
+? ¿En qué trabaja? | Es cocinero. | Es médico. | Es profesor. | Es camarero.
+@ esl1
+? ¿Qué come la persona? | Una tostada | Un bocadillo | Una tarta | Una ensalada
+? ¿Qué no quiere? | Zumo | Café | Leche | Pan
+@ esl2
+? ¿A qué hora se ven? | A las siete y media | A las ocho | A las nueve y media | A las seis y media
+? ¿Quién lleva las entradas? | Laura | Javi | El banco | Nadie
+@ esl3
+? ¿Cuánto retraso tiene el tren? | Quince minutos | Cinco minutos | Seis minutos | Cincuenta minutos
+? ¿Dónde se pueden comprar bebidas? | En la estación | En el tren | En el andén cuatro | En ningún sitio
+@ esl4
+? ¿Cómo reaccionaron sus hijos? | Se rieron. | Se enfadaron. | Le regalaron un piano. | Empezaron a tocar también.
+? ¿De qué se arrepiente? | De no haber empezado antes | De haber cambiado de profesor | De no dar conciertos | De trabajar tanto
+@ esl5
+? ¿Qué no ha cambiado de la excursión? | La hora | El día | La carretera | Todo ha cambiado
+? ¿Qué deben llevar los alumnos? | Agua y zapatos cómodos | La comida | Dinero | Un mapa
+@ esl6
+? ¿Cuándo escribe esta persona? | Todos los días a la misma hora | Cuando está inspirada | Cada dos años | Por las noches
+? ¿Qué quiere decir que la inspiración es «impuntual»? | No llega cuando se la necesita. | Llega siempre pronto. | No existe. | Dura muy poco.
+@ esl7
+? ¿Por qué han cerrado las tiendas? | Por el precio de los alquileres | Por los robos | Por las cámaras | Por falta de luz
+? ¿Qué significa «empezar la casa por el tejado»? | Hacer las cosas en el orden equivocado | Construir muy deprisa | Gastar demasiado | Vigilar desde arriba
+@ esl8
+? ¿A quién le gustaría escuchar? | A alguien que fracasó sin final feliz | A un empresario famoso | A un médico | A un profesor de economía
+? ¿Qué representa «la matrícula»? | El precio que se paga por fracasar | El coste de un congreso | Un curso universitario | Un premio
+@ esl9
+? ¿A qué se dedica la persona que habla? | A restaurar cuadros | A venderlos | A pintar retratos | A vigilar un museo
+? ¿Cuál es la tentación de su oficio? | Embellecer demasiado la obra | Trabajar deprisa | Copiar el cuadro | Firmar la obra
+@ esl10
+? ¿Qué ha faltado en el discurso anterior? | Quién pondrá el dinero | Cuándo se hará | Cuánto costará | A qué hora empezará
+? ¿Por qué agradece la persona los cuarenta minutos? | Lo dice con ironía. | Ha aprendido mucho. | Le han parecido cortos. | Quería descansar.
+@ esl11
+? ¿Qué se admiraba del abuelo? | Que hablaba poco | Que construía iglesias | Que oía muy bien | Que contaba historias
+? ¿Qué otra explicación da a algunos silencios? | No había oído la pregunta. | Estaba enfadado. | Guardaba un secreto. | No quería a su familia.
+@ esl12
+? ¿Dónde vive Marta? | En Valencia | En Sevilla | En Bilbao | En Madrid
+? ¿Qué le gusta hacer? | Bailar | Cantar | Nadar | Cocinar
+@ esl13
+? ¿A qué hora sale el autobús? | A las 11:15 | A las 11:45 | A las 10:45 | A las 7:15
+? ¿Cuánto cuesta el billete? | Dos euros | Siete euros | Doce euros | Un euro
+@ esl14
+? ¿Quién es Raúl? | Un vecino | El marido | El portero | Un compañero de trabajo
+? ¿Adónde va Raúl a las seis? | Al gimnasio | A casa | Al trabajo | Al tercer piso
+@ esl15
+? ¿Por qué no se ven los osos? | Están en el veterinario. | Están durmiendo. | Hace frío. | Están comiendo.
+? ¿Dónde está la tienda? | A la salida | Junto al lago | En la entrada | Al lado de los osos
+@ esl16
+? ¿Qué hace esta persona cada noche? | Ordena durante diez minutos | Busca el pasaporte | Limpia toda la casa | Prepara la maleta
+? ¿Qué sigue desordenado? | El armario | La cocina | El coche | El escritorio
+@ esl17
+? ¿Qué han plantado? | Tomates y lechugas | Flores | Patatas | Árboles
+? ¿Qué se dice de las cáscaras de huevo? | No cuestan nada. | Funcionan siempre. | Son caras. | Gustan a los caracoles.
+@ esl18
+? ¿Cómo reaccionó su madre? | Se preocupó por su salud. | Se alegró mucho. | Le compró una mesa. | No dijo nada.
+? ¿Qué no le gustaba de la abogacía? | Los casos nunca se acababan. | Los jueces eran duros. | Trabajaba con madera. | Tenía pocos clientes.
+@ esl19
+? ¿Qué opina de que las series sean mejores que el cine? | Es posible. | Es absurdo. | Está demostrado. | No le interesa.
+? ¿Qué dice sobre la duración? | Lo malo es que se note el alargamiento. | Todo debe durar dos horas. | Diez horas es poco. | Las series largas son siempre malas.
+@ esl20
+? ¿Cuántas editoriales rechazaron la novela? | Once | Doce | Una | Dos
+? ¿Con qué condición acepta hablar? | Poder mencionar también la suerte | Cobrar por ello | No hablar de libros | Que no haya jóvenes
+@ esl21
+? ¿Qué se dibujaba donde acababa lo conocido? | Monstruos | Montañas | Barcos | Nada
+? ¿Por qué le tranquilizaba más el dragón? | Advertía del peligro. | Era simpático. | Era de colores. | No existía.
+@ esl22
+? ¿Qué representa «el precipicio»? | Un riesgo que nadie quiere mencionar | Un lugar turístico | Una oportunidad | Una carretera nueva
+? ¿Cómo le hacen la acusación de pesimismo? | Con cierto cariño | Con mucha rabia | Por escrito | En secreto
+@ esl23
+? ¿Cuánto hace que conserva a sus amigos? | Cincuenta años | Tres años | Quince años | Veinticinco años
+? ¿Qué evita vivir en ciudades distintas? | Los conflictos diarios | Los viajes | El olvido | La soledad

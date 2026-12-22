@@ -1,4 +1,5 @@
-// Checks bank/*.txt (each language has two files, joined here) and packs it into public/js/bank-*.js
+// Checks bank/*.txt (each language has three files, joined here: two with texts,
+// and *-questions.txt with two more questions for each text, under "@ text id") and packs it into public/js/bank-*.js
 // Usage: node tools/build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -51,8 +52,19 @@ export function parse(lang) {
     } else set.text = (set.text + ' ' + line.trim()).trim();
   });
 
-  for (const s of ['reading', 'listening']) for (const t of out[s])
-    if (t.qs.length !== 2 || !t.text) problems.push(`${t.id}: needs a text and 2 questions`);
+  const all = new Map([...out.reading, ...out.listening].map(t => [t.id, t]));
+  set = null;
+  fs.readFileSync(path.join(ROOT, 'bank', `${lang}-questions.txt`), 'utf8').replace(/\r/g, '').split('\n').forEach((line, i) => {
+    const where = `${lang}-questions.txt:${i + 1}`;
+    if (!line.trim()) return;
+    if (line.startsWith('@ ')) { set = all.get(line.slice(2).trim()); if (!set) problems.push(`${where}: unknown text`); return; }
+    const [q, ...opts] = line.replace(/^\? /, '').split(' | ');
+    if (set) set.qs.push({ q: q.trim(), o: options(opts, where) });
+  });
+  for (const t of all.values()) {
+    if (t.qs.length !== 4 || !t.text) problems.push(`${t.id}: needs a text and 4 questions, has ${t.qs.length}`);
+    if (new Set(t.qs.map(q => q.q)).size !== t.qs.length) problems.push(`${t.id}: repeated question`);
+  }
   for (const n of names) for (const s of Object.keys(out)) {
     const c = out[s].filter(x => x.level === n).length;
     const want = s === 'use' ? (E.SPLIT[lang] ? 16 : 24) : (E.SPLIT[lang] ? 2 : 4);
