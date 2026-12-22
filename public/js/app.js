@@ -242,12 +242,12 @@
       run.flush = null;
     };
     exam.flush = () => save(false);
-    $$('input', host).forEach(r => { r.onchange = () => { picks[+r.name.slice(1)] = +r.value; $('#blank').textContent = ''; warned = false; }; });
-    let warned = false;
+    $$('input', host).forEach(r => { r.onchange = () => { picks[+r.name.slice(1)] = +r.value; left(); }; });
+    // Shown before the button is pressed, so one tap is always enough.
+    const left = () => { const n = picks.filter(p => p < 0).length; $('#blank').textContent = n ? t('blank', { n }) : ''; };
+    left();
     $('#ok').onclick = () => {
       if (G.covered || exam !== run || !exam.flush) return;
-      const n = picks.filter(p => p < 0).length;
-      if (n && !warned) { warned = true; $('#blank').textContent = t('blank', { n }); return; }
       save(true);
       const card = $('.card', host); card.classList.add('out');
       setTimeout(() => { if (exam === run && document.contains(card)) { scrollTo(0, 0); done(); } }, 200);

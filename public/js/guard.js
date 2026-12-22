@@ -75,7 +75,10 @@
     },
     pagehide() { /* the bs_active mark stays, so the next visit reports it */ },
     // Hide at once, but only count a warning if the focus is really gone.
-    blur() {
+    // Only the window itself: moving from one button to another also sends blur and
+    // focus events through here, and hiding the page then would swallow the next tap.
+    blur(e) {
+      if (e.target !== window) return;
       document.documentElement.classList.add('covered');
       clearTimeout(blurWait);
       blurWait = setTimeout(() => {
@@ -84,7 +87,7 @@
         if (state === null || state === 'shot') cover('away', C.awaySeconds);
       }, 500);
     },
-    focus() { clearTimeout(blurWait); if (state === null) h.onUncover(); else if (state === 'away') { stopTimer(); if (usedFs && !fsEl()) cover('fs', C.fullscreenSeconds); else uncover(); } },
+    focus(e) { if (e && e.target !== window) return; clearTimeout(blurWait); if (state === null) h.onUncover(); else if (state === 'away') { stopTimer(); if (usedFs && !fsEl()) cover('fs', C.fullscreenSeconds); else uncover(); } },
     fs() { if (usedFs && !fsEl() && !document.hidden) cover('fs', C.fullscreenSeconds); },
     keydown(e) {
       const k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
