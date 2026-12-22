@@ -1,4 +1,5 @@
 window.BSICONS = {
+  again: '<path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5M19.5 3v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
   wa: '<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 7.6c.3-.3.8-.3 1 .1l.8 1.6c.1.3 0 .5-.1.7l-.6.7c.6 1.3 1.6 2.3 2.9 2.900l.7-.6c.2-.2.5-.2.7-.1l1.6.8c.4.2.4.7.1 1-.6.8-1.5 1.2-2.5 1-2.8-.6-5-2.8-5.6-5.6-.2-1 .2-1.9 1-2.500Z" fill="currentColor"/>',
   ig: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.8" cy="7.2" r="1.2" fill="currentColor"/>',
   fb: '<path d="M12 3.500c-4.9 0-8.7 3.5-8.7 8 0 2.5 1.1 4.7 3 6.100V21l2.9-1.600c.9.2 1.8.4 2.8.4 4.9 0 8.7-3.6 8.7-8.100s-3.8-8.2-8.7-8.200Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7 13.8 3.7-3.9 2.7 2.1 3.5-2.1-3.7 3.9-2.7-2.100Z" fill="currentColor"/>',

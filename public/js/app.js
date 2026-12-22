@@ -240,13 +240,23 @@
     if (!a || a.dataset.id !== it.id) { stopAudio(); a = exam.audio = new Audio(it.audio); a.dataset.id = it.id; a.preload = 'auto'; }
     const draw = () => {
       const on = !a.paused && !a.ended;
-      box.classList.toggle('on', on); b.disabled = on || left.n <= 0;
-      b.setAttribute('aria-label', t('play'));
-      p.textContent = on ? t('playing') : left.n > 0 ? `${t('play')} (${t('playsLeft', { n: left.n })})` : t('noPlays');
+      const held = a.paused && !a.ended && a.currentTime > 0; // stopped halfway by a warning screen
+      box.classList.toggle('on', on); b.disabled = !held && left.n <= 0;
+      const ic = on ? 'again' : 'play';
+      if (b.dataset.ic !== ic) { b.dataset.ic = ic; b.innerHTML = icon(ic); }
+      b.setAttribute('aria-label', t(on ? 'replay' : 'play'));
+      p.textContent = on ? (left.n > 0 ? `${t('replay')} (${t('playsLeft', { n: left.n })})` : t('playing')) : held ? t('goOn') : left.n > 0 ? `${t('play')} (${t('playsLeft', { n: left.n })})` : t('noPlays');
     };
     const fail = () => { if (exam && exam.audio === a && $('#plays')) { p.innerHTML = `${t('audioErr')} <button type="button" class="link" id="skip">${t('skip')}</button>`; $('#skip').onclick = skip; } };
     a.onplaying = a.onended = a.onpause = draw; a.onerror = fail;
-    b.onclick = () => { if (left.n <= 0) return; b.disabled = true; a.currentTime = 0; a.play().then(() => { left.n--; draw(); }, fail); };
+    // Always the same Audio element, so a restart can never sound twice.
+    b.onclick = () => {
+      const held = a.paused && !a.ended && a.currentTime > 0;
+      if (!held && left.n <= 0) return;
+      if (!a.paused && !a.ended) { left.n--; a.currentTime = 0; return draw(); }
+      b.disabled = true; if (!held) a.currentTime = 0;
+      a.play().then(() => { if (!held) left.n--; draw(); }, fail);
+    };
     draw();
     if (a.error) fail();
   }
