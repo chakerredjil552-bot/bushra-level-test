@@ -1,0 +1,387 @@
+// Texts and recordings written by Claude (AI) for this site, except where a line "=" names another author.
+
+# esr0 A1 reading
+Me llamo Lucía y tengo doce años. Vivo en Sevilla con mis padres y mi abuela. Tengo un perro pequeño que se llama Toby. Me gusta mucho nadar.
+? ¿Con quién vive Lucía? | Con sus padres y su abuela | Con sus hermanos | Con sus tíos | Con una amiga
+? ¿Quién es Toby? | Un perro | Un hermano | Un gato | Un amigo
+? ¿Dónde vive Lucía? | En Sevilla | En Madrid | En Granada | En Toledo
+? ¿Qué le gusta hacer? | Nadar | Correr | Leer | Bailar
+
+# esr1 A1 reading
+Pablo trabaja en un restaurante. Empieza a las once de la mañana y termina a las cinco. Va al trabajo en bicicleta. Los lunes no trabaja: estudia inglés y come con su madre.
+? ¿Cómo va Pablo al trabajo? | En bicicleta | En autobús | En coche | A pie
+? ¿Qué hace Pablo los lunes? | Estudia | Trabaja hasta las cinco | Va al restaurante a trabajar | Compra una bicicleta
+? ¿A qué hora empieza Pablo? | A las once | A las cinco | A las diez | A la una
+? ¿Dónde trabaja Pablo? | En un restaurante | En una escuela | En una tienda | En un hotel
+
+# esr12 A1 reading
+Esta es mi clase. Hay dieciocho alumnos. La profesora se llama Carmen y es muy simpática. En la clase hay una ventana grande y muchos dibujos. Mi mejor amigo es Leo.
+? ¿Cómo es la profesora? | Simpática | Seria | Alta | Joven
+? ¿Quién es Leo? | Un amigo | El profesor | Un perro | Un hermano
+? ¿Cuántos alumnos hay? | Dieciocho | Ocho | Dieciséis | Ochenta
+? ¿Qué hay en la clase? | Muchos dibujos | Una televisión | Dos ventanas | Un gato
+
+# esr13 A1 reading
+Tienda de ropa La Moda. Abrimos de lunes a sábado, de diez a ocho. Los domingos cerramos. Esta semana, dos camisetas por quince euros. Estamos al lado del cine.
+? ¿Qué día está cerrada la tienda? | El domingo | El sábado | El lunes | Ninguno
+? ¿Dónde está la tienda? | Cerca del cine | Lejos del cine | En el mercado | En la estación
+? ¿A qué hora abre la tienda? | A las diez | A las ocho | A las nueve | A las quince
+? ¿Cuánto cuestan dos camisetas esta semana? | 15 euros | 10 euros | 8 euros | 5 euros
+
+# esr24 A1 reading
+Me llamo Omar y tengo nueve años. Mi hermana se llama Nora y tiene seis. Por la mañana desayunamos leche y pan con mi madre. Después vamos a la escuela a pie. Por la tarde juego al fútbol en el patio.
+? ¿Cuántos años tiene Omar? | Nueve | Seis | Siete | Diez
+? ¿Quién es Nora? | Su hermana | Su madre | Su amiga | Su profesora
+? ¿Cómo van a la escuela? | A pie | En coche | En autobús | En bicicleta
+? ¿Qué hace Omar por la tarde? | Juega al fútbol. | Come con su madre. | Va a la escuela. | Bebe leche.
+
+# esr25 A1 reading
+Biblioteca del barrio. Abierta de lunes a viernes, de nueve a siete. Los sábados, solo por la mañana. Los niños tienen una sala con juegos en el primer piso. El carné es gratis. No se puede comer en la sala de lectura.
+? ¿Qué día está cerrada la biblioteca? | El domingo | El sábado | El lunes | El viernes
+? ¿Dónde está la sala de los niños? | En el primer piso | En la entrada | En la calle | En el tercer piso
+? ¿Cuánto cuesta el carné? | Nada | Un euro | Siete euros | Nueve euros
+? ¿Qué está prohibido en la sala de lectura? | Comer | Leer | Estudiar | Entrar
+
+# esr2 A2 reading
+Hola, Marta: gracias por invitarme, pero el sábado no puedo ir porque mi hermano se casa. Va a ser una fiesta muy grande, con más de cien personas. ¿Quieres que nos veamos el martes? Podemos ir al museo, que es gratis por la tarde. Un beso, Elena.
+? ¿Por qué no puede ir Elena el sábado? | Tiene una boda. | Tiene que trabajar. | Está enferma. | Va al museo.
+? ¿Qué propone Elena? | Hacer algo otro día | Invitar a cien personas | Ir al museo el sábado | Pagar la entrada de Marta
+? ¿Quién se casa? | El hermano de Elena | Marta | Elena | Un amigo de Marta
+? ¿Cuánto cuesta el museo el martes por la tarde? | Nada | Cien euros | Diez euros | No se sabe
+
+# esr3 A2 reading
+Piscina municipal: aviso. Durante el mes de julio, la piscina abrirá una hora antes, a las nueve. Los niños menores de diez años tienen que venir con un adulto. Es obligatorio ducharse antes de entrar en el agua. No se puede comer cerca de la piscina, pero hay mesas en el jardín.
+? ¿Qué cambia en julio? | La hora de apertura | El precio | La edad mínima | El lugar de las duchas
+? ¿Dónde se puede comer? | En el jardín | Al lado del agua | En las duchas | En ningún sitio
+? ¿Quién debe ir con un adulto? | Los menores de diez años | Todos los niños | Los mayores | Los que no saben nadar
+? ¿Qué hay que hacer antes de bañarse? | Ducharse | Comer | Pagar | Esperar una hora
+
+# esr14 A2 reading
+El verano pasado fui a Granada con mis primas. El hotel era barato, pero estaba lejos del centro y no había ascensor. Lo mejor fue la visita a la Alhambra: nos levantamos a las seis para no hacer cola. El último día perdí el móvil, pero un camarero lo encontró y me lo guardó. ¡Qué suerte!
+? ¿Qué problema tenía el hotel? | Estaba lejos. | Era muy caro. | No tenía habitaciones. | Era ruidoso.
+? ¿Qué hizo el camarero? | Guardó el móvil. | Robó el móvil. | Llamó a las primas. | Vendió las entradas.
+? ¿Qué le gustó más? | La Alhambra | El hotel | El ascensor | La comida
+? ¿Por qué se levantaron tan temprano? | Para no esperar mucho | Para tomar el tren | Para buscar el móvil | Porque había ruido
+
+# esr15 A2 reading
+Se busca persona para pasear a mi perro, Rocky, por las mañanas, de lunes a viernes. Es un perro tranquilo, pero grande, así que es mejor tener experiencia. Pago ocho euros por hora. Si te interesa, escríbeme un mensaje; no llames, por favor, porque trabajo de noche y por el día duermo.
+? ¿Por qué no hay que llamar? | La persona duerme de día. | No tiene teléfono. | El perro se pone nervioso. | Trabaja por las mañanas.
+? ¿Qué se necesita? | Experiencia con perros grandes | Un coche | Trabajar los sábados | Tener un perro
+? ¿Cómo es Rocky? | Grande y tranquilo | Pequeño y nervioso | Grande y agresivo | Joven y pequeño
+? ¿Cuándo hay que pasear al perro? | Por la mañana, entre semana | Por la noche | Los fines de semana | Todos los días por la tarde
+
+# esr26 A2 reading
+Querida abuela: Ya estamos en la playa. El viaje fue largo, casi seis horas, pero paramos a comer en un pueblo muy bonito. Nuestra casa está cerca del mar y tiene una terraza. Ayer Pablo aprendió a nadar y está muy contento. Mañana queremos visitar un castillo, si no hace demasiado calor. Volvemos el domingo por la noche. Un beso, Carmen
+? ¿Cómo fue el viaje? | Largo | Rápido | Difícil | Aburrido
+? ¿Dónde está la casa? | Cerca del mar | Al lado de un castillo | En un pueblo | Lejos de la playa
+? ¿Qué hizo Pablo ayer? | Aprendió a nadar. | Visitó un castillo. | Comió en un pueblo. | Escribió a su abuela.
+? ¿Cuándo vuelven? | El domingo | Mañana | El sábado | En seis horas
+
+# esr27 A2 reading
+Se vende bicicleta de niña, de color rojo, en muy buen estado. Mi hija tiene ahora doce años y necesita una más grande. Precio: cuarenta euros. Regalo el casco y una cesta. Se puede ver en Toledo por las tardes, a partir de las seis. Si le interesa, llame a Julia. No la envío por correo.
+? ¿Por qué se vende la bicicleta? | Es pequeña para la niña. | Está un poco rota. | A la niña no le gusta. | Es demasiado vieja.
+? ¿Qué regala Julia? | Un casco | Una bicicleta | Unas ruedas | Una chaqueta
+? ¿Cuándo se puede ver la bicicleta? | Por la tarde | Por la mañana | A mediodía | El fin de semana
+? ¿Qué tiene que hacer el comprador? | Ir a Toledo | Pagar el envío | Escribir una carta | Comprar un casco
+
+# esr4 B1 reading
+Hace un año vendí el coche. Al principio lo hice por dinero, porque el seguro y la gasolina me costaban demasiado. Ahora voy a todas partes en bici o en tren, y he descubierto barrios de mi ciudad que no conocía. No todo es perfecto: cuando llueve, me acuerdo del coche con cariño. Pero no pienso comprar otro.
+? ¿Por qué vendió el coche? | Gastaba demasiado dinero en él. | Tuvo un accidente con él. | Se fue a vivir a otra ciudad. | Ya no le gustaba conducir.
+? ¿Qué ha descubierto gracias al cambio? | Barrios que no conocía | Un trabajo mejor | Amigos que van en bici | Un tren más barato
+? ¿Qué opina ahora de su decisión? | Está contento, aunque hay días malos. | Se arrepiente y buscará otro coche. | Cree que fue un error muy caro. | Todavía no sabe si hizo bien.
+
+# esr5 B1 reading
+Cada vez hay más pueblos que ofrecen casas casi gratis a familias dispuestas a mudarse. La idea parece estupenda, pero no siempre funciona. Muchas familias se marchan después del primer invierno, no por el frío, sino porque no hay trabajo ni una buena conexión a internet. Los pueblos que han tenido éxito son los que primero mejoraron sus servicios y después buscaron vecinos.
+? ¿Por qué se van muchas familias? | Faltan trabajo e internet. | Hace demasiado frío en invierno. | Las casas están en mal estado. | Los vecinos no las reciben bien.
+? ¿Qué ofrecen estos pueblos? | Casas a muy bajo precio | Un trabajo para cada familia | Dinero para abrir un negocio | Clases gratis para los niños
+? ¿Qué hicieron los pueblos que tuvieron éxito? | Mejorar antes sus servicios | Regalar muchas más casas | Buscar vecinos en invierno | Elegir solo familias jóvenes
+
+# esr16 B1 reading
+Mi abuela aprendió a usar el móvil a los ochenta años. Al principio nos llamaba por error a cualquier hora y mandaba mensajes vacíos. Ahora tiene un grupo con sus amigas del pueblo, donde comparten recetas y fotos antiguas. Dice que lo mejor no es hablar con los nietos, sino haber encontrado a una compañera de escuela a la que no veía desde hacía sesenta años.
+? ¿Qué pasaba al principio? | Se equivocaba a menudo con el móvil. | No quería ni tocar el móvil. | Perdía el móvil todas las semanas. | Pedía ayuda a sus nietos cada día.
+? ¿Para qué usa el grupo con sus amigas? | Para compartir recetas y fotos | Para organizar viajes al pueblo | Para hablar de sus nietos | Para leer las noticias
+? ¿Qué es lo mejor para ella? | Haber encontrado a una vieja amiga | Poder hablar con sus nietos | Haber aprendido a los ochenta años | Tener fotos de cuando era joven
+
+# esr17 B1 reading
+Un instituto de mi ciudad ha prohibido los móviles también en el recreo. Los alumnos protestaron las primeras semanas. Sin embargo, según los profesores, el patio ha cambiado: hay más partidos, más conversaciones y también más ruido. Algunos padres siguen sin estar de acuerdo, porque quieren poder localizar a sus hijos en cualquier momento.
+? ¿Qué ha cambiado en el patio? | Los alumnos hablan y juegan más. | Hay menos ruido que antes. | Los alumnos aprovechan para estudiar. | Los profesores vigilan más que antes.
+? ¿Cómo reaccionaron los alumnos al principio? | Protestaron. | Se alegraron. | Dejaron de ir a clase. | No dijeron nada.
+? ¿Por qué no están de acuerdo algunos padres? | Quieren poder localizar a sus hijos. | Creen que los hijos se aburren. | Piensan que el móvil ayuda a estudiar. | Temen que los hijos pierdan el móvil.
+
+# esr6 B2 reading
+Durante décadas se nos ha repetido que el desayuno es la comida más importante del día. Pocos saben que buena parte de esa idea la difundieron los propios fabricantes de cereales. Los estudios más recientes son bastante más prudentes: a algunas personas les sienta bien desayunar y a otras no les aporta gran cosa. Lo que sí parece claro es que saltárselo para después devorar bollería a media mañana no es una estrategia brillante.
+? ¿Quién ayudó a extender la idea sobre el desayuno? | Las empresas de cereales | Los médicos deportivos | Los maestros de escuela | Los estudios recientes
+? ¿Qué dicen los estudios más recientes? | Depende de cada persona. | Desayunar es imprescindible. | Desayunar mucho engorda. | Lo mejor es comer a media mañana.
+? ¿Qué se critica en la última frase? | No desayunar y comer dulces más tarde | Desayunar siempre lo mismo cada mañana | Comer muy deprisa antes de ir al trabajo | Hacer deporte sin haber desayunado
+
+# esr7 B2 reading
+La llegada de turistas ha salvado de la ruina a más de un casco histórico. Sería injusto negarlo. Ahora bien, cuando la última panadería se convierte en tienda de recuerdos y los vecinos ya solo se cruzan con maletas, cabe preguntarse qué es exactamente lo que se ha salvado. Las fachadas relucen, sí; detrás, cada vez más ventanas llevan meses sin encenderse.
+? ¿Qué reconoce el autor? | El turismo ha evitado la ruina de algunos barrios. | El turismo ha traído a muchas familias nuevas. | Los turistas cuidan mal los edificios antiguos. | Las panaderías venden más gracias a los turistas.
+? ¿Qué se pregunta? | Si de verdad se ha salvado el barrio | Cómo atraer a más visitantes | Quién paga la pintura de las fachadas | Cuándo volverán a abrir las tiendas
+? ¿Qué sugiere la última frase? | Cada vez vive menos gente allí. | Los edificios se quedan sin luz. | Los turistas se acuestan temprano. | Las obras no han terminado todavía.
+
+# esr18 B2 reading
+Se suele decir que tardamos veintiún días en crear un hábito. La cifra procede de un cirujano que, en los años sesenta, observó cuánto tardaban sus pacientes en acostumbrarse a su nuevo rostro. Nada que ver con ir al gimnasio. Un estudio posterior calculó una media de sesenta y seis días, con enormes diferencias entre personas. La buena noticia es que saltarse un día no arruina el proceso; la mala, que tampoco lo hace más corto.
+? ¿De dónde viene la cifra de veintiún días? | De observar algo muy distinto | De un estudio sobre el deporte | De la publicidad de un gimnasio | De una encuesta muy reciente
+? ¿Qué dice el estudio posterior? | La duración cambia mucho según la persona. | La duración es casi igual para todos. | Se tarda menos de lo que se creía. | Es imposible medir la duración.
+? ¿Qué pasa si uno falla un día? | No se estropea el proceso. | Hay que empezar desde cero. | El hábito llega antes. | Se pierde todo el mes.
+
+# esr19 B2 reading
+Las ciudades compiten por llamarse «inteligentes». Instalan sensores en los contenedores, farolas que se encienden solas y pantallas que anuncian cuántos minutos faltan para el autobús. Todo eso está muy bien, aunque los vecinos que entrevistamos coincidían en una petición menos futurista: bancos donde sentarse. Quizá la inteligencia de una ciudad se mida mejor por la cantidad de gente mayor que se ve en sus calles.
+? ¿Qué pedían los vecinos? | Algo sencillo y útil | Más información en la calle | Autobuses más rápidos | Más seguridad por la noche
+? ¿Qué opina el autor de los sensores y las pantallas? | Están bien, pero no son lo esencial. | Son un gasto que habría que evitar. | Son la mejor idea de los últimos años. | Funcionan peor de lo que se dice.
+? ¿Cómo mediría él la inteligencia de una ciudad? | Por la gente mayor que hay en la calle | Por el número de aparatos instalados | Por la energía que ahorra cada año | Por lo rápido que llega el autobús
+
+# esr8 C1 reading
+Se suele elogiar al viajero que «no parece turista», como si el turista fuera siempre el otro. Conviene recordar que quien presume de haber encontrado la última playa virgen es, por lo general, el primero en contarlo, y con ello firma su sentencia. El turista de chanclas y mapa, al menos, no se engaña acerca de lo que es. Hay más honradez en su fila de museo que en muchas aventuras de catálogo.
+? ¿A quién critica el autor? | A los viajeros que se creen mejores | A los turistas que hacen cola | A las agencias que venden viajes | A quienes no salen de su país
+? ¿Qué quiere decir «con ello firma su sentencia»? | Al contarlo, ayuda a estropear el lugar. | Al llegar tarde, pierde la oportunidad. | Al quedarse allí, incumple la ley. | Al presumir, se queda sin amigos.
+? ¿Qué valora en el turista típico? | No finge ser otra cosa. | Gasta más dinero. | Respeta más los museos. | Prepara mejor sus viajes.
+
+# esr9 C1 reading
+Las palabras envejecen de manera desigual. Algunas mueren jóvenes, víctimas de la moda que las encumbró; otras se jubilan con discreción en los pueblos, donde todavía hay quien las saca a pasear. Los académicos, a quienes se atribuye la potestad de matarlas o resucitarlas, se limitan en realidad a levantar acta. Una palabra no desaparece porque la borren del diccionario: la borran porque ya se había ido.
+? ¿Cuál es el papel de los académicos, según el texto? | Registrar lo que ya ha cambiado | Decidir qué palabras deben morir | Proteger el habla de los pueblos | Inventar palabras para cosas nuevas
+? ¿Qué pasa con muchas palabras de moda? | Duran poco. | Pasan a los pueblos. | Cambian de sentido. | Nadie las escribe.
+? ¿Dónde siguen vivas algunas palabras antiguas? | En los pueblos | En los periódicos | En la academia | En la publicidad
+
+# esr20 C1 reading
+La lista de tareas es un género de ficción. Quien la redacta por la mañana inventa a un personaje: alguien diligente, que contesta correos a la primera y no se distrae con las palomas del alféizar. A mediodía el protagonista ha sido sustituido por el autor. De ahí esa pequeña trampa, tan extendida, de añadir a la lista lo que ya se ha hecho, para tener el placer de tacharlo.
+? ¿Por qué llama a la lista «un género de ficción»? | Describe a alguien que no somos. | La suelen escribir los novelistas. | Contiene mentiras sobre los demás. | Nadie la lee cuando está terminada.
+? ¿Qué quiere decir que «el autor» sustituye al protagonista? | Vuelve la persona real, con sus defectos. | Otro compañero termina el trabajo. | Alguien borra la lista a mediodía. | El jefe cambia el orden de las tareas.
+? ¿Para qué se añaden tareas ya hechas? | Para sentir que se avanza | Para engañar a los compañeros | Para no olvidarlas al día siguiente | Para trabajar menos por la tarde
+
+# esr21 C1 reading
+Dicen los puristas que el doblaje es una mutilación. No les falta razón: se pierde la voz, que es la mitad del actor. Pero convendría escuchar también a mi madre, que descubrió a Bergman en un cine de barrio sin saber leer con soltura. Para ella los subtítulos habrían sido una puerta cerrada con mucha elegancia. Toda fidelidad deja a alguien fuera; la cuestión es saber a quién.
+? ¿Qué postura adopta el autor sobre el doblaje? | Ve lo que se pierde y lo que se gana. | Lo rechaza por completo. | Lo prefiere siempre a los subtítulos. | Lo considera un problema menor.
+? ¿Por qué habla de su madre? | Gracias al doblaje pudo descubrir ese cine. | Nunca le gustaron las películas extranjeras. | Trabajaba doblando películas en su barrio. | Prefería leer los subtítulos en voz alta.
+? ¿Qué quiere decir «una puerta cerrada con mucha elegancia»? | Los subtítulos la habrían dejado fuera. | El cine era demasiado caro para ella. | Las películas eran difíciles de entender. | Los puristas no la dejaban entrar.
+
+# esr10 C2 reading
+Hay quien cultiva la puntualidad como otros la calumnia: para dejar en evidencia al prójimo. Llega diez minutos antes, se instala en la espera como en un trono y desde allí administra miradas al reloj. No le mueve el respeto por el tiempo ajeno, por más que lo proclame, sino el modesto placer de ser acreedor de alguien. Privadlo de impuntuales y lo habréis dejado sin oficio.
+? ¿Qué mueve en realidad a esta persona puntual? | Sentirse superior a los demás | El respeto por el tiempo ajeno | El miedo a perderse algo | La costumbre de su familia
+? ¿Qué dice ella de sí misma, según el autor? | Que respeta el tiempo de los otros | Que disfruta esperando a solas | Que le cuesta mucho ser puntual | Que no le importa la opinión ajena
+? ¿Qué quiere decir la última frase? | Necesita que los demás lleguen tarde. | Perderá su trabajo por esperar tanto. | Debería buscar otra ocupación. | Enseña a los demás a ser puntuales.
+
+# esr11 C2 reading
+De los clásicos se dice que nunca terminan de decir lo que tienen que decir; lo que suele callarse es que rara vez se les deja empezar. Llegan a nuestras manos tan envueltos en prólogos, efemérides y veneración que abrirlos parece una descortesía. No es el olvido lo que los amenaza, sino esa reverencia que los embalsama. A un muerto ilustre se le llevan flores; a un vivo, en cambio, se le lleva la contraria.
+? ¿Cuál es el verdadero peligro para los clásicos? | El exceso de respeto | El olvido de los lectores | La falta de buenas ediciones | La competencia de los autores vivos
+? ¿Qué efecto tienen los prólogos y homenajes? | Hacen que cueste acercarse al libro. | Ayudan a entender mejor el libro. | Consiguen que el libro se venda más. | Evitan que se olvide a su autor.
+? ¿Qué actitud defiende la última frase? | Atreverse a discutir con ellos | Llevar flores a su tumba | Leer solo a autores vivos | Dejarlos descansar en paz
+
+# esr22 C2 reading
+Al conversador brillante se le perdona todo salvo que calle. Se le invita como se contrata una orquesta, y si una noche llega cansado y se limita a comer, los anfitriones cambian miradas de acreedor. Él lo sabe, y por eso ensaya en el taxi la improvisación de los postres. Hay ingenios que mueren así, de éxito, sin haber podido permitirse jamás una opinión corriente ni una frase a medio hacer.
+? ¿Qué revela «ensaya en el taxi la improvisación»? | Su gracia natural es en realidad un trabajo. | Se pone nervioso cuando viaja solo por la ciudad. | Le gusta conversar con los conductores. | Nunca prepara lo que va a decir.
+? ¿Cómo reaccionan los anfitriones si no habla? | Se sienten engañados. | Se preocupan por él. | Se alegran de poder hablar. | Le ofrecen más comida.
+? ¿Cuál es el precio del ingenio, según el texto? | No poder ser nunca una persona corriente | Perder poco a poco a los mejores amigos | Tener que pagar siempre la cena | Olvidar las historias de su propia vida
+
+# esr23 C2 reading
+Se nos previene contra las comparaciones, que son odiosas, y sin embargo no hacemos otra cosa: pensar es comparar. Lo odioso no es el cotejo sino el fallo, esa prisa por levantar el brazo de uno de los púgiles cuando apenas ha sonado la campana. Comparar bien exige demorarse en lo que cada cosa tiene de irreductible, hasta que la pregunta por la mejor se vuelva, si no absurda, al menos de mala educación.
+? ¿Qué es lo criticable, según el autor? | La prisa por declarar un ganador | El hecho mismo de comparar | La violencia de ciertos deportes | La mala educación de los jueces
+? ¿Qué exige comparar bien? | Detenerse en lo propio de cada cosa | Buscar solo lo que tienen en común | Escuchar la opinión de un experto | Decidir antes de que pase el momento
+? ¿A qué llevaría una buena comparación? | Dejaría de importar cuál es mejor. | Quedaría claro cuál es la mejor. | Todas las cosas parecerían iguales. | Nadie querría volver a comparar.
+
+# esr28 C2 reading
+= Mariano José de Larra, «Vuelva usted mañana» (1833) | dominio público | https://es.wikisource.org/wiki/Vuelva_usted_ma%C3%B1ana
+No paró aquí; un sastre tardó veinte días en hacerle un frac, que le había mandado llevarle en veinticuatro horas; el zapatero le obligó con su tardanza a comprar botas hechas; la planchadora necesitó quince días para plancharle una camisola; y el sombrerero, a quien le había enviado su sombrero a variar el ala, le tuvo dos días con la cabeza al aire y sin salir de casa. Sus conocidos y amigos no le asistían a una sola cita, ni avisaban cuando faltaban, ni respondían a sus esquelas. ¡Qué formalidad y qué exactitud!
+? ¿Qué critica el autor? | La falta de seriedad con el trabajo y las citas | Los precios que pagaban los extranjeros | La mala calidad de la ropa de la época | El carácter impaciente de los viajeros
+? ¿Por qué no salió de casa durante dos días? | No tenía su sombrero. | Esperaba a unos amigos. | Se había puesto enfermo. | Le faltaban las botas.
+? ¿Cómo hay que entender la última frase? | Dice lo contrario de lo que piensa. | Alaba de verdad a los trabajadores. | Pide disculpas por haber exagerado. | Resume lo que opinaban los amigos.
+
+# esr29 C2 reading
+= Mariano José de Larra, «Vuelva usted mañana» (1833) | dominio público | https://es.wikisource.org/wiki/Vuelva_usted_ma%C3%B1ana
+Muchas veces la falta de una causa determinante en las cosas nos hace creer que debe de haberlas profundas para mantenerlas al abrigo de nuestra penetración. Tal es el orgullo del hombre, que más quiere declarar en alta voz que las cosas son incomprensibles cuando no las comprende él, que confesar que el ignorarlas puede depender de su torpeza.
+? ¿Qué defecto humano describe el autor? | No admitir que uno no entiende algo | Hablar en voz demasiado alta | Buscar respuestas demasiado sencillas | Reírse de quien hace preguntas
+? ¿Qué hace la gente cuando no entiende algo, según él? | Dice que nadie puede entenderlo. | Pide ayuda a alguien más sabio. | Deja de interesarse por ello. | Se inventa una explicación simple.
+? ¿Cuál podría ser la verdadera causa de no entender? | La propia falta de habilidad | La profundidad de las cosas | El orgullo de los demás | La falta de tiempo
+
+# esl0 A1 listening
+Hola, soy Carlos. Soy de México, pero vivo en Madrid. Soy cocinero. Tengo una hija de cuatro años.
+? ¿De dónde es Carlos? | De México | De Madrid | De Perú | De Argentina
+? ¿Cuántos años tiene su hija? | Cuatro | Catorce | Cinco | Tres
+? ¿Dónde vive Carlos? | En Madrid | En México | En Barcelona | En Lima
+? ¿En qué trabaja? | Es cocinero. | Es médico. | Es profesor. | Es camarero.
+
+# esl1 A1 listening
+Buenos días. Quiero un café con leche y una tostada, por favor. No, zumo no, gracias. ¿Cuánto es? ¿Tres euros cincuenta? Aquí tiene.
+? ¿Qué bebe la persona? | Café con leche | Zumo | Té | Agua
+? ¿Cuánto paga? | 3,50 € | 3,15 € | 13,50 € | 5,30 €
+? ¿Qué come la persona? | Una tostada | Un bocadillo | Una tarta | Una ensalada
+? ¿Qué no quiere? | Zumo | Café | Leche | Pan
+
+# esl12 A1 listening
+Hola, me llamo Marta. Tengo diecinueve años y soy estudiante. Vivo en Valencia. Me gusta cocinar y tengo dos gatos.
+? ¿Cuántos años tiene Marta? | Diecinueve | Dieciséis | Nueve | Noventa
+? ¿Qué animales tiene? | Dos gatos | Dos perros | Un gato | Doce gatos
+? ¿Dónde vive Marta? | En Valencia | En Sevilla | En Bilbao | En Madrid
+? ¿Qué le gusta hacer? | Cocinar | Correr | Nadar | Leer
+
+# esl13 A1 listening
+El autobús para la playa es el número siete. Sale a las once y cuarto. El billete cuesta dos euros. La parada está delante del hotel.
+? ¿Qué autobús va a la playa? | El siete | El once | El dos | El cuatro
+? ¿Dónde está la parada? | Delante del hotel | En la playa | Detrás del hotel | En la estación
+? ¿A qué hora sale el autobús? | A las 11:15 | A las 11:45 | A las 10:45 | A las 7:15
+? ¿Cuánto cuesta el billete? | Dos euros | Siete euros | Doce euros | Un euro
+
+# esl24 A1 listening
+¿Mamá? Soy Sara. Estoy en casa de Lucía. Hacemos los deberes de matemáticas. Vuelvo a casa a las siete. ¿Qué hay para cenar? ¿Pollo con patatas? ¡Qué bien! Hasta luego.
+? ¿Con quién habla Sara? | Con su madre | Con su padre | Con Lucía | Con su profesora
+? ¿Dónde está Sara? | En casa de una amiga | En la escuela | En su casa | En la calle
+? ¿A qué hora vuelve? | A las siete | A las seis | A las nueve | A las dos
+? ¿Qué hay para cenar? | Pollo | Pescado | Sopa | Pasta
+
+# esl25 A1 listening
+Buenas tardes. Busco una camisa blanca para mi hijo. Tiene doce años. Esta es bonita, pero es muy grande. ¿Tiene una más pequeña? ¿Cuánto cuesta? ¿Dieciocho euros? Muy bien, gracias.
+? ¿Qué busca la persona? | Una camisa | Unos zapatos | Un pantalón | Una chaqueta
+? ¿Para quién es? | Para su hijo | Para su padre | Para ella | Para un amigo
+? ¿Qué problema tiene la primera? | Es muy grande. | Es muy cara. | Es muy fea. | Es muy pequeña.
+? ¿Cuánto cuesta? | 18 euros | 8 euros | 12 euros | 80 euros
+
+# esl2 A2 listening
+Hola, Javi, soy Laura. Mira, el partido de esta noche no es a las ocho, es a las nueve y media. Así que podemos cenar antes. ¿Quedamos a las siete y media delante del banco? Yo llevo las entradas. ¡Hasta luego!
+? ¿A qué hora empieza el partido? | A las nueve y media | A las ocho | A las siete y media | A las nueve
+? ¿Dónde van a quedar? | Delante del banco | En el restaurante | En el estadio | En casa de Laura
+? ¿A qué hora se ven? | A las siete y media | A las ocho | A las nueve y media | A las seis y media
+? ¿Quién lleva las entradas? | Laura | Javi | Un amigo | Nadie
+
+# esl3 A2 listening
+Atención, por favor. El tren con destino a Valencia sale hoy del andén seis, no del andén cuatro. El tren saldrá con quince minutos de retraso. El vagón cafetería está cerrado, pero pueden comprar bebidas en la estación.
+? ¿Qué ha cambiado? | El andén | El destino | El día | El precio
+? ¿Qué problema hay en el tren? | No se puede comprar comida. | No hay asientos. | No tiene luz. | No va a Valencia.
+? ¿Cuánto retraso tiene el tren? | Quince minutos | Cinco minutos | Seis minutos | Cincuenta minutos
+? ¿Dónde se pueden comprar bebidas? | En la estación | En el tren | En el andén cuatro | En ningún sitio
+
+# esl14 A2 listening
+Hola, soy Raúl, el vecino del tercero. Mira, creo que te has dejado las llaves en la puerta. Las tengo yo, no te preocupes. Estoy en casa hasta las seis; después voy al gimnasio, pero se las puedo dejar a mi mujer. ¡Hasta luego!
+? ¿Qué ha encontrado Raúl? | Unas llaves | Una puerta abierta | Un móvil | Una mochila
+? ¿Qué pasará después de las seis? | Las llaves las tendrá su mujer. | Raúl las dejará en el gimnasio. | No habrá nadie en casa. | Raúl llamará otra vez.
+? ¿Quién es Raúl? | Un vecino | El marido | El portero | Un compañero de trabajo
+? ¿Adónde va Raúl a las seis? | Al gimnasio | A casa | Al trabajo | Al tercer piso
+
+# esl15 A2 listening
+Bienvenidos al zoo. Hoy los osos no se pueden ver, porque están en el veterinario. A las doce damos de comer a los pingüinos, junto al lago. Por favor, no den comida a los animales. La tienda está a la salida y cierra a las siete.
+? ¿Qué pueden ver los visitantes a las doce? | La comida de los pingüinos | A los osos | Al veterinario | Un espectáculo en la tienda
+? ¿Qué está prohibido? | Dar comida a los animales | Hacer fotos | Ir al lago | Entrar en la tienda
+? ¿Por qué no se ven los osos? | Están en el veterinario. | Están durmiendo. | Hace frío. | Están comiendo.
+? ¿Dónde está la tienda? | A la salida | Junto al lago | En la entrada | Al lado de los osos
+
+# esl26 A2 listening
+Buenos días, llamo de la clínica dental. Su cita de mañana a las diez no es posible, porque la doctora está enferma. ¿Puede venir el jueves a la misma hora? Por favor, llámenos antes de las dos para decirnos sí o no. Si le duele mucho, puede venir hoy mismo y lo verá otro dentista. Gracias.
+? ¿Por qué cambia la cita? | La doctora está enferma. | La clínica está cerrada. | El paciente llegó tarde. | No hay más citas mañana.
+? ¿Cuándo es la nueva cita? | El jueves a las diez | El jueves a las dos | Mañana a las diez | Hoy a las diez
+? ¿Qué debe hacer el paciente antes de las dos? | Llamar por teléfono | Ir a la clínica | Tomar una pastilla | Escribir un mensaje
+? ¿Qué puede hacer si le duele mucho? | Ir hoy a la clínica | Esperar al jueves | Ir al hospital | Llamar a la doctora
+
+# esl27 A2 listening
+Antes comía todos los días en la oficina, delante del ordenador. Ahora voy a un parque que está a cinco minutos. Me llevo una ensalada o un bocadillo y me siento al sol. Mis compañeros pensaban que era raro, pero ya vienen tres conmigo. Cuando llueve, claro, nos quedamos en la cocina de la oficina.
+? ¿Dónde comía antes esta persona? | En la oficina | En el parque | En su casa | En un restaurante
+? ¿Qué hace ahora? | Come al aire libre. | Come más tarde. | Come sola en casa. | Come menos que antes.
+? ¿Qué hacen algunos compañeros? | Van con ella. | Se ríen de ella. | Le preparan la comida. | Trabajan en el parque.
+? ¿Qué pasa cuando llueve? | Comen dentro. | Comen en el coche. | No comen nada. | Vuelven a casa.
+
+# esl4 B1 listening
+Yo aprendí a nadar con cuarenta y cinco años. Mis hijos se reían, claro. El primer profesor me dijo que era demasiado mayor, así que me busqué otro. No voy a ganar ninguna competición, ya lo sé, pero cuando llego cansada del trabajo y nado media hora, se me olvida todo. Ojalá hubiera empezado antes, aunque nunca es tarde.
+? ¿Qué hizo cuando el primer profesor la desanimó? | Buscó a otro profesor. | Dejó de nadar un tiempo. | Aprendió ella sola. | Habló con sus hijos.
+? ¿Para qué le sirve nadar? | Para olvidarse del cansancio | Para ganar competiciones | Para perder unos kilos | Para estar con sus hijos
+? ¿Qué le habría gustado? | Haber empezado antes | Haber nadado con sus hijos | Haber sido profesora | Haber trabajado menos
+
+# esl5 B1 listening
+Os recuerdo que la excursión del jueves se ha cambiado al viernes, porque el jueves van a cortar la carretera por obras. Saldremos a la misma hora, a las ocho, desde la puerta del instituto. Traed agua y calzado cómodo. La comida la pone la escuela, pero si alguien tiene alguna alergia, que me lo diga hoy mismo.
+? ¿Por qué se ha cambiado el día? | Hay obras en la carretera. | Va a llover el jueves. | Los alumnos tienen un examen. | El autobús está estropeado.
+? ¿Qué no ha cambiado? | La hora de salida | El día de la excursión | El camino que van a seguir | El precio del autobús
+? ¿Quién tiene que hablar hoy con el profesor? | Quien tenga alguna alergia | Quien no pueda llevar agua | Quien quiera llegar más tarde | Quien no haya pagado todavía
+
+# esl16 B1 listening
+Yo era la persona más desordenada del mundo. Un día no encontré el pasaporte y perdí un vuelo que me había costado un dineral. A partir de entonces, cada noche dedico diez minutos a dejar todo en su sitio. No soy perfecta, mi armario sigue siendo un desastre, pero no he vuelto a perder nada importante.
+? ¿Qué hizo cambiar a esta persona? | Perder un avión | Una discusión en casa | Cambiarse de piso | El consejo de un amigo
+? ¿Qué hace cada noche? | Ordena sus cosas diez minutos | Busca su pasaporte por la casa | Limpia toda la casa a fondo | Prepara la ropa del día siguiente
+? ¿Qué reconoce? | Todavía hay algo que no ordena. | Sigue perdiendo cosas importantes. | Ya no tiene ganas de viajar. | Solo ordena los fines de semana.
+
+# esl17 B1 listening
+Os cuento cómo va lo del huerto. Hemos plantado tomates y lechugas, pero los caracoles se han comido casi todo. Un señor del barrio nos ha recomendado poner cáscaras de huevo alrededor. No sé si funciona, pero es gratis. Necesitamos voluntarios para regar en agosto, porque la mayoría estamos fuera.
+? ¿Qué problema han tenido? | Los caracoles se comen las plantas. | No hay agua suficiente para regar. | Las semillas son demasiado caras. | Los vecinos no quieren el huerto.
+? ¿Qué se dice de las cáscaras de huevo? | No cuestan nada. | Funcionan siempre. | Gustan a los caracoles. | Son difíciles de encontrar.
+? ¿Qué necesitan para agosto? | Gente que pueda regar | Más tomates y lechugas | Dinero para el agua | Una persona que cocine
+
+# esl6 B2 listening
+Me preguntan mucho cómo consigo escribir una novela cada dos años, como si hubiera un secreto. No lo hay. Me siento todos los días a la misma hora, con ganas o sin ellas, y la mayoría de lo que escribo lo tiro. La inspiración existe, no digo que no, pero es muy impuntual. Si la esperara, todavía estaría en el primer capítulo.
+? ¿Qué piensa esta persona de la inspiración? | Existe, pero no se puede contar con ella. | No existe y nunca ha existido. | Es lo único que de verdad importa. | Llega siempre a la misma hora.
+? ¿Qué hace con la mayor parte de lo que escribe? | Lo tira. | Lo publica. | Lo guarda para otro libro. | Lo lee a sus amigos.
+? ¿Cuál es, en realidad, su «secreto»? | Trabajar todos los días | Escribir solo con ganas | Cambiar mucho de tema | Descansar entre dos libros
+
+# esl7 B2 listening
+El ayuntamiento dice que las cámaras son para nuestra seguridad. No digo que no ayuden. Pero yo llevo treinta años en este barrio, y lo que lo hacía seguro eran las tiendas abiertas y la gente en la calle. Han cerrado la mitad de los comercios por los alquileres, y ahora nos ponen cámaras para vigilar unas aceras vacías. Me parece empezar la casa por el tejado.
+? Según esta persona, ¿qué hacía seguro el barrio? | Que hubiera tiendas y gente en la calle | Que hubiera cámaras en las esquinas | Que la policía pasara a menudo | Que los vecinos fueran mayores
+? ¿Por qué han cerrado muchas tiendas? | Por lo que cuestan los alquileres | Por los robos de los últimos años | Por la falta de luz en las calles | Por las obras del ayuntamiento
+? ¿Qué quiere decir «empezar la casa por el tejado»? | Hacer las cosas en el orden equivocado | Gastar más dinero del necesario | Trabajar sin pedir permiso a nadie | Vigilar a la gente desde arriba
+
+# esl18 B2 listening
+Cuando dije en casa que dejaba la abogacía para ser carpintero, mi madre preguntó si estaba enfermo. Y no fue por amor a la madera, como cuentan luego las revistas. Fue porque un día me di cuenta de que llevaba nueve años sin terminar nada: un caso llevaba a otro caso. Una mesa, en cambio, se acaba. La miras, le das un golpecito y te vas a comer.
+? ¿Por qué dejó su profesión? | Quería ver algo terminado. | Soñaba con la madera desde niño. | Se puso enfermo por el trabajo. | Ganaba menos de lo que quería.
+? ¿Qué dice de las revistas? | Cuentan su historia de forma romántica. | Le ayudaron a tomar la decisión. | Publicaron fotos de sus muebles. | Criticaron que dejara su trabajo.
+? ¿Cómo reaccionó su madre? | Pensó que le pasaba algo. | Se alegró mucho por él. | Le pidió una mesa nueva. | No quiso hablar del tema.
+
+# esl19 B2 listening
+Dicen que ahora las series son mejores que el cine. Puede ser. Pero hay algo de lo que no se habla: la obligación de alargar. Una historia que pedía dos horas se convierte en diez, y entonces aparecen el primo misterioso y el viaje que no lleva a ninguna parte. No me quejo de que sean largas, me quejo de que se note.
+? ¿Qué critica esta persona? | Que alarguen las historias sin necesidad | Que los actores trabajen tan mal | Que el cine sea cada vez más caro | Que las historias sean demasiado cortas
+? ¿Qué representa «el primo misterioso»? | Un personaje que solo sirve de relleno | El personaje que más gusta al público | Un actor que nadie conoce todavía | Alguien que ve la serie con él
+? ¿Qué opina de que las series sean mejores que el cine? | Puede que sea verdad. | Le parece absurdo. | Es algo demostrado. | No le interesa nada.
+
+# esl8 C1 listening
+Nos hemos acostumbrado a hablar del fracaso como si fuera una vitamina. Hay congresos enteros en los que empresarios triunfantes cuentan lo mucho que aprendieron arruinándose. Me encantaría, por una vez, escuchar a alguien que se arruinó y punto. Porque el fracaso enseña, no lo dudo, pero la matrícula no cuesta igual para todos: hay quien cae sobre un colchón y hay quien cae sobre el asfalto.
+? ¿Qué critica la persona que habla? | Que se presente el fracaso como algo bonito | Que los empresarios nunca hablen de fracasos | Que estudiar cueste cada vez más dinero | Que la gente tenga miedo de arruinarse
+? ¿A quién le gustaría escuchar? | A alguien que fracasó sin final feliz | A un empresario que nunca ha fallado | A un médico que hable de vitaminas | A un profesor que explique economía
+? ¿Qué significa la imagen del colchón y el asfalto? | No todos caen con la misma protección. | Hay que descansar después de fracasar. | Los ricos duermen mejor que los pobres. | Unos fracasos son más divertidos que otros.
+
+# esl9 C1 listening
+Cuando restauras un cuadro, la tentación es que quede precioso. Y precisamente ahí está el peligro. Si mi trabajo se nota, malo; si nadie sospecha siquiera que he pasado por allí, casi peor, porque entonces he engañado a quien lo mira. Lo que buscamos es que de lejos no moleste y que de cerca se confiese. Es un oficio extraño: consiste en intervenir pidiendo perdón.
+? ¿Cómo debe ser una buena restauración? | Discreta de lejos y visible de cerca | Imposible de descubrir para nadie | Más bonita que el cuadro original | Lo bastante llamativa para verse bien
+? ¿Por qué sería malo que nadie la notara? | Se engañaría a quien mira el cuadro. | El cuadro perdería parte de su color. | El museo no pagaría el trabajo. | El restaurador no se haría famoso.
+? ¿Cuál es la tentación de su oficio? | Dejar el cuadro demasiado bonito | Terminar el trabajo muy deprisa | Quedarse con el cuadro un tiempo | Poner su firma en la obra
+
+# esl20 C1 listening
+Me piden que hable de mis fracasos «para inspirar a los jóvenes», y yo acepto, pero con una condición: que me dejen contar también la suerte. Porque presenté mi primera novela a once editoriales y la duodécima la leyó porque se le había estropeado el televisor. Si omito el televisor, el cuento queda más ejemplar, desde luego. Solo que entonces ya no es una lección, es una estafa.
+? ¿Por qué insiste en mencionar el televisor? | Para reconocer que tuvo suerte | Para burlarse de la editorial | Para hacer reír a los jóvenes | Para explicar de qué trata su novela
+? ¿Qué sería «una estafa»? | Atribuir el éxito solo al esfuerzo | Cobrar por dar charlas a jóvenes | Publicar un libro sin permiso | Hablar de los fracasos de otros
+? ¿Con qué condición acepta hablar? | Poder contar también lo que fue azar | Que no le pregunten por sus libros | Que le paguen lo mismo que a otros | Que solo vayan jóvenes a escucharle
+
+# esl21 C1 listening
+Los mapas antiguos dibujaban monstruos donde se acababa el conocimiento. Nos parecen ingenuos, pero yo les encuentro una honradez que hemos perdido. Hoy el mapa no tiene bordes, todo está medido, y cuando un modelo no sabe algo, lo rellena con una estimación razonable del mismo color que lo demás. A mí me tranquilizaba más el dragón: al menos avisaba.
+? ¿Qué valora la persona en los mapas antiguos? | Mostraban lo que no se sabía. | Eran más bonitos que los de hoy. | Eran más exactos de lo que se cree. | Daban miedo a los viajeros.
+? ¿Qué critica de los modelos actuales? | Ocultan lo que no saben. | Usan demasiados colores. | Son difíciles de leer. | Tienen bordes muy marcados.
+? ¿Por qué le tranquilizaba más el dragón? | Porque avisaba del peligro | Porque parecía simpático | Porque nadie creía en él | Porque estaba bien dibujado
+
+# esl10 C2 listening
+Su señoría nos ha obsequiado con cuarenta minutos de cifras, y yo se lo agradezco, porque pocas veces se ha callado tanto hablando tan largo. Ha dicho cuánto, ha dicho cuándo, y hasta ha dicho a qué hora. Lo que no ha dicho es quién lo paga. Será un descuido. Uno, que es de natural crédulo, está dispuesto a creer en los descuidos; en lo que ya le cuesta creer es en su asombrosa regularidad.
+? ¿Qué insinúa la persona que habla? | Han callado algo a propósito. | Las cifras están equivocadas. | El discurso ha sido demasiado corto. | El otro político está muy cansado.
+? ¿Qué ha faltado en el discurso anterior? | Quién pondrá el dinero | Cuándo se hará | Cuánto va a costar | A qué hora empezará
+? ¿Por qué agradece los cuarenta minutos? | No lo agradece: es una ironía. | Ha aprendido mucho con ellos. | Le han parecido muy cortos. | Le han dejado tiempo para pensar.
+
+# esl11 C2 listening
+De mi abuelo se decía que era hombre de pocas palabras, y se decía con admiración, como si detrás de cada silencio hubiera una catedral. Yo, que me senté a su lado muchas tardes, tengo mis dudas. A veces había una catedral, sí, y a veces no había más que un señor cansado que no había oído la pregunta. Hemos hecho del silencio un prestigio, y nadie se atreve ya a preguntarle si está vacío.
+? ¿Qué pone en duda la persona que habla? | Que callar sea siempre señal de profundidad | Que su abuelo fuera una persona religiosa | Que hablar poco sea de mala educación | Que las familias recuerden bien a sus mayores
+? ¿Qué representa la «catedral»? | Una riqueza interior que se suponía | Un edificio que el abuelo visitaba | La religión que tenía la familia | El cansancio de los últimos años
+? ¿Qué otra explicación da a algunos silencios? | No había oído la pregunta. | Estaba enfadado con todos. | Guardaba un secreto importante. | No quería molestar a nadie.
+
+# esl22 C2 listening
+Se me acusa de pesimista, y no sin cierta ternura, como quien señala una mancha en la corbata. Aclaremos: el pesimista cree que las cosas irán mal; yo me limito a preguntar quién ha revisado los frenos. Es curioso que, en este país, la persona que menciona el precipicio pase por enemiga del paisaje. Prometo, eso sí, celebrar las vistas con todos ustedes. En cuanto nos detengamos.
+? ¿Cómo se ve a sí misma la persona que habla? | Como alguien prudente | Como un pesimista convencido | Como un enemigo del progreso | Como un experto en coches
+? ¿Qué representa «el precipicio»? | Un riesgo del que nadie quiere hablar | Un lugar que atrae a los turistas | Una oportunidad que se va a perder | Una carretera en mal estado
+? ¿Qué insinúa la última frase? | Seguimos avanzando hacia el peligro. | El viaje ha sido muy agradable. | Las vistas no merecen la pena. | Piensa marcharse a otro país.
+
+# esl23 C2 listening
+De la amistad se han escrito maravillas, casi todas por personas que comían solas. Yo, que he tenido la fortuna de conservar a tres amigos durante medio siglo, sospecho que el secreto es bastante menos noble de lo que se cuenta: vivimos en ciudades distintas y tenemos mala memoria. Lo primero evita el roce; lo segundo, el inventario. El cariño, que lo hay, y mucho, se las arregla en los huecos.
+? ¿Qué tono emplea la persona? | Humorístico y afectuoso | Amargo y desconfiado | Solemne y serio | Frío e indiferente
+? ¿Para qué sirve la «mala memoria»? | Para no llevar cuenta de las ofensas | Para olvidar los cumpleaños | Para inventar recuerdos bonitos | Para poder hacer nuevos amigos
+? ¿Qué evita vivir en ciudades distintas? | Las molestias de verse cada día | Los gastos de los viajes largos | El olvido entre los amigos | El aburrimiento de estar solo
+
+# esl28 C2 listening
+Cada vez que se cae la conexión en la oficina, asisto a un pequeño milagro: la gente levanta la cabeza. Durante diez minutos, compañeros que se escriben de una mesa a otra descubren que el otro tiene voz, y hasta opiniones. Luego vuelve la señal y volvemos todos a la eficacia, que es una forma muy educada de no mirarse. No pido que se rompan los cables. Solo digo que, si alguna vez alguien los desenchufa sin querer, que no se dé demasiada prisa en encontrar la avería.
+? ¿Qué ocurre cuando falla la conexión? | Los compañeros hablan entre ellos. | Los compañeros se van a su casa. | Los jefes se ponen nerviosos. | Se pierde el trabajo del día.
+? ¿Qué piensa de la «eficacia»? | Sirve de excusa para no relacionarse. | Es lo que más falta en su oficina. | Mejora cuando todos se conocen bien. | Depende solo de tener buenos aparatos.
+? ¿Qué desea en el fondo? | Que esos ratos duren un poco más | Que arreglen antes las averías | Que la gente trabaje desde casa | Que cambien toda la instalación
+
+# esl29 C2 listening
+Me preguntan cómo se corrige a un alumno sin desanimarlo, y siempre contesto con el ejemplo de mi primer jefe, que era panadero. Cuando una hornada salía mal, no decía «lo has hecho mal»; decía «el pan no sabe mentir». Al principio me parecía una frase de calendario. Tardé años en entender que me estaba haciendo un favor: ponía el error encima de la mesa y a mí a su lado, los dos mirando el pan. Corregir es eso, creo yo. Sentarse en el mismo lado.
+? ¿Qué hacía el jefe cuando algo salía mal? | Hablaba del pan, no de la persona. | Se enfadaba y tiraba el pan. | Hacía el trabajo él mismo. | Explicaba la receta otra vez.
+? ¿Qué pensó al principio de la frase? | Le pareció poco profunda. | Le pareció muy cruel. | La entendió enseguida. | Creyó que era una broma.
+? Según la persona, ¿qué es corregir bien? | Mirar juntos el error | Señalar quién es el culpable | No mencionar nunca los fallos | Dar el ejemplo sin hablar

@@ -1,0 +1,230 @@
+# Grammar (g) and vocabulary (v). The first choice is the right one. Written by Claude (AI) for this site.
+
+== A1
+g He ___ coffee every morning. | drinks | drink | drinking | are drink
+g How ___ are these shoes? | much | many | old years | long time
+g I ___ from Algeria. | am | is | are | be
+g I can ___ English and French. | speak | to speak | speaking | speaks
+g I get up ___ seven o'clock. | at | on | in | to
+g I have ___ brothers. | two | a | one | an
+g My birthday is ___ June. | in | on | at | of
+g She ___ a teacher. | is | are | am | be
+g She ___ like fish. | doesn't | don't | isn't | not
+g The keys are ___ the table. | on | at | of | to
+g There ___ a park near my house. | is | are | has | have
+g There are two ___ in the room. | chairs | chair | a chair | chaires
+g There isn't ___ milk in the fridge. | any | some | a | many
+g They ___ my friends. | are | is | am | be
+g This is Karim. ___ is my brother. | He | She | It | His
+g This is ___ apple. | an | a | two | some
+g This is my sister. ___ name is Amel. | Her | His | She | Their
+g We ___ students, not teachers. | are | is | am | has
+g ___ are you from? | Where | What | Who | When
+g ___ is my coat and that is yours. | This | These | Those | There
+g ___ is your name? | What | Who | Where | How
+g ___ you like football? | Do | Does | Are | Is
+v A dog is an ___. | animal | orange | uncle | office
+v I'm hungry. Let's ___ something. | eat | drink | read | wear
+v It's very cold today. Put on your ___. | coat | sandals | sunglasses | swimsuit
+v My father's sister is my ___. | aunt | uncle | cousin | niece
+v My mother's mother is my ___. | grandmother | sister | aunt | daughter
+v The day after Monday is ___. | Tuesday | Thursday | Sunday | Wednesday
+v The number after nineteen is ___. | twenty | eighteen | twelve | thirty
+v We buy bread at the ___. | bakery | library | pharmacy | post office
+v You drink water from a ___. | glass | plate | fork | knife
+v You sleep in the ___. | bedroom | kitchen | garage | garden
+v The opposite of "big" is "___". | small | tall | new | old
+v In summer the weather is ___. | hot | tired | angry | late
+v I brush my ___ every morning. | teeth | feet | eyes | ears
+v There are seven days in a ___. | week | month | year | hour
+v My brother is a pilot. He flies ___. | planes | cars | boats | trains
+v You wear ___ on your feet. | shoes | gloves | glasses | hats
+
+== A2
+g Have you finished your homework ___? | yet | still | ago | since
+g He drives very ___. | carefully | careful | care | more careful
+g He went to the shop ___ some milk. | to buy | for buy | buying to | for to buy
+g How ___ sugar do you need? | much | many | few | long
+g I ___ my homework tomorrow morning. | am going to do | did | have done | was doing
+g I ___ my keys, so I can't get in. | have lost | lose | was losing | am losing
+g I have ___ been to London, but I'd like to go. | never | ever | yet | already
+g I was cooking when the phone ___. | rang | rings | ring | has rung
+g I'm tired ___ I went to bed late. | because | so | but | although
+g If it rains tomorrow, we ___ at home. | will stay | stayed | would stay | have stayed
+g My brother is ___ than me. | taller | tall | the tallest | more tall
+g Nobody ___ the answer. | knows | know | are knowing | don't know
+g She ___ TV when I arrived. | was watching | watches | is watching | watch
+g She has lived here ___ 2015. | since | for | from | during
+g She's as ___ as her sister. | tall | taller | tallest | more tall
+g Take an umbrella. It ___ right now. | is raining | rains | rain | rained
+g This is the ___ film of the year. | best | better | good | most good
+g This is the man ___ sold me the car. | who | which | whose | what
+g We ___ to the beach last Saturday. | went | go | gone | have gone
+g Where ___ you yesterday evening? | were | was | are | did
+g You ___ eat so much sugar. It's bad for you. | shouldn't | needn't to | aren't | don't can
+g You ___ wear a seat belt. It's the law. | must | might | can | would
+g ___ you buy bread yesterday? | Did | Do | Were | Have
+v Can I ___ your pen for a minute? I'll give it back. | borrow | lend | sell | rent
+v I ___ a shower every morning. | have | make | do | go
+v I'm really ___ in history. I read about it all the time. | interested | interesting | interest | interests
+v It's raining. Don't forget your ___. | umbrella | sunglasses | pillow | ticket office
+v Please ___ off the lights when you leave. | turn | make | do | close
+v The plane ___ off an hour late. | took | went out | flew up | left
+v The train was late, so we ___ the start of the film. | missed | lost | forgot | left
+v We ___ a great time at the party. | had | did | made | passed
+v I'd like to ___ a table for four, please, for eight o'clock. | book | read | sit | keep
+v The shop ___ at nine in the morning and closes at six. | opens | leaves | begins | arrives
+v How long does the flight ___? | take | make | go | need
+v Can you help me? I'm ___ for the post office. | looking | seeing | watching | finding
+v I'm sorry, I can't ___ you very well. Can you speak louder, please? | hear | listen | sound | say
+v We need to ___ the washing-up after dinner. | do | make | have | take
+v It's a very ___ street: there is a lot of traffic. | busy | quiet | empty | slow
+v He's very ___ at maths. He always gets the best marks. | good | well | better | fine
+
+== B1
+g By the time we arrived, the film ___. | had already started | has already started | already starts | was already start
+g English ___ in many countries. | is spoken | speaks | is speaking | spoken
+g He avoids ___ by bus because he gets sick. | travelling | to travel | travel | to travelling
+g He speaks English well, ___ he has never lived abroad. | although | despite | because | unless
+g He told me ___ worry. | not to | don't | to not to | no
+g I ___ here for ten years and I still love it. | have been living | live | am living | was living
+g I used to ___ a lot of sweets as a child. | eat | eating | ate | eaten
+g I wish I ___ speak Chinese. | could | can | will | may
+g I'll call you as soon as I ___. | arrive | will arrive | arrived | would arrive
+g I'm still not used to ___ up so early. | getting | get | got | have got
+g If I ___ more time, I would learn Italian. | had | have | would have | will have
+g She asked me where I ___. | lived | do live | live I | living
+g She must ___ tired after such a long trip. | be | being | is | to be
+g The bridge ___ in 1890. | was built | built | has built | was building
+g The film was ___ boring that I fell asleep. | so | such | too | very
+g The report, ___ was published in May, caused a scandal. | which | that | what | it
+g There are ___ people here today. It's almost empty. | few | much | little | any
+g This is the house ___ I was born. | where | which | that | what
+g You ___ have told me earlier! Now it's too late. | should | must | can | shall
+g You ___ pay now; you can do it tomorrow. | don't have to | mustn't to | haven't | don't must
+g ___ it was raining, we went for a walk. | Even though | Despite | In spite of | However
+g ___ the traffic, we arrived on time. | Despite | Although | Even | Because
+v Can you give me some ___ about universities? | advice | advices | advise | an advice
+v Could you ___ me a favour? | do | make | give to | have
+v He ___ up smoking two years ago and feels much better. | gave | took | made | turned
+v Her job involves dealing ___ complaints. | with | to | about | on
+v His explanation didn't make ___ to me. | sense | meaning | reason | mind
+v I need to ___ up my mind before Friday. | make | do | take | put
+v I'm looking ___ to seeing you next week. | forward | ahead | after | up
+v Our flight was cancelled ___ to the storm. | due | because | thanks for | reason
+v She has a lot of ___ in teaching: she started twenty years ago. | experience | experiences | experiments | expertises
+v The manager is ill, so the meeting has been put ___ until Friday. | off | out | up | down
+v The radio was broken, so the shop gave me a full ___. | refund | receipt | bill | fine
+v The two brothers don't get ___ very well. | on | off | up | over
+v There was ___ traffic on the motorway this morning. | heavy | strong | big | hard
+v They called ___ the match because of the snow. | off | out | up | down
+v We've ___ out of milk. Can you buy some? | run | gone | got | taken
+
+== B2
+g By next June, she ___ her degree. | will have finished | will finish already | finishes | has finished
+g He asked whether I ___ the report the day before. | had read | have read | read it | would read
+g He denied ___ the window. | breaking | to break | to have broken | break
+g He is said ___ a fortune in the 1990s. | to have made | to make | having made | that he made
+g He talks as though he ___ everything, which he certainly doesn't. | knew | has known | will know | had been knowing
+g I wish I ___ so much last night; I feel awful. | hadn't eaten | didn't eat | haven't eaten | wouldn't eat
+g If you had called me, I ___ you. | would have helped | helped | had helped | will have helped
+g It's high time you ___ looking for a job. | started | have started | will start | starting
+g It's no use ___ about it now. | complaining | to complain | complain | complained
+g My car needs ___. | repairing | repaired | to repair | repair it
+g Not only ___ late, but he also forgot the documents. | was he | he was | did he | he did
+g Only when I got home ___ that my wallet was missing. | did I realise | I realised | I did realise | had realised I
+g The minister resigned, ___ surprised no one. | which | what | that | it
+g The more you practise, ___ it becomes. | the easier | easier | the easiest | more easy
+g The suspect is believed ___ the country last night. | to have left | to leave | leaving | that he left
+g This time next week we ___ on the beach. | will be lying | lay | lie | have lain
+g You ___ have seen Ali at the party; he's abroad. | can't | mustn't | shouldn't | needn't
+g ___ you need any help, don't hesitate to call. | Should | Would | Had | Were
+v During the meeting she came ___ with a brilliant solution. | up | over | on | across
+v He ___ his success to hard work. | owes | lends | thanks | pays for
+v He was ___ of stealing the money. | accused | blamed | charged | criticised
+v I can't put up ___ this noise any longer. | with | to | for | against
+v It never ___ my mind that she might be lying. | crossed | passed | entered into | went
+v Orders fell sharply and the factory had to lay ___ fifty workers. | off | out | down | up
+v Prices have ___ sharply, so fewer people can afford to buy. | risen | raised | arisen | aroused
+v She has a good ___ of the subject. | grasp | catch | hold on | grip to
+v The committee has yet to ___ a decision. | reach | arrive | catch | attain to
+v The new law will come into ___ next January. | force | power | work | strength
+v The senator's comments were taken out of ___ by the press. | context | contest | content | concept
+v We should take his age into ___. | account | mind | thought | view
+v The company has ___ a new product that has become very popular. | launched | thrown | jumped | lifted
+v It's important to ___ an open mind when you travel. | keep | hold | stay | remain
+v I'm not sure this plan is ___; it would cost far too much. | feasible | sensitive | available | responsible
+v She turned ___ the job offer because the salary was too low. | down | off | over | out
+g I'd rather you ___ anyone about this. | didn't tell | don't tell | won't tell | haven't told
+
+== C1
+g Be that as it ___, we still have to pay. | may | can | will | does
+g Had I known about the delay, I ___ home so early. | wouldn't have left | won't leave | hadn't left | didn't leave
+g Hardly ___ the house when it started to snow. | had we left | we had left | we left | have we left
+g He is not so much a writer ___ a businessman who happens to write. | as | than | rather | like
+g I would sooner ___ than ask him for money. | starve | to starve | starving | starved
+g Little ___ that the decision would change her life. | did she suspect | she suspected | had suspected she | she did suspect
+g Not until the 1950s ___ widely available. | did it become | it became | it did become | became it
+g On no account ___ the machine unattended. | must you leave | you must leave | you leave | do leave you
+g So ___ that the match had to be cancelled. | heavy was the rain | the rain was heavy | heavy the rain was | was heavy the rain
+g Such ___ the demand that the book was reprinted twice in a week. | was | it was | had | were it
+g The doctor recommended that he ___ more exercise. | take | taking | to take | to have taken
+g The painting, ___ by the museum for years, turned out to be a fake. | treasured | treasuring | was treasured | had treasured
+g Try ___ he might, he couldn't lift the box. | as | that | so | even
+g Under no circumstances ___ this door be opened. | should | it should | that | does
+g Were the company ___ bankrupt, thousands would lose their jobs. | to go | going | gone | go
+g ___ as it may seem, he had never seen the sea. | Strange | Strangely | However strange | So strange
+g ___ had I seen such a beautiful landscape. | Never before | Before never | Ever before | Not ever
+g ___ it not been for your help, I would have failed. | Had | If | Should | Were
+g ___ the rain to stop, we could still catch the last train. | Were | Had | Should | If
+v "It's nothing serious," said the minister, playing ___ the crisis. | down | up | out | off
+v He has a ___ for finding bargains wherever he goes. | knack | hint | clue | grip
+v He was reluctant to ___ any information about his past. | divulge | indulge | diverge | deluge
+v Her account was ___ of any emotion. | devoid | avoid | void to | bereaved
+v Her argument is flawed, but it does have some ___. | merit | credit card | favour | gain
+v Her latest novel has received widespread critical ___. | acclaim | claim | applaud | proclaim
+v His remarks ___ a storm of protest. | provoked | convoked | revoked | invoked
+v I'll do it, but I have serious ___ about the plan. | reservations | reserves | conservations | preservations
+v She made a ___ effort to be polite, though she was furious. | conscious | conscientious | consistent of | conscience
+v The evidence was ___; nobody could doubt his guilt. | overwhelming | overcoming | overlooking | overtaking
+v The new evidence ___ doubt on his story. | casts | throws up | puts | drops
+v The plan was ___ from the start and never stood a chance. | doomed | deemed | dimmed | dawned
+v The project was ___ with problems from day one. | beset | upset | offset | reset
+v The ruling sets a dangerous ___. | precedent | president | precedence | pretext
+v The scandal ___ his reputation for good. | tarnished | garnished | vanished | banished
+v The talks reached a ___, with neither side willing to give way. | deadlock | deadline | landmark | milestone
+v The teacher's comments were meant to ___ debate, not to end it. | foster | hinder | refrain | deter
+v They managed to ___ out a compromise after hours of talks. | hammer | nail | drill | saw
+
+== C2
+g Far ___ it from me to criticise, but the roof is leaking. | be | is | was | being
+v After weeks of ___, unable to choose, she finally accepted the job. | vacillating | vacating | validating | ventilating
+v He has an ___ dislike of being told what to do. | ingrained | engraved | ingratiated | ungrained
+v He is a man of few words, ___ to the point of rudeness. | taciturn | garrulous | gregarious | loquacious
+v He was ___ about his role in the affair, answering every question evasively. | cagey | candid | brazen | jaunty
+v His enthusiasm began to ___ once the novelty wore off. | wane | wax | warp | wade
+v I wouldn't ___ much store by what he says. | set | put on | lay down | give
+v She ___ over the mistake in a single sentence, hoping no one would notice. | glossed | glanced | glazed | gleamed
+v She's a ___ reader: she gets through five books a week. | voracious | ferocious | spacious | vicarious
+v The company is in ___ straits after losing its main client. | dire | dear | dour | dull
+v The film is little more than a ___ attempt to cash in on nostalgia. | crass | brisk | terse | lithe
+v The minister was accused of ___ the figures to suit his argument. | massaging | caressing | kneading | stroking
+v The professor gave the theory short, almost ___, treatment: two dismissive lines. | cursory | cursive | discursive | precursory
+v The proposal was given short ___ by the committee and never discussed again. | shrift | thrift | drift | shift
+v The two accounts of the accident simply don't ___. | tally | rally | dally | sully
+v The two sides are still poles ___ on the question of pay. | apart | away | aside | asunder
+v The witness's account was ___ with inconsistencies. | riddled | muddled | rippled | fiddled
+g ___ it to say that the meeting did not go well. | Suffice | Enough | Suffices | Sufficient
+g He packed a torch, ___ the power should fail. | lest | unless | despite | so
+g ___ what may, we will finish on time. | Come | Go | Be | Do
+g For ___ his experience, he made a beginner's mistake. | all | much | every | although
+g Were it not ___ your support, we would have given up. | for | by | of | with
+g Not ___ I mind, but you might have asked first. | that | because | if | when
+g The situation hasn't improved. If ___, it is worse than last year. | anything | something | nothing | everything
+g ___ with the noise and the heat, I hardly slept. | What | How | Such | Much
+g So ___ as I am concerned, the matter is closed. | far | long | much | well
+g Rich ___ he was, he never spent a penny on himself. | though | despite | however | even
+g She would no more lie to you ___ she would steal from you. | than | as | that | but
+g The hall was nearly full: ___ but a handful of seats had been sold. | all | none | only | any
+g He is nothing ___ not thorough: he checked every page twice. | if | but | when | or
+g ___ he to apologise, I might reconsider. | Were | Had | Should | Would

@@ -1,0 +1,381 @@
+// Texts and recordings written by Claude (AI) for this site, except where a line "=" names another author.
+
+# frr0 A1 reading
+Bonjour ! Je m'appelle Yanis. J'ai onze ans et j'habite à Alger. J'ai une sœur, elle s'appelle Inès. Mon sport préféré, c'est le football. J'ai un chien noir, Max.
+? Quel âge a Yanis ? | Onze ans | Dix ans | Douze ans | Un an
+? Qui est Max ? | Un chien | Un frère | Un ami | Un professeur
+? Où habite Yanis ? | À Alger | À Oran | À Paris | À Annaba
+? Comment s'appelle sa sœur ? | Inès | Max | Lina | Sara
+
+# frr1 A1 reading
+Samia travaille dans une école. Le matin, elle prend le bus à sept heures et demie. À midi, elle mange à la cantine avec les enfants. Le vendredi, elle ne travaille pas : elle fait les courses et elle prépare un gâteau pour sa famille.
+? Où mange Samia à midi ? | À l'école | Au restaurant | À la maison | Dans le bus
+? Que fait Samia le vendredi ? | Elle cuisine. | Elle travaille. | Elle mange à la cantine. | Elle prend le bus de sept heures.
+? Comment Samia va-t-elle au travail ? | En bus | À pied | En voiture | En train
+? Pour qui fait-elle un gâteau ? | Pour sa famille | Pour les enfants | Pour l'école | Pour une amie
+
+# frr12 A1 reading
+Voici ma chambre. Elle est petite mais jolie. Il y a un lit, une table et deux chaises. Les murs sont bleus. J'ai aussi beaucoup de livres.
+? Comment est la chambre ? | Petite | Grande | Noire | Vide
+? De quelle couleur sont les murs ? | Bleus | Blancs | Verts | Rouges
+? Combien y a-t-il de chaises ? | Deux | Une | Trois | Dix
+? Qu'est-ce qu'il y a aussi dans la chambre ? | Des livres | Une télévision | Un chien | Un vélo
+
+# frr13 A1 reading
+Boulangerie Le Soleil. Ouvert du samedi au jeudi, de 6 h à 20 h. Fermé le vendredi. Le matin, un croissant acheté, un café offert ! Nous faisons aussi des gâteaux d'anniversaire.
+? Quel jour la boulangerie est-elle fermée ? | Le vendredi | Le samedi | Le jeudi | Le lundi
+? Qu'est-ce qui est gratuit le matin ? | Un café | Un croissant | Un gâteau | Un pain
+? À quelle heure ouvre la boulangerie ? | À 6 h | À 8 h | À 20 h | À midi
+? Que peut-on commander pour un anniversaire ? | Un gâteau | Un café | Un cadeau | Une carte
+
+# frr24 A1 reading
+Bonjour, je m'appelle Amina. J'ai neuf ans. Le matin, je vais à l'école à pied avec mon frère Samir. L'école est à côté de la maison. À midi, je mange à la maison avec ma mère. J'aime les mathématiques et le dessin.
+? Comment Amina va-t-elle à l'école ? | À pied | En bus | En voiture | À vélo
+? Avec qui va-t-elle à l'école ? | Avec son frère | Avec sa mère | Avec une amie | Avec son père
+? Où mange-t-elle à midi ? | À la maison | À l'école | Au restaurant | Chez une amie
+? Qu'est-ce qu'elle aime ? | Le dessin | Le sport | La lecture | La cuisine
+
+# frr25 A1 reading
+Marché du samedi. De 8 h à 13 h, place de la Gare. Fruits, légumes, pain, fromage. Oranges : 2 euros le kilo. Parking gratuit. Pas de marché le 1er janvier.
+? Quel jour est le marché ? | Le samedi | Le dimanche | Le lundi | Le mercredi
+? Où est le marché ? | Place de la Gare | Place de la Mairie | Rue de la Gare | Rue du Marché
+? Combien coûte un kilo d'oranges ? | 2 euros | 8 euros | 13 euros | 1 euro
+? Qu'est-ce qui est gratuit ? | Le parking | Le pain | Les fruits | Le fromage
+
+# frr2 A2 reading
+Salut Mehdi ! Merci pour ton invitation, mais je ne peux pas venir samedi : mes grands-parents arrivent de Constantine et nous allons déjeuner ensemble. Est-ce que tu es libre dimanche après-midi ? On peut aller à la piscine. Mon frère peut nous emmener en voiture. À bientôt ! Rayan
+? Pourquoi Rayan ne vient-il pas samedi ? | Il voit sa famille. | Il va à la piscine. | Il est à Constantine. | Il n'a pas de voiture.
+? Que propose Rayan ? | De faire une activité un autre jour | De déjeuner chez Mehdi | D'aller à Constantine | De venir samedi soir
+? D'où viennent les grands-parents ? | De Constantine | D'Alger | D'Oran | De Tunis
+? Comment peuvent-ils aller à la piscine ? | En voiture, avec le frère de Rayan | En bus | À pied | Avec les grands-parents
+
+# frr3 A2 reading
+Résidence Les Oliviers. Chers voisins, l'ascenseur sera en panne du 3 au 6 mai. Un technicien doit changer une pièce importante. Si vous avez des difficultés pour monter vos courses, appelez le gardien : il vous aidera entre 9 h et 18 h. Merci de ne pas laisser de vélos dans l'escalier pendant cette période.
+? Que se passe-t-il du 3 au 6 mai ? | On ne peut pas utiliser l'ascenseur. | Le gardien est absent. | L'escalier est fermé. | Il est interdit de faire des courses.
+? Que peut faire le gardien ? | Aider à porter les courses | Réparer l'ascenseur | Garder les vélos | Travailler la nuit
+? Que va faire le technicien ? | Remplacer une pièce | Peindre l'escalier | Garder les vélos | Porter les courses
+? Que demande-t-on aux voisins ? | De laisser l'escalier libre | De descendre leurs vélos par l'ascenseur | De payer le gardien | De rester chez eux
+
+# frr14 A2 reading
+Dimanche dernier, nous avons fait une randonnée en montagne. Nous sommes partis à six heures du matin. Mon petit cousin était fatigué, alors mon père l'a porté. En haut, nous avons mangé des sandwichs et pris des photos. Au retour, tout le monde a dormi dans la voiture, sauf ma mère : elle conduisait !
+? Pourquoi le père a-t-il porté le cousin ? | Il était fatigué. | Il était malade. | Il avait peur. | Il dormait.
+? Qui conduisait au retour ? | La mère | Le père | Le cousin | Personne
+? À quelle heure sont-ils partis ? | À six heures | À huit heures | À midi | À dix heures
+? Qu'ont-ils fait en haut ? | Ils ont mangé. | Ils ont dormi. | Ils ont nagé. | Ils ont conduit.
+
+# frr15 A2 reading
+Vous partez en vacances et vous avez un chat ? Notre association vous aide. Un voisin de votre quartier vient chez vous deux fois par jour pour le nourrir et jouer avec lui. Le service est gratuit, mais nous vous demandons de garder à votre tour l'animal d'un autre membre au moins une fois par an.
+? Que propose l'association ? | De garder les chats à la maison de leur maître | De vendre des chats | D'emmener les chats en vacances | De soigner les chats malades
+? Qu'est-ce que les membres doivent faire en échange ? | Rendre le même service | Payer chaque visite | Acheter la nourriture des autres | Déménager dans le quartier
+? Combien de fois par jour le voisin vient-il ? | Deux fois | Une fois | Trois fois | Une fois par an
+? Combien coûte le service ? | Rien | Un repas | Deux euros par jour | Le prix de la nourriture
+
+# frr26 A2 reading
+Chère Sofia, nous sommes bien arrivés à Tlemcen. Le voyage a duré sept heures, et les enfants ont dormi dans le train. Notre appartement est petit, mais il a une belle vue sur la ville. Hier, nous avons visité les cascades : c'était magnifique ! Demain, s'il ne pleut pas, nous irons au parc. Je t'ai acheté un petit cadeau, mais c'est une surprise. Bisous, Leïla
+? Comment la famille a-t-elle voyagé ? | En train | En voiture | En avion | En bus
+? Comment est l'appartement ? | Petit, avec une belle vue | Grand, mais sans vue | Grand et très calme | Petit et loin de la ville
+? Qu'est-ce qu'ils ont fait hier ? | Ils ont vu les cascades. | Ils sont allés au parc. | Ils ont dormi toute la journée. | Ils ont acheté des cadeaux.
+? Quand iront-ils au parc ? | Demain, s'il fait beau | Demain, s'il pleut | Ce soir, avec Sofia | La semaine prochaine
+
+# frr27 A2 reading
+Cours de natation pour enfants. Les cours ont lieu le mercredi après-midi, de 14 h à 15 h, à la piscine municipale. Votre enfant doit avoir six ans ou plus et apporter un maillot, un bonnet et une serviette. Le premier cours est gratuit. Pour s'inscrire, venez à l'accueil avec une photo de l'enfant. Attention : il ne reste que cinq places !
+? À partir de quel âge peut-on venir ? | Six ans | Cinq ans | Quatorze ans | Quinze ans
+? Que faut-il apporter au cours ? | Une serviette | Une photo | De l'argent | Un goûter
+? Comment peut-on s'inscrire ? | En allant à l'accueil | En téléphonant | Sur Internet | En écrivant une lettre
+? Que dit-on du premier cours ? | On ne paie pas. | Il dure deux heures. | Il est déjà complet. | Il est pour les parents.
+
+# frr4 B1 reading
+Il y a deux ans, j'ai décidé de ne plus acheter de vêtements neufs. Au début, c'était pour faire des économies. Puis j'ai pris goût aux marchés et aux boutiques d'occasion : on y trouve des pièces originales que personne d'autre ne porte. Mes amis se moquaient de moi ; maintenant, ils me demandent des adresses. La seule chose que j'achète encore neuve, ce sont les chaussures.
+? Pourquoi l'auteur a-t-il arrêté d'acheter des vêtements neufs ? | Il voulait dépenser moins. | Il voulait protéger la nature. | Il n'aimait plus la mode. | Ses amis le lui ont conseillé.
+? Qu'est-ce qui lui plaît aujourd'hui dans l'occasion ? | Trouver des vêtements rares | Revendre ce qu'il achète | Rencontrer d'autres vendeurs | Suivre la mode de l'année
+? Comment ses amis ont-ils changé ? | D'abord moqueurs, ils lui demandent conseil. | D'abord curieux, ils ne s'y intéressent plus. | D'abord d'accord, ils le critiquent à présent. | D'abord généreux, ils lui vendent leurs habits.
+
+# frr5 B1 reading
+Dans certaines écoles, les élèves cultivent un potager. On pourrait croire que c'est une simple distraction. Pourtant, les enseignants remarquent que des enfants peu à l'aise en classe y prennent confiance : ils mesurent, comptent, observent, sans avoir l'impression de travailler. Reste un obstacle : pendant les vacances d'été, quand les légumes ont le plus besoin d'eau, il n'y a plus personne pour les arroser.
+? Que remarquent les enseignants ? | Des élèves en difficulté prennent confiance. | Les élèves mangent davantage de légumes. | Les élèves ont moins envie de travailler. | Les bons élèves aident les plus faibles.
+? Pourquoi les enfants n'ont-ils pas l'impression de travailler ? | Ils apprennent par des activités concrètes. | Ils viennent au jardin pour se reposer. | Les enseignants font le travail à leur place. | Le jardin n'a pas de lien avec les cours.
+? Quel problème reste à résoudre ? | Personne n'arrose pendant l'été. | Les parents refusent de participer. | Le jardin est trop petit pour tous. | L'eau coûte trop cher à l'école.
+
+# frr16 B1 reading
+Quand j'ai annoncé que je voulais devenir pâtissier, mon père n'a pas dit un mot pendant deux jours. Il espérait que je reprenne son garage. J'ai donc travaillé la nuit et étudié le jour, sans rien lui demander. Le jour de l'ouverture de ma boutique, il est arrivé le premier. Il a goûté un éclair, il a hoché la tête et il a dit : « Le moteur tourne bien. »
+? Pourquoi le père n'a-t-il rien dit pendant deux jours ? | Il était déçu. | Il était malade. | Il préparait une surprise. | Il n'avait pas bien compris.
+? Comment l'auteur a-t-il réussi sans aide ? | Il travaillait la nuit et étudiait le jour. | Il étudiait la nuit et travaillait au garage. | Il a demandé de l'argent à une banque. | Il a trouvé une place dans une grande boutique.
+? Que veut dire le père avec « Le moteur tourne bien » ? | Il est fier de son fils. | Il veut réparer le four. | Il préfère son garage. | Il trouve l'éclair trop sucré.
+
+# frr17 B1 reading
+Prendre des notes à la main serait plus efficace qu'à l'ordinateur. La raison n'a rien de mystérieux : comme on écrit moins vite qu'on ne tape, on est obligé de choisir et de reformuler. Ceux qui tapent recopient presque tout, mot à mot, sans vraiment y réfléchir. L'ordinateur garde toutefois un avantage certain pour les étudiants qui ont du mal à se relire.
+? Pourquoi retient-on mieux en écrivant à la main ? | On doit choisir et reformuler. | On peut tout noter mot à mot. | On écrit plus vite qu'au clavier. | On fait moins de fautes.
+? Que font souvent ceux qui tapent ? | Ils copient sans réfléchir. | Ils oublient de noter l'essentiel. | Ils écrivent moins que les autres. | Ils relisent leurs notes plus souvent.
+? Pour qui l'ordinateur reste-t-il utile ? | Ceux qui n'arrivent pas à se relire | Ceux qui tapent plus lentement | Ceux qui aiment résumer les cours | Ceux qui ont une bonne mémoire
+
+# frr6 B2 reading
+On accuse volontiers les écrans de nous voler le sommeil à cause de leur lumière bleue. L'explication est commode, mais incomplète. Plusieurs chercheurs estiment que cette lumière ne retarde l'endormissement que de quelques minutes. Ce qui nous tient éveillés, c'est surtout ce que nous y faisons : un message professionnel, une série au suspense bien dosé, une dispute en ligne. Autrement dit, des lunettes filtrantes ne serviront pas à grand-chose si l'on continue de lire ses courriels au lit.
+? Que pense l'auteur de l'explication par la lumière bleue ? | Elle est vraie, mais elle ne suffit pas. | Elle est fausse du début à la fin. | Elle est la seule qui soit prouvée. | Elle est trop récente pour être jugée.
+? Selon le texte, qu'est-ce qui empêche surtout de dormir ? | Ce que l'on fait sur l'écran | La taille de l'écran que l'on regarde | L'heure à laquelle on se couche | Le bruit que font les appareils
+? Pourquoi l'auteur parle-t-il des lunettes filtrantes ? | Pour montrer qu'elles ne règlent pas le vrai problème | Pour conseiller de les porter dès la fin de l'après-midi | Pour expliquer comment elles bloquent la lumière | Pour regretter qu'elles coûtent encore si cher
+
+# frr7 B2 reading
+Le télétravail devait vider les métropoles ; il a surtout redessiné leurs banlieues. Ceux qui ont franchi le pas ne se sont guère installés au fond des campagnes, mais à une heure de train, assez loin pour avoir un jardin, assez près pour honorer la réunion du mardi. Les petites villes concernées s'en félicitent, tandis que leurs habitants de longue date, eux, voient les loyers s'envoler et goûtent modérément ce regain d'intérêt.
+? Où les télétravailleurs se sont-ils surtout installés ? | Pas trop loin des grandes villes | Au fond des campagnes isolées | Dans le centre des grandes villes | Dans un pays où la vie est moins chère
+? Quel est l'effet pour les anciens habitants ? | Se loger leur coûte plus cher. | Leurs maisons perdent de la valeur. | Ils trouvent plus facilement du travail. | Ils mettent plus de temps à aller travailler.
+? Que signifie « goûtent modérément ce regain d'intérêt » ? | Ils n'en sont pas très contents. | Ils en profitent avec prudence. | Ils ne l'ont pas encore remarqué. | Ils en sont plutôt fiers.
+
+# frr18 B2 reading
+Depuis que les cartes numériques nous guident partout, nous ne nous perdons plus. Faut-il s'en réjouir ? Des neurologues ont observé que les zones du cerveau liées à l'orientation s'activent à peine lorsqu'on suit les instructions d'une voix. Rien d'irréversible, rassurent-ils : il suffit de s'en passer de temps en temps. Et puis, ajoutent les plus nostalgiques, c'est en se trompant de rue qu'on découvre les meilleures.
+? Que montrent les observations des neurologues ? | Suivre une voix fait peu travailler le cerveau. | Utiliser une carte abîme la mémoire pour toujours. | Se perdre souvent fatigue beaucoup le cerveau. | Écouter une voix rend les conducteurs plus attentifs.
+? Que conseillent-ils ? | Se passer parfois de guide | Changer souvent d'application | Apprendre les cartes par cœur | Éviter les quartiers inconnus
+? Quel avantage de l'erreur de chemin est cité ? | On découvre de beaux endroits. | On marche plus longtemps. | On rencontre des habitants. | On apprend à lire une carte.
+
+# frr19 B2 reading
+On loue la gratuité des musées comme une évidence démocratique. Les chiffres invitent pourtant à la prudence : là où elle a été instaurée, la fréquentation a bondi, mais surtout parce que les habitués sont venus plus souvent. Les autres, ceux qu'on espérait, n'étaient pas retenus par le prix du billet, mais par le sentiment que ces lieux n'étaient pas faits pour eux. Une porte ouverte ne suffit pas ; encore faut-il que l'on se sache invité.
+? Qui a surtout profité de la gratuité ? | Ceux qui venaient déjà au musée | Ceux qui n'y étaient jamais entrés | Les touristes venus de l'étranger | Les familles qui ont peu d'argent
+? Qu'est-ce qui retenait vraiment les autres ? | Ils ne se sentaient pas à leur place. | Ils trouvaient l'entrée trop chère. | Ils ignoraient que c'était gratuit. | Ils habitaient trop loin des musées.
+? Que signifie la dernière phrase ? | Il faut aussi que chacun se sente le bienvenu. | Il faut envoyer une invitation à chaque habitant. | Il faut ouvrir les musées plus tard le soir. | Il faut faire entrer moins de monde à la fois.
+
+# frr8 C1 reading
+On prête aux proverbes une sagesse que leur seule ancienneté semble garantir. Il suffit pourtant de les mettre côte à côte pour que l'édifice vacille : « l'habit ne fait pas le moine », certes, mais « on reconnaît l'arbre à ses fruits » ; « qui se ressemble s'assemble », à moins que les contraires ne s'attirent. Le proverbe ne nous guide pas ; il vient, après coup, donner à nos choix l'allure d'une évidence.
+? Que montre l'auteur en mettant des proverbes côte à côte ? | Ils se contredisent. | Ils se ressemblent tous. | Ils ont perdu leur sens avec le temps. | Ils viennent de la même époque.
+? D'où vient, selon lui, l'autorité des proverbes ? | De leur seule ancienneté | De l'expérience qu'ils résument | De la beauté de leurs images | Des savants qui les ont écrits
+? À quoi sert vraiment un proverbe, d'après le texte ? | À justifier un choix déjà fait | À choisir entre deux solutions | À transmettre les valeurs d'un peuple | À consoler ceux qui se sont trompés
+
+# frr9 C1 reading
+La ruine n'émeut que si elle est vieille. Personne ne s'attarde, rêveur, devant un centre commercial éventré ; on détourne les yeux, on réclame les bulldozers. C'est que la ruine antique nous flatte : elle a l'élégance de désigner d'autres coupables que nous, des barbares, des siècles. Le bâtiment abandonné d'avant-hier, lui, a la grossièreté d'être notre contemporain et de nous présenter la facture.
+? Comment réagit-on devant un centre commercial abandonné ? | On voudrait qu'il disparaisse. | On s'y promène en rêvant. | On cherche qui l'a construit. | On propose de le restaurer.
+? Pourquoi la ruine antique nous plaît-elle ? | Elle accuse d'autres que nous. | Elle a été mieux construite. | Elle rappelle des temps heureux. | Elle est restée presque intacte.
+? Que veut dire ici « nous présenter la facture » ? | Nous mettre devant nos responsabilités | Nous rappeler combien coûtent les travaux | Nous demander de payer une restauration | Nous prouver que le commerce rapporte peu
+
+# frr20 C1 reading
+L'expression « perdre son temps » suppose qu'on le possédait. Voilà une idée de propriétaire. Les enfants, qui n'ont pas de montre, passent des après-midi entiers à suivre une colonne de fourmis et ne songent pas à demander de reçu. Ce n'est qu'en grandissant que nous devenons comptables, inquiets de la moindre fuite, au point de planifier jusqu'à nos moments d'insouciance.
+? Qui l'auteur oppose-t-il ? | Les enfants et les adultes | Les riches et les pauvres | Les patrons et les employés | Les gens de la ville et ceux de la campagne
+? Que veut dire « ne songent pas à demander de reçu » ? | Ils ne comptent pas leur temps. | Ils n'ont rien acheté de la journée. | Ils oublient vite ce qu'ils ont vu. | Ils n'attendent l'aide de personne.
+? Que critique l'auteur chez les adultes ? | Ils veulent tout calculer, même le repos. | Ils n'ont plus le temps de travailler. | Ils arrivent trop souvent en retard. | Ils ne s'occupent pas assez des enfants.
+
+# frr21 C1 reading
+Le collectionneur prétend aimer les objets ; il aime surtout le vide qui les attend. Voyez-le devant sa vitrine : son regard glisse sur les pièces acquises et s'arrête, brûlant, à l'emplacement resté libre. Qu'on lui offre la dernière, et le voilà orphelin. Les plus avisés l'ont compris, qui commencent en secret une seconde collection avant d'avoir achevé la première.
+? Qu'est-ce qui attire vraiment le collectionneur ? | Ce qui lui manque encore | La beauté de ses objets | Le prix de ses plus belles pièces | Le plaisir de montrer sa vitrine
+? Pourquoi devient-il « orphelin » quand on lui offre la dernière pièce ? | Il n'a plus rien à désirer. | Il doit vendre sa collection. | Il soupçonne que la pièce est fausse. | Il n'a pas trouvé la pièce lui-même.
+? Que font les plus avisés ? | Ils préparent déjà une autre collection. | Ils refusent toujours la dernière pièce. | Ils gardent leur collection secrète. | Ils échangent leurs pièces avec d'autres.
+
+# frr10 C2 reading
+Il est des modesties qui sont des embuscades. « Je n'y connais rien », glisse l'érudit avant de vous ensevelir sous trois siècles de références ; et vous voilà doublement vaincu, par son savoir d'abord, par sa grâce ensuite. On pardonnerait plus aisément au fat, dont la vanité, étalée au grand jour, a du moins la politesse de prêter à rire. L'autre exige que l'on admire jusqu'à l'effort qu'il fait pour n'être pas admiré.
+? Quelle attitude l'auteur dénonce-t-il ? | Une modestie qui cherche l'admiration | Une érudition qui manque de rigueur | Une vanité qui s'affiche sans honte | Une politesse qui cache de la timidité
+? Pourquoi le vaniteux (« le fat ») lui semble-t-il plus excusable ? | Il nous fait au moins sourire. | Il sait reconnaître ses erreurs. | Il en sait plus que l'érudit. | Il respecte mieux les convenances.
+? Que veut l'érudit, d'après la dernière phrase ? | Qu'on remarque combien il s'efforce d'être discret | Qu'on cesse de l'interroger sur ce qu'il sait | Qu'on reconnaisse les efforts qu'il a faits pour apprendre | Qu'on oublie qu'il a cité trop de références
+
+# frr11 C2 reading
+On ne relit pas, dit-on, deux fois le même livre ; formule qui a le tort de flatter le lecteur, comme si lui seul avait mûri. Il arrive pourtant que ce soit l'inverse et que le livre, resté jeune, nous toise. Telle page que nous annotions jadis d'un « bien vu ! » protecteur nous découvre aujourd'hui l'étendue de ce que nous n'y avions point vu. On referme alors le volume avec l'inconfort de qui, croyant rendre visite à un ancien élève, se retrouve au tableau.
+? Que reproche l'auteur à la formule citée au début ? | De croire que seul le lecteur a changé | De décourager les gens de relire | De donner trop d'importance au livre | D'être répétée sans être comprise
+? Quel était le ton du « bien vu ! » d'autrefois ? | Un peu condescendant | Sincèrement admiratif | Franchement moqueur | Légèrement inquiet
+? Que suggère l'image finale de l'élève et du tableau ? | Le lecteur découvre qu'il a encore à apprendre. | Le lecteur regrette le temps où il était professeur. | Le livre n'a plus rien à enseigner au lecteur. | Le livre a été mal compris par toute une génération.
+
+# frr23 C2 reading
+De l'éloge funèbre, on retiendra qu'il est le seul genre où le sujet ne puisse démentir l'orateur, ce qui explique sans doute sa constante bonne tenue. On y découvre au défunt des délicatesses que sa parentèle, au premier rang, apprend avec une surprise décente. Il ne faut point s'en gausser. Ces vertus prêtées après coup ne trompent personne et n'y prétendent pas ; elles disent moins ce que fut l'homme que ce que nous aurions voulu, à temps, trouver le courage de voir en lui. De l'éloge funèbre, on retiendra qu'il est le seul genre où le sujet ne puisse contredire l'orateur, ce qui explique sans doute sa constante bonne tenue. On y découvre au défunt des délicatesses que sa famille, au premier rang, apprend avec une surprise décente. Il ne faut pas s'en moquer. Ces vertus prêtées après coup ne trompent personne et n'y prétendent pas ; elles disent moins ce que fut l'homme que ce que nous aurions voulu, à temps, trouver le courage de voir en lui.
+? Pourquoi l'éloge funèbre est-il un genre sans risque ? | Celui dont on parle ne peut pas protester. | Celui qui parle est toujours un proche. | Tout le monde connaît déjà le discours. | Personne n'écoute vraiment l'orateur.
+? Que laisse entendre « avec une surprise décente » ? | La famille ne reconnaît pas ce portrait. | La famille est choquée par le discours. | La famille apprend de mauvaises nouvelles. | La famille trouve l'éloge trop court.
+? Que disent finalement ces éloges, selon l'auteur ? | Ce que nous aurions dû voir plus tôt | Ce que le défunt pensait de lui-même | Ce que la famille préfère cacher | Ce que l'orateur attend en retour
+
+# frr28 C2 reading
+= Alain, Propos sur le bonheur (1928), LXXVII « Amitié » | domaine public | https://fr.wikisource.org/wiki/Propos_sur_le_Bonheur/Amiti%C3%A9
+Il y a de merveilleuses joies dans l'amitié. On le comprend sans peine si l'on remarque que la joie est contagieuse. Il suffit que ma présence procure à mon ami un peu de vraie joie pour que le spectacle de cette joie me fasse éprouver à mon tour une joie ; ainsi la joie que chacun donne lui est rendue ; en même temps des trésors de joie sont mis en liberté, et tous deux se disent : « J'avais en moi du bonheur dont je ne faisais rien. »
+? Comment l'auteur explique-t-il la joie de l'amitié ? | Elle passe de l'un à l'autre et revient. | Elle naît des services que l'on se rend. | Elle vient de ce que l'on se ressemble. | Elle grandit avec les années passées ensemble.
+? Que découvrent les deux amis ? | Un bonheur qu'ils avaient déjà en eux | Un trésor que l'autre leur cachait | Un défaut qu'ils ne voyaient pas | Un plaisir qui ne durera pas
+? Que suppose l'auteur au sujet de celui qui reste seul ? | Il laisse dormir une joie possible. | Il goûte une joie plus profonde. | Il se connaît mieux que les autres. | Il finit par ne plus aimer personne.
+
+# frr29 C2 reading
+= Alain, Propos sur le bonheur (1928), LXXVII « Amitié » | domaine public | https://fr.wikisource.org/wiki/Propos_sur_le_Bonheur/Amiti%C3%A9
+C'est ainsi qu'il faut une espèce de mise en train pour éveiller la joie. Lorsque le petit enfant rit pour la première fois, son rire n'exprime rien du tout ; il ne rit pas parce qu'il est heureux ; je dirais plutôt qu'il est heureux parce qu'il rit ; il a du plaisir à rire, comme il en a à manger ; mais il faut d'abord qu'il mange. Cela n'est pas vrai seulement pour le rire ; on a besoin aussi de paroles pour savoir ce que l'on pense.
+? Quelle idée habituelle l'auteur renverse-t-il ? | Le rire serait l'effet du bonheur. | L'enfant rirait sans aucune raison. | Le bonheur viendrait avec l'âge. | Le plaisir de manger passerait avant le rire.
+? Pourquoi parle-t-il de l'enfant qui mange ? | Pour montrer que l'acte précède le plaisir | Pour montrer que le rire donne de l'appétit | Pour montrer qu'un enfant ne pense qu'à lui | Pour montrer que la joie dépend de la santé
+? Que dit-il des paroles ? | Parler nous aide à découvrir notre pensée. | Parler nous empêche de bien réfléchir. | Penser en silence vaut mieux que parler. | Les mots traduisent mal ce que l'on pense.
+
+# frl0 A1 listening
+Bonjour, je m'appelle Claire. Je suis professeur. J'habite à Lyon. J'ai deux enfants : un garçon et une fille.
+? Quelle est la profession de Claire ? | Professeur | Médecin | Vendeuse | Infirmière
+? Combien d'enfants a-t-elle ? | Deux | Un | Trois | Douze
+? Où habite Claire ? | À Lyon | À Paris | À Lille | À Nice
+? Quels sont ses enfants ? | Un garçon et une fille | Deux garçons | Deux filles | Un garçon
+
+# frl1 A1 listening
+Bonjour madame. Je voudrais un kilo de tomates et six œufs, s'il vous plaît. Non, pas de pommes aujourd'hui. Ça fait combien ? Cinq euros vingt ? Voilà.
+? Qu'est-ce que la personne achète ? | Des tomates et des œufs | Des pommes et des œufs | Des tomates et des pommes | Six kilos de tomates
+? Combien paie-t-elle ? | 5,20 € | 5,12 € | 20,05 € | 6,20 €
+? Combien d'œufs veut la personne ? | Six | Dix | Deux | Douze
+? Qu'est-ce que la personne ne veut pas ? | Des pommes | Des tomates | Des œufs | Rien
+
+# frl12 A1 listening
+Salut ! Moi, c'est Nadia. J'ai seize ans. Je suis algérienne et j'habite à Khenchela. J'aime la lecture et le basket.
+? Quel âge a Nadia ? | Seize ans | Six ans | Treize ans | Soixante ans
+? Quel sport aime-t-elle ? | Le basket | Le tennis | Le football | La natation
+? Où habite Nadia ? | À Khenchela | À Alger | À Batna | À Lyon
+? Qu'est-ce qu'elle aime aussi ? | Lire | Danser | Cuisiner | Chanter
+
+# frl13 A1 listening
+Le train pour Marseille part à dix heures vingt, voie quatre. Un aller simple, ça fait trente euros. Vous avez une carte jeune ? Non ? D'accord.
+? À quelle heure part le train ? | À 10 h 20 | À 10 h 04 | À 12 h 10 | À 20 h 10
+? Quel est le prix du billet ? | 30 euros | 13 euros | 4 euros | 20 euros
+? De quelle voie part le train ? | De la voie quatre | De la voie dix | De la voie deux | De la voie vingt
+? Quel billet est demandé ? | Un aller simple | Un aller-retour | Deux billets | Un abonnement
+
+# frl24 A1 listening
+Allô, maman ? C'est Youssef. Je suis à la bibliothèque avec Karim. Je rentre à la maison à six heures. J'ai mon livre de français, mais je n'ai pas mon sac. Il est dans ma chambre. À tout à l'heure !
+? À qui parle Youssef ? | À sa mère | À son père | À son ami | À son professeur
+? Où est Youssef ? | À la bibliothèque | À la maison | À l'école | Au parc
+? À quelle heure rentre-t-il ? | À six heures | À dix heures | À deux heures | À sept heures
+? Où est son sac ? | Dans sa chambre | À la bibliothèque | Chez Karim | Dans la voiture
+
+# frl25 A1 listening
+Bonjour et bienvenue au restaurant Le Jardin. Aujourd'hui, le plat du jour, c'est du poulet avec du riz. C'est neuf euros. Comme dessert, il y a une salade de fruits ou un gâteau au chocolat. Et pour boire ?
+? Quel est le plat du jour ? | Du poulet et du riz | Du poisson et du riz | Du poulet et des frites | Une salade de tomates
+? Combien coûte-t-il ? | 9 euros | 19 euros | 7 euros | 6 euros
+? Quel dessert y a-t-il ? | Un gâteau au chocolat | Une glace à la vanille | Une tarte aux pommes | Un yaourt
+? Que demande la personne à la fin ? | La boisson | Le dessert | Le prix | Le nom
+
+# frl2 A2 listening
+Salut Hugo, c'est Lucie. Je t'appelle pour ce soir. Le restaurant est complet, alors j'ai une autre idée : on mange chez moi à dix-neuf heures trente. Je prépare des pâtes. Tu peux apporter le dessert ? Merci, à ce soir !
+? Pourquoi ne vont-ils pas au restaurant ? | Il n'y a plus de place. | Il est trop cher. | Il est fermé ce soir. | Hugo est malade.
+? Que doit faire Hugo ? | Apporter le dessert | Préparer des pâtes | Réserver une table | Appeler le restaurant
+? À quelle heure est le dîner ? | À 19 h 30 | À 20 h 30 | À 18 h 30 | À 19 h
+? Qu'est-ce que Lucie va cuisiner ? | Des pâtes | Un dessert | Du poisson | Une pizza
+
+# frl3 A2 listening
+Mesdames et messieurs, votre magasin ferme dans quinze minutes. Merci de vous diriger vers les caisses. Nous vous rappelons que demain, jour férié, le magasin ouvrira seulement le matin, de neuf heures à midi. Le parking restera gratuit toute la journée.
+? Que doivent faire les clients maintenant ? | Aller payer | Quitter le parking | Attendre quinze minutes | Revenir l'après-midi
+? Que se passe-t-il demain ? | Le magasin sera fermé l'après-midi. | Le magasin sera fermé toute la journée. | Le parking sera payant. | Le magasin ouvrira à midi.
+? Dans combien de temps le magasin ferme-t-il ? | Quinze minutes | Cinq minutes | Une heure | Cinquante minutes
+? Que dit-on du parking ? | Il ne coûte rien demain. | Il est fermé demain. | Il est complet. | Il est réservé le matin.
+
+# frl14 A2 listening
+Bonjour, ici la garderie. Votre fils Adam a un peu de fièvre depuis ce midi. Ce n'est pas grave, il dort, mais il vaut mieux venir le chercher avant quinze heures. Et n'oubliez pas son sac, il est dans l'entrée. Merci, à tout à l'heure.
+? Quel est le problème ? | L'enfant est malade. | L'enfant a perdu son sac. | La garderie ferme plus tôt. | L'enfant ne veut pas dormir.
+? Que faut-il faire ? | Venir chercher l'enfant | Apporter des médicaments | Appeler le médecin | Attendre le soir
+? Avant quelle heure faut-il venir ? | 15 h | 12 h | 17 h | 13 h
+? Où est le sac ? | Dans l'entrée | Dans la voiture | À la maison | Dans la chambre
+
+# frl15 A2 listening
+Pour aller à la mairie ? Alors, prenez la deuxième rue à gauche, juste après la pharmacie. Vous allez voir un grand jardin. Traversez-le, et la mairie est en face. Par contre, dépêchez-vous : le samedi, ils ferment à midi.
+? Où se trouve la mairie ? | De l'autre côté du jardin | À côté de la pharmacie | Dans la première rue à gauche | Derrière la gare
+? Pourquoi faut-il se dépêcher ? | La mairie ferme bientôt. | Le jardin ferme. | Il va pleuvoir. | La pharmacie est fermée.
+? Que voit-on après la pharmacie ? | La rue à prendre | La mairie | Une gare | Un parking
+? Quel jour sommes-nous probablement ? | Samedi | Lundi | Vendredi | Dimanche
+
+# frl26 A2 listening
+Bonjour, vous êtes bien au cabinet du docteur Benali. Le cabinet est fermé aujourd'hui. Il ouvrira demain à huit heures trente. Pour prendre rendez-vous, laissez votre nom et votre numéro, et nous vous rappellerons demain matin. Si c'est urgent, appelez l'hôpital. Merci.
+? Quand le cabinet ouvrira-t-il ? | Demain matin | Cet après-midi | Dans une heure | La semaine prochaine
+? Que faut-il faire pour avoir un rendez-vous ? | Laisser son nom et son numéro | Rappeler demain après-midi | Écrire un message au médecin | Venir tout de suite au cabinet
+? Que faire si c'est urgent ? | Téléphoner à l'hôpital | Attendre demain matin | Aller à la pharmacie | Venir au cabinet
+? Que va faire le cabinet demain matin ? | Rappeler la personne | Envoyer une lettre | Fermer plus tôt | Changer de numéro
+
+# frl27 A2 listening
+Avant, j'habitais au centre-ville, dans un appartement bruyant. Maintenant, j'habite dans un village, à vingt kilomètres. Ma maison a un jardin avec des arbres. Le matin, j'entends les oiseaux, c'est très agréable ! Le seul problème, c'est qu'il n'y a pas de bus le dimanche. Alors, le dimanche, je reste chez moi et j'invite mes amis.
+? Comment était l'ancien appartement ? | Bruyant | Très calme | Trop petit | Trop cher
+? Qu'est-ce qu'il y a dans la nouvelle maison ? | Un jardin | Une piscine | Un garage | Un ascenseur
+? Quel est le problème du village ? | Il n'y a pas de bus le dimanche. | Il n'y a aucun magasin ouvert. | Il y a trop de bruit le matin. | Il y a trop peu d'arbres.
+? Que fait cette personne le dimanche ? | Elle reçoit des amis. | Elle va en ville. | Elle travaille au jardin. | Elle prend le bus.
+
+# frl4 B1 listening
+Moi, j'ai appris à cuisiner assez tard, à trente ans, quand j'ai quitté la maison de mes parents. Au début, je brûlais tout ! Alors j'appelais ma mère, et elle m'expliquait les recettes au téléphone. Aujourd'hui, c'est elle qui m'appelle pour me demander comment je fais mon pain. Ça me fait rire, mais ça me touche beaucoup.
+? Comment cette personne a-t-elle appris à cuisiner ? | Sa mère l'aidait par téléphone. | Elle a suivi des cours du soir. | Elle regardait des vidéos. | Elle a travaillé dans un restaurant.
+? Quand a-t-elle commencé ? | Quand elle a quitté ses parents | Quand elle était encore enfant | Quand elle a eu un enfant | Quand sa mère est tombée malade
+? Qu'est-ce qui est différent aujourd'hui ? | Sa mère lui demande des conseils. | Elle cuisine tous les jours pour sa mère. | Elle ne téléphone plus à sa mère. | Elle achète son pain au magasin.
+
+# frl5 B1 listening
+Beaucoup de gens pensent qu'il faut être doué pour apprendre une langue. Après vingt ans d'enseignement, je n'y crois plus vraiment. Ceux qui réussissent ne sont pas les plus brillants, ce sont les plus réguliers. Dix minutes par jour valent mieux que deux heures le dimanche. Et surtout, ils acceptent de faire des erreurs devant les autres, ce qui, pour un adulte, n'est pas facile.
+? Selon cette personne, qui réussit le mieux ? | Ceux qui travaillent régulièrement | Ceux qui sont nés avec un don | Ceux qui étudient longtemps le dimanche | Ceux qui commencent très jeunes
+? Quel est son métier ? | Elle enseigne. | Elle traduit des livres. | Elle est médecin. | Elle étudie encore.
+? Qu'est-ce qui est difficile pour un adulte ? | Faire des erreurs devant les autres | Trouver dix minutes par jour | Comprendre les règles de grammaire | Se souvenir des mots nouveaux
+
+# frl16 B1 listening
+Avant, je prenais ma voiture même pour acheter le pain. Et puis elle est tombée en panne, et comme la réparation coûtait trop cher, j'ai attendu. Au bout d'un mois, je dormais mieux, j'avais perdu trois kilos et je connaissais le prénom de tous les commerçants. La voiture est réparée maintenant, mais elle reste surtout au garage.
+? Pourquoi cette personne a-t-elle commencé à marcher ? | Sa voiture était en panne. | Son médecin le lui a demandé. | Elle voulait perdre du poids. | Elle avait vendu sa voiture.
+? Pourquoi n'a-t-elle pas réparé la voiture tout de suite ? | C'était trop cher. | Le garage était fermé. | Elle n'avait pas le temps. | La pièce n'existait plus.
+? Que fait-elle aujourd'hui ? | Elle se sert peu de sa voiture. | Elle reprend sa voiture chaque matin. | Elle cherche une voiture plus petite. | Elle prête sa voiture aux commerçants.
+
+# frl17 B1 listening
+Je tiens à préciser une chose : la conférence de samedi n'est pas annulée, elle est déplacée. La salle a été inondée, donc nous vous attendons au gymnase du lycée, à la même heure. Vos billets restent valables. En revanche, il n'y aura pas de places numérotées, alors ceux qui veulent être devant ont intérêt à venir tôt.
+? Pourquoi le lieu a-t-il changé ? | Il y a eu de l'eau dans la salle. | La salle était trop petite. | La salle était déjà prise. | Le lycée l'a demandé.
+? Que faut-il faire de son ancien billet ? | Le garder | Le changer | Le rendre | Le payer encore
+? Que doivent faire ceux qui veulent être devant ? | Arriver en avance | Choisir leur numéro | Téléphoner au lycée | Acheter une place plus chère
+
+# frl6 B2 listening
+La mairie nous présente cette nouvelle ligne de tramway comme un cadeau aux quartiers nord. Très bien. Mais regardez le plan : elle s'arrête à deux kilomètres de l'hôpital, là où les habitants en ont justement le plus besoin. On me répond que le prolongement viendra dans une deuxième phase. J'ai soixante ans, monsieur, des deuxièmes phases, j'en ai vu annoncer beaucoup, et inaugurer très peu.
+? Que reproche cette personne au projet ? | La ligne ne va pas jusqu'à l'hôpital. | La ligne coûtera trop cher aux habitants. | Les travaux dureront trop longtemps. | Les quartiers nord n'auront pas de tramway.
+? Que pense-t-elle de la « deuxième phase » ? | Elle doute qu'elle se fasse un jour. | Elle espère qu'elle ira plus vite. | Elle la trouve inutile et trop chère. | Elle regrette qu'on en ait si peu parlé.
+? Quel ton emploie-t-elle ? | Ironique | Reconnaissant | Indifférent | Enthousiaste
+
+# frl7 B2 listening
+On me demande souvent si l'intelligence artificielle va remplacer les médecins. La question est mal posée. Un logiciel repère très bien une tache suspecte sur une image, parfois mieux que moi, je le reconnais volontiers. Mais annoncer un diagnostic à quelqu'un qui a peur, savoir quand se taire, ça, ce n'est pas de l'analyse d'image. Ce que j'espère, c'est que la machine me rendra du temps. Ce que je crains, c'est qu'on en profite pour me donner deux fois plus de patients.
+? Que reconnaît ce médecin ? | La machine fait parfois mieux que lui. | La machine rassure davantage les malades. | La machine se trompe dans la plupart des cas. | La machine l'a déjà remplacé pour certains patients.
+? Que ne sait pas faire un logiciel, selon lui ? | Parler à quelqu'un qui a peur | Repérer une tache sur une image | Travailler longtemps sans se fatiguer | Comparer des milliers de photos
+? De quoi a-t-il peur ? | Qu'on lui donne encore plus de patients | Que les patients préfèrent la machine | Que son métier disparaisse bientôt | Que la machine tombe souvent en panne
+
+# frl18 B2 listening
+On me dit souvent que les jeunes ne lisent plus. J'ai été libraire pendant trente ans et on me le disait déjà le premier jour. Ce qui a changé, c'est qu'ils ne lisent plus ce qu'on voudrait qu'ils lisent. Ils dévorent des romans de six cents pages dont les critiques n'ont jamais entendu parler. Alors, quand un parent me demande un « vrai » livre pour son fils, je lui demande d'abord ce que le fils a dans son sac.
+? Que pense ce libraire de « les jeunes ne lisent plus » ? | On le dit depuis toujours. | C'est vrai depuis trente ans. | C'est la faute des parents. | C'est vrai des romans seulement.
+? Que lisent les jeunes, d'après lui ? | De gros romans que les critiques ignorent | Les livres que leurs parents leur achètent | Des histoires courtes et faciles à finir | Les classiques étudiés en classe
+? Pourquoi demande-t-il ce que le fils a dans son sac ? | Pour partir de ce qu'il aime déjà | Pour savoir s'il travaille bien à l'école | Pour vérifier qu'il n'a rien pris | Pour lui vendre le même livre
+
+# frl19 B2 listening
+L'étude dit que les salariés heureux sont plus productifs de treize pour cent. Soit. Mais remarquez comment on s'en sert : on installe un baby-foot, on nomme un responsable du bonheur, et on demande aux gens de sourire. Personne n'a l'idée de lire l'étude jusqu'au bout. Elle précise que ce qui rend heureux, c'est surtout de pouvoir organiser son propre travail. Évidemment, c'est moins facile à acheter qu'un baby-foot.
+? Que critique cette personne ? | L'usage que les entreprises font de l'étude | Les calculs que contient l'étude | Le manque d'efforts des salariés | Le prix des jeux installés au bureau
+? Selon l'étude, qu'est-ce qui rend heureux au travail ? | Pouvoir organiser son travail | Avoir un responsable du bonheur | Être mieux payé que les autres | S'entendre avec ses collègues
+? Que signifie « Soit. » au début ? | Je veux bien l'admettre. | Je n'y crois pas du tout. | Je ne connais pas l'étude. | Je vous demande d'écouter.
+
+# frl8 C1 listening
+On se figure que l'archéologue rêve de trésors. Rien ne m'embarrasse davantage qu'un bel objet en or : il attire les caméras, il affole les assureurs, et il ne m'apprend à peu près rien. Donnez-moi plutôt une fosse à ordures. Dans leurs déchets, les gens ne posent pas. Ils mangent, ils cassent, ils réparent, ils trichent. L'or raconte ce qu'une société voulait paraître ; la poubelle, ce qu'elle était.
+? Pourquoi préfère-t-elle les déchets aux trésors ? | Ils montrent la vraie vie des gens. | Ils se conservent mieux que les objets précieux. | Ils attirent moins de visiteurs sur le chantier. | Ils sont plus faciles à dater avec précision.
+? Que dit-elle des objets en or ? | Ils montrent l'image qu'on voulait donner. | Ils sont presque toujours des copies. | Ils ont souvent été volés autrefois. | Ils coûtent trop cher à restaurer.
+? Que veut-elle dire par « les gens ne posent pas » ? | Ils ne cherchent pas à se montrer. | Ils ne répondent pas aux questions. | Ils ne gardent rien d'inutile. | Ils refusent d'être photographiés.
+
+# frl9 C1 listening
+La lenteur est devenue un produit. On vend des stages de lenteur, des montres à une seule aiguille, des week-ends sans réseau facturés au prix fort. Loin de moi l'idée de m'en gausser : j'y ai moi-même succombé. Seulement, il me semble qu'on a pris l'affaire à l'envers. Ralentir n'a de sens que si l'on renonce à quelque chose. Or on nous propose d'ajouter la lenteur au reste, entre deux rendez-vous, comme une vitamine.
+? Que reproche l'orateur à la mode de la lenteur ? | On l'ajoute à une vie toujours aussi pleine. | Elle est réservée aux gens qui ont le temps. | Elle empêche les gens de bien travailler. | On en parle sans jamais l'avoir essayée.
+? Que faut-il faire pour vraiment ralentir, selon lui ? | Renoncer à quelque chose | Partir loin de la ville | Se passer de montre | Suivre un bon stage
+? Quelle est son expérience personnelle ? | Il a lui aussi cédé à cette mode. | Il organise ce genre de week-ends. | Il a toujours refusé d'y participer. | Il en a fait son métier.
+
+# frl20 C1 listening
+Quand on me demande à quoi sert la poésie, je réponds généralement : à rien, comme les fenêtres. Techniquement, un mur est plus solide, plus économique et mieux isolé. Seulement, essayez de vivre dans une maison sans fenêtres. On m'objecte alors qu'une fenêtre, au moins, laisse entrer la lumière. Et je souris, parce que mon interlocuteur vient de faire le chemin tout seul.
+? Que veut-elle montrer avec les fenêtres ? | L'inutile peut être indispensable. | L'utile est toujours plus solide. | La poésie coûte cher à la société. | La poésie ressemble à l'architecture.
+? Quel avantage reconnaît-elle au mur ? | Il est solide et bon marché. | Il laisse mieux passer la chaleur. | Il est plus agréable à regarder. | Il demande moins d'entretien.
+? Pourquoi sourit-elle à la fin ? | L'autre a trouvé la réponse tout seul. | L'autre n'a pas compris la comparaison. | L'autre avoue qu'il écrit des poèmes. | L'autre a posé la même question deux fois.
+
+# frl21 C1 listening
+J'ai longtemps cru que vulgariser, c'était simplifier. C'est même ainsi qu'on me présentait dans les colloques, avec une pointe de condescendance. Or simplifier, n'importe qui sait le faire : il suffit de retrancher. Vulgariser oblige au contraire à savoir ce qu'on ne peut pas enlever, et pour cela il faut avoir compris bien davantage que ce qu'on va dire. Mes collègues les plus obscurs ne le sont pas toujours par excès de science.
+? Pour lui, que faut-il pour bien vulgariser ? | Savoir bien plus que ce qu'on dit | Supprimer tout ce qui est difficile | Parler comme les gens ordinaires | Choisir les sujets les plus simples
+? Comment le présentait-on dans les colloques ? | Avec un peu de mépris | Avec beaucoup de respect | Comme un simple étudiant | Comme le meilleur orateur
+? Que sous-entend la dernière phrase ? | Certains sont obscurs parce qu'ils maîtrisent mal leur sujet. | Certains sont si savants qu'on ne peut pas les comprendre. | Certains cachent exprès leurs meilleures découvertes. | Certains refusent de parler devant un large public.
+
+# frl10 C2 listening
+Mon confrère nous assure, avec cette urbanité qui le caractérise, que son ouvrage ne prétend à rien. Je crains, hélas, qu'il n'y soit parvenu. Non que l'érudition fasse défaut : les notes prolifèrent, au point qu'on se surprend à y chercher refuge. Mais de thèse, point. L'auteur ouvre des portes, s'excuse du courant d'air et les referme. On sort de là parfaitement informé, et tout à fait indemne.
+? Quel est le principal reproche fait à l'ouvrage ? | Il ne défend aucune idée. | Il cite trop peu de sources. | Il attaque d'autres chercheurs. | Il est écrit avec trop de passion.
+? Que veut dire « Je crains, hélas, qu'il n'y soit parvenu » ? | Le livre, en effet, n'apporte rien. | Le livre a eu trop de succès. | L'auteur a menti sur ses intentions. | L'auteur a terminé trop tard.
+? Pourquoi le lecteur sort-il « indemne » de ce livre ? | Rien n'a dérangé ses idées. | Rien ne lui a échappé. | Il n'a pas osé le finir. | Il était déjà convaincu.
+
+# frl11 C2 listening
+On a beaucoup commenté le silence de l'accusé, et l'accusation s'en est régalée. Permettez que je m'en étonne. Voilà un homme à qui l'on reproche, tour à tour, de parler, puisqu'il ment, et de se taire, puisqu'il cache. Que lui reste-t-il, sinon de n'être pas là ? Et je parie que son absence, elle aussi, aurait été jugée éloquente. À ce compte, mesdames et messieurs, ce n'est plus un procès que l'on instruit, c'est un miroir que l'on tend, et chacun y lit ce qu'il avait apporté.
+? Que dénonce la personne qui parle ? | Tout est retenu contre l'accusé, quoi qu'il fasse. | L'accusé a refusé de se présenter au procès. | Les juges n'ont pas eu le temps d'étudier le dossier. | Les témoins ont changé plusieurs fois de version.
+? Que suggère l'image du miroir ? | Chacun voit ce qu'il pensait déjà. | L'accusé ne pense qu'à lui-même. | La vérité finit par apparaître. | Le procès recommence sans cesse.
+? Quand l'accusé se tait, que lui reproche-t-on ? | De cacher quelque chose | De manquer de respect | De faire perdre du temps | De protéger un ami
+
+# frl22 C2 listening
+On nous enjoint de « lâcher prise », et l'on nous fournit pour cela un programme en huit semaines, avec exercices quotidiens et tableau de suivi. J'avoue goûter l'ironie. Voilà la dernière chose que nous faisions à peu près convenablement, ne rien vouloir, et nous trouvons moyen d'y être médiocres. J'ai demandé à ma voisine, quatre-vingt-dix ans et d'une sérénité minérale, quel était son secret. Elle m'a demandé : « Pour quoi faire ? »
+? Quelle contradiction fait sourire l'orateur ? | On transforme le repos en effort organisé. | On demande aux vieux de se reposer davantage. | On paie pour des exercices que personne ne fait. | On lâche le programme avant la huitième semaine.
+? Que révèle la réponse de la voisine ? | Elle ne cherche aucun but, et c'est là son secret. | Elle ne veut pas dire quelle méthode elle utilise. | Elle n'a pas entendu ce qu'il lui demandait. | Elle regrette de ne pas avoir suivi le programme.
+? Que veut dire « d'une sérénité minérale » ? | Parfaitement calme | Assez froide avec les autres | Dure comme sa vie | Triste en silence
+
+# frl23 C2 listening
+Mon honorable contradicteur me reproche d'avoir changé d'avis. Je plaide coupable, et sans circonstances atténuantes, puisque j'ai même l'audace de m'en féliciter. Il est vrai que lui n'a pas changé : ce qu'il ignorait il y a vingt ans, il l'ignore encore, avec une fidélité qui force le respect. Pour ma part, j'ai la faiblesse de croire qu'on n'étudie pas impunément un dossier, et qu'à force d'y mettre le nez, il arrive, comment dire, qu'on y attrape une idée.
+? Que reproche-t-on à l'orateur ? | D'avoir changé d'avis | D'avoir perdu un dossier | D'avoir manqué de respect | D'avoir menti au public
+? Que dit-il en réalité de la « fidélité » de son adversaire ? | Il n'a rien appris depuis vingt ans. | Il tient toujours ses promesses. | Il soutient ses amis quoi qu'il arrive. | Il a eu raison avant tout le monde.
+? Qu'est-ce qui a fait évoluer l'orateur ? | L'étude du dossier | L'avis de ses amis | La pression du public | Les erreurs de son adversaire
+
+# frl28 C2 listening
+On me demande souvent la recette d'une bonne traduction. Je réponds qu'il faut d'abord accepter de perdre. Chaque langue a ses angles morts, ses politesses, ses silences ; vouloir tout sauver, c'est s'assurer de tout noyer sous les notes. Le bon traducteur choisit donc ce qu'il sacrifie, et il le fait à voix basse, sans s'en vanter. Le lecteur, lui, ne remarquera rien. C'est d'ailleurs à cela que je mesure mon travail : au nombre de regrets que je suis seul à connaître.
+? Selon cette personne, qu'est-ce qu'il faut d'abord accepter ? | De ne pas pouvoir tout garder | De ne jamais être bien payé | De travailler avec d'autres | De changer l'histoire du livre
+? Que se passe-t-il si l'on veut tout sauver ? | Les explications étouffent le texte. | Le texte devient trop court. | L'auteur refuse la traduction. | Le lecteur découvre les erreurs.
+? À quoi juge-t-elle la qualité de son travail ? | À des pertes que personne d'autre ne voit | Aux félicitations que les lecteurs lui envoient | Au temps qu'elle passe sur chaque page | Au nombre de notes qu'elle a ajoutées
+
+# frl29 C2 listening
+L'expérience, dit-on, est une lanterne que l'on porte dans le dos : elle n'éclaire que le chemin parcouru. La formule est jolie, et je l'ai longtemps répétée à mes élèves. Je la trouve aujourd'hui un peu injuste. Celui qui a trébuché dix fois sur la même pierre ne sait certes pas où sera la suivante, mais il a appris à lever les pieds. Ce n'est pas rien. La vraie question n'est pas de savoir si le passé éclaire l'avenir ; c'est de savoir si nous avons, oui ou non, changé notre façon de marcher.
+? Que pense cette personne de la formule citée ? | Elle est belle, mais pas tout à fait juste. | Elle est juste, mais trop peu connue. | Elle est fausse et devrait disparaître. | Elle n'est utile qu'aux jeunes élèves.
+? Que veut dire « il a appris à lever les pieds » ? | Il est devenu plus prudent. | Il a renoncé à avancer. | Il connaît mieux la route. | Il marche plus vite qu'avant.
+? Quelle est, pour elle, la vraie question ? | Avons-nous changé notre manière d'agir ? | Pouvons-nous prévoir ce qui va arriver ? | Devons-nous oublier nos vieilles erreurs ? | Savons-nous raconter notre passé ?

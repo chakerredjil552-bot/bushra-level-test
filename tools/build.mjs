@@ -1,5 +1,7 @@
-// Checks bank/*.txt (each language has three files, joined here: two with texts,
-// and *-questions.txt with two more questions for each text, under "@ text id") and packs it into public/js/bank-*.js
+// Checks bank/*.txt and packs it into public/js/bank-*.js
+// bank/<lang>-use.txt       grammar and vocabulary, "g|v sentence | right | wrong | wrong | wrong" under "== level"
+// bank/<lang>-texts.txt     texts and recordings: "# id level reading|listening", optional "= source", the text, then "? question | right | ..."
+// bank/<lang>-belebele.txt  the same, from the open collection Belebele
 // Usage: node tools/build.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -9,72 +11,62 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 await import('../public/js/engine.js');
 const E = globalThis.BSEngine;
 const KEY = 'bushra-khenchela-40';
+const WANT = { use: 26, reading: 5, listening: 5 }; // at least this many per level
+
+// A name that stays the same when questions are moved around, so "already seen" keeps working.
+const hash = s => { let h = 5381; for (const c of s) h = (Math.imul(h, 33) ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
 
 export function parse(lang) {
-  const files = [`${lang}.txt`, `${lang}-more.txt`];
-  const names = E.levels(lang);
-  const out = { use: [], reading: [], listening: [] };
-  const problems = [];
-  let section = null, set = null;
-  const seen = new Set();
-
-  const options = (parts, where) => {
-    const o = parts.map(s => s.trim());
-    if (o.length !== 4) problems.push(`${where}: needs 4 options, has ${o.length}`);
-    if (new Set(o).size !== o.length) problems.push(`${where}: repeated option`);
-    if (o.some(s => !s)) problems.push(`${where}: empty option`);
-    return o;
+  const out = { use: [], reading: [], listening: [] }, problems = [], ids = new Set();
+  const lines = f => fs.readFileSync(path.join(ROOT, 'bank', f), 'utf8').replace(/\r/g, '').split('\n').map((s, i) => [s.trim(), `${f}:${i + 1}`]);
+  const split = (s, where) => {
+    const [q, ...o] = s.split(' | ').map(x => x.trim());
+    if (o.length !== 4) problems.push(`${where}: needs 4 choices, has ${o.length}`);
+    if (new Set(o).size !== o.length || o.some(x => !x)) problems.push(`${where}: empty or repeated choice`);
+    return { q, o };
   };
+  const once = (id, where) => { if (ids.has(id)) problems.push(`${where}: repeated ${id}`); ids.add(id); return id; };
+  const known = (l, where) => { if (!E.LEVELS.includes(l)) problems.push(`${where}: unknown level ${l}`); return l; };
 
-  for (const file of files) fs.readFileSync(path.join(ROOT, 'bank', file), 'utf8').replace(/\r/g, '').split('\n').forEach((line, i) => {
-    const where = `${file}:${i + 1}`;
-    if (!line.trim()) return;
-    if (line.startsWith('== ')) { section = line.slice(3).trim(); set = null; if (!out[section]) problems.push(`${where}: unknown section`); return; }
-    if (section === 'use') {
-      const m = line.match(/^(\S+) ([gv]) (.+)$/);
-      if (!m) return problems.push(`${where}: cannot read line`);
-      const [stem, ...opts] = m[3].split(' | ');
-      if (!names.includes(m[1])) problems.push(`${where}: unknown level ${m[1]}`);
-      if (!stem.includes('___')) problems.push(`${where}: no gap`);
-      if (seen.has(stem)) problems.push(`${where}: repeated question`);
-      seen.add(stem);
-      out.use.push({ id: `${lang}u${out.use.length}`, level: m[1], skill: m[2], b: E.difficulty(m[1]), q: stem.trim(), o: options(opts, where) });
-      return;
-    }
-    if (line.startsWith('# ')) {
-      const level = line.slice(2).trim();
-      if (!names.includes(level)) problems.push(`${where}: unknown level ${level}`);
-      set = { id: `${lang}${section[0]}${out[section].length}`, level, b: E.difficulty(level), text: '', qs: [] };
-      out[section].push(set);
-    } else if (line.startsWith('? ')) {
-      const [q, ...opts] = line.slice(2).split(' | ');
-      set.qs.push({ q: q.trim(), o: options(opts, where) });
-    } else set.text = (set.text + ' ' + line.trim()).trim();
-  });
-
-  const all = new Map([...out.reading, ...out.listening].map(t => [t.id, t]));
-  set = null;
-  fs.readFileSync(path.join(ROOT, 'bank', `${lang}-questions.txt`), 'utf8').replace(/\r/g, '').split('\n').forEach((line, i) => {
-    const where = `${lang}-questions.txt:${i + 1}`;
-    if (!line.trim()) return;
-    if (line.startsWith('@ ')) { set = all.get(line.slice(2).trim()); if (!set) problems.push(`${where}: unknown text`); return; }
-    const [q, ...opts] = line.replace(/^\? /, '').split(' | ');
-    if (set) set.qs.push({ q: q.trim(), o: options(opts, where) });
-  });
-  for (const t of all.values()) {
-    if (t.qs.length !== 4 || !t.text) problems.push(`${t.id}: needs a text and 4 questions, has ${t.qs.length}`);
-    if (new Set(t.qs.map(q => q.q)).size !== t.qs.length) problems.push(`${t.id}: repeated question`);
+  let level;
+  for (const [s, where] of lines(`${lang}-use.txt`)) {
+    if (!s || s.startsWith('#')) continue;
+    if (s.startsWith('== ')) { level = known(s.slice(3), where); continue; }
+    const m = s.match(/^([gv]) (.+)$/);
+    if (!m) { problems.push(`${where}: cannot read line`); continue; }
+    const it = split(m[2], where);
+    if (it.q.split('___').length !== 2) problems.push(`${where}: needs exactly one gap`);
+    out.use.push({ id: once(`${lang}u${hash(it.q)}`, where), level, skill: m[1], ...it });
   }
-  for (const n of names) for (const s of Object.keys(out)) {
-    const c = out[s].filter(x => x.level === n).length;
-    const want = s === 'use' ? (E.SPLIT[lang] ? 16 : 24) : (E.SPLIT[lang] ? 2 : 4);
-    if (c < want) problems.push(`${lang} ${n} ${s}: ${c} items, want ${want}`);
+  for (const file of [`${lang}-texts.txt`, `${lang}-belebele.txt`]) {
+    let t;
+    for (const [s, where] of lines(file)) {
+      if (!s || s.startsWith('//')) continue;
+      if (s.startsWith('# ')) {
+        const [id, l, kind] = s.slice(2).split(' ');
+        t = { id: once(id, where), level: known(l, where), text: '', qs: [] };
+        if (kind !== 'reading' && kind !== 'listening') problems.push(`${where}: reading or listening?`); else out[kind].push(t);
+      } else if (s.startsWith('= ')) { const [name, licence, url] = s.slice(2).split(' | '); t.src = { name, licence, url }; }
+      else if (s.startsWith('? ')) t.qs.push(split(s.slice(2), where));
+      else t.text = (t.text + ' ' + s).trim();
+    }
+  }
+  for (const t of [...out.reading, ...out.listening]) if (!t.text || t.qs.length < 2 || t.qs.length > 4) problems.push(`${t.id}: needs a text and 2 to 4 questions`);
+  for (const l of E.LEVELS) for (const k of Object.keys(WANT)) {
+    const c = out[k].filter(x => x.level === l).length;
+    if (c < WANT[k]) problems.push(`${lang} ${l} ${k}: ${c}, want ${WANT[k]}`);
+  }
+  // The right answer must not stand out by its length (luck would be 25%).
+  for (const k of ['reading', 'listening']) for (const band of ['A', 'B', 'C']) {
+    const qs = out[k].filter(t => t.level[0] === band).flatMap(t => t.qs);
+    const share = qs.reduce((s, q) => { const n = q.o.map(x => x.length), m = Math.max(...n); return s + (n[0] === m ? 1 / n.filter(x => x === m).length : 0); }, 0) / qs.length;
+    if (share > 0.4) problems.push(`${lang} ${k} ${band}: the longest choice is right ${(share * 100).toFixed(0)}% of the time, want 40% at most`);
   }
   return { bank: out, problems };
 }
 
-// Light scrambling so the answers are not readable in "view source".
-// This slows down a curious student; it is not real secrecy.
+// Light scrambling so the answers are not readable in "view source". It slows down a curious
+// student; it is not real secrecy. The plain questions are in bank/, as CC BY-SA asks.
 function pack(obj) {
   const data = Buffer.from(JSON.stringify(obj), 'utf8');
   for (let i = 0; i < data.length; i++) data[i] ^= KEY.charCodeAt(i % KEY.length) ^ (i * 7 & 255);
@@ -84,14 +76,14 @@ function pack(obj) {
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   let bad = 0;
   for (const lang of ['en', 'fr', 'es', 'de']) {
-    const { bank, problems } = parse(lang);
-    problems.forEach(p => console.error('  ✗ ' + p));
+    const { bank, problems } = parse(lang), pub = structuredClone(bank);
+    for (const t of bank.listening) if (!fs.existsSync(path.join(ROOT, 'public', 'audio', t.id + '.mp3'))) problems.push(`${t.id}: no recording`);
+    problems.forEach(p => console.error('  x ' + p));
     bad += problems.length;
-    const pub = structuredClone(bank);
     // The page gets the audio file name, never the transcript.
     pub.listening.forEach(t => { delete t.text; t.audio = `audio/${t.id}.mp3`; });
     fs.writeFileSync(path.join(ROOT, 'public', 'js', `bank-${lang}.js`), `(window.BSBANK=window.BSBANK||{}).${lang}="${pack(pub)}";\n`);
-    console.log(`${lang}: ${bank.use.length} grammar/vocabulary, ${bank.reading.length} texts, ${bank.listening.length} recordings`);
+    console.log(`${lang}: ${bank.use.length} grammar/vocabulary, ${bank.reading.length} texts, ${bank.listening.length} recordings, ${bank.use.length + [...bank.reading, ...bank.listening].reduce((s, t) => s + t.qs.length, 0)} questions`);
   }
   if (bad) { console.error(`${bad} problem(s)`); process.exit(1); }
   console.log('Bank OK');

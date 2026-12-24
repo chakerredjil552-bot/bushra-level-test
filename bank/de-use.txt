@@ -1,0 +1,214 @@
+# Grammar (g) and vocabulary (v). The first choice is the right one. Written by Claude (AI) for this site.
+
+== A1
+g Am Samstag ___ ich lange schlafen. | kann | kannst | können | könnt
+g Das ist ___ Tisch. | ein | eine | einen | einer
+g Das ist meine Schwester. ___ heißt Lena. | Sie | Er | Es | Ihr
+g Der Kurs beginnt ___ neun Uhr. | um | am | im | an
+g Die Kinder ___ im Garten. | spielen | spielt | spielst | spiele
+g Er ___ aus Algerien. | kommt | komme | kommst | kommen
+g Ich ___ Student. | bin | bist | ist | sind
+g Ich gehe heute ___ ins Kino. | nicht | kein | keine | nichts
+g Ich habe ___ Hund. | einen | ein | eine | einem
+g Ich habe heute ___ Zeit. | keine | nicht | kein | keinen
+g Ihr ___ aus Italien, oder? | seid | sind | bist | ist
+g Sie ___ gut Deutsch. Sie ist sehr fleißig. | spricht | sprechst | spreche | sprecht
+g Wie ___ du? | heißt | heiße | heißen | heiß
+g Wir ___ zwei Kinder. | haben | habt | hat | sind
+g ___ du Kaffee? | Trinkst | Trinkt | Trinke | Trinken
+g ___ kommst du? Aus Spanien? | Woher | Wo | Wohin | Wer
+v Brot kaufe ich in der ___. | Bäckerei | Apotheke | Bibliothek | Schule
+v Der Bruder meines Vaters ist mein ___. | Onkel | Cousin | Opa | Neffe
+v Der Tag nach Montag ist ___. | Dienstag | Donnerstag | Sonntag | Mittwoch
+v Es ist kalt. Zieh deinen ___ an! | Mantel | Teller | Schlüssel | Stuhl
+v Ich habe Hunger. Ich möchte etwas ___. | essen | trinken | lesen | schlafen
+v Ich schlafe im ___. | Bett | Tisch | Kühlschrank | Fenster
+v Ich trinke gern ___. | Tee | Brot | Käse | Reis
+v Nach neunzehn kommt ___. | zwanzig | zwölf | achtzehn | dreißig
+v Eine Woche hat sieben ___. | Tage | Monate | Jahre | Stunden
+v Das Gegenteil von „groß“ ist ___. | klein | alt | neu | schön
+v Im Sommer ist es oft ___. | warm | kalt | spät | müde
+v Ich sehe mit den ___. | Augen | Ohren | Händen | Füßen
+v Am Morgen sagt man: „Guten ___!“ | Morgen | Abend | Nacht | Appetit
+v Meine Mutter hilft kranken Menschen. Sie ist ___. | Ärztin | Lehrerin | Köchin | Verkäuferin
+v Ich trinke ein ___ Wasser. | Glas | Teller | Brot | Messer
+
+== A2
+g Als Kind ___ ich nicht schwimmen. | konnte | kann | könnte | gekonnt
+g Das Bild hängt an ___ Wand. | der | die | den | das
+g Das ist das ___ Restaurant der Stadt. | beste | besser | gut | am besten
+g Der Film war langweilig, ___ sind wir früh gegangen. | deshalb | weil | denn | obwohl
+g Du ___ mehr Wasser trinken, das ist gesund. | solltest | sollte | darfst nicht | musstet
+g Er wohnt ___ seinen Eltern. | bei | zu | nach | in
+g Gestern ___ ich ins Kino gegangen. | bin | habe | war | werde
+g Ich fahre mit ___ Bus zur Schule. | dem | den | der | das
+g Ich freue mich ___ die Ferien nächste Woche. | auf | für | mit | an
+g Ich glaube, ___ er heute kommt. | dass | das | ob | wenn
+g Ich habe gestern meine Oma ___. | besucht | gebesucht | besuchen | besuche
+g Ich kann nicht kommen, weil ich krank ___. | bin | ist | bist | sein
+g Kannst du ___ helfen? Ich verstehe das nicht. | mir | mich | ich | mein
+g Mein Bruder ist ___ als ich. | größer | groß | am größten | mehr groß
+g Wem gehört das Buch? Es gehört ___. | ihm | ihn | er | sein
+g Wir fahren im Sommer ___ Spanien. | nach | in | zu | auf
+g Wir haben gestern einen Film ___. | gesehen | sehen | gesieht | geseht
+v Das Gegenteil von „teuer“ ist ___. | billig | klein | leer | alt
+v Er hat mit dem Rauchen ___. | aufgehört | aufgemacht | angehört | abgeholt
+v Er ist mit seiner Arbeit sehr ___. | zufrieden | stolz | froh | nervös
+v Es regnet. Nimm einen ___ mit! | Regenschirm | Kühlschrank | Teppich | Spiegel
+v Ich habe Zahnschmerzen. Ich muss zum ___. | Zahnarzt | Bäcker | Friseur | Lehrer
+v Ich habe den Bus ___ und bin zu spät gekommen. | verpasst | verloren | vergessen | verkauft
+v Ich muss noch das Geschirr ___. | spülen | baden | duschen | kochen
+v Kannst du mir deinen Stift ___? Du bekommst ihn gleich zurück. | leihen | kaufen | nehmen | schenken
+v Mein Vater kocht sehr gern: Er arbeitet als ___. | Koch | Arzt | Maler | Pilot
+v An der Grenze muss ich meinen ___ zeigen. | Pass | Platz | Preis | Park
+v Der Zug ___ um acht Uhr ab. | fährt | kommt | steht | holt
+v Kann ich diese Hose ___? Ich möchte sehen, ob sie passt. | anprobieren | anrufen | anfangen | aufräumen
+v Wir wohnen im dritten ___, leider ohne Aufzug. | Stock | Dach | Fenster | Tür
+v Können Sie das bitte ___? Ich habe es nicht verstanden. | wiederholen | wiederfinden | wiederkommen | wiedersehen
+v Wir sind mit dem Essen fertig und möchten bitte ___. | zahlen | zählen | ziehen | zeigen
+v Ich habe Fieber und bleibe heute im ___. | Bett | Büro | Bad | Garten
+
+== B1
+g An deiner Stelle ___ ich zum Arzt gehen. | würde | werde | wurde | wäre
+g Das Haus ___ 1950 gebaut. | wurde | worden | hat | würde
+g Das ist der Mann, ___ mir geholfen hat. | der | den | dem | wer
+g Das ist die Firma, für ___ ich arbeite. | die | der | das | was
+g Das ist die Stadt, in ___ ich geboren bin. | der | die | dem | den
+g Der Patient muss sofort operiert ___. | werden | worden | geworden | wird
+g Die Rechnung muss bis Freitag bezahlt ___. | werden | geworden | worden | wird
+g Er hat vergessen, die Tür ___. | abzuschließen | zu abschließen | abschließen | abgeschlossen
+g Er lernt viel, ___ die Prüfung zu bestehen. | um | für | damit | dass
+g Ich erinnere mich gern ___ meine Schulzeit. | an | auf | über | für
+g Ich interessiere mich ___ Geschichte. | für | an | auf | über
+g Ich lasse mein Auto ___. | reparieren | zu reparieren | repariert | reparierte
+g Je länger ich warte, ___ nervöser werde ich. | desto | als | so | wie
+g Nachdem wir gegessen ___, gingen wir nach Hause. | hatten | haben | waren | sind
+g Statt ___, sah er den ganzen Abend fern. | zu lernen | lernen | gelernt | lernte
+g Von der Hitze ___, legten sie eine Pause ein. | erschöpft | erschöpfend | erschöpfen | zu erschöpfen
+g Weder er ___ seine Frau sprechen Englisch. | noch | oder | und | auch
+g Wegen ___ Wetters blieben wir zu Hause. | des schlechten | dem schlecht | das schlechte | die schlechten
+g Weißt du, ___ der Zug schon abgefahren ist? | ob | dass er | wenn | was
+g Wenn ich mehr Geld ___, würde ich reisen. | hätte | habe | hatte | haben würden
+g ___ es regnete, gingen wir spazieren. | Obwohl | Trotzdem | Trotz | Deshalb
+g ___ ich in Berlin wohnte, fuhr ich nie Auto. | Als | Wenn | Wann | Ob
+v Bei der Diskussion ging es vor ___ um Geld. | allem | alles | allen | alle
+v Der Chef hat meinen Vorschlag leider ___. | abgelehnt | angelehnt | aufgelehnt | abgelenkt
+v Die Sitzung wurde auf Freitag ___. | verschoben | verloren | versprochen | verstanden
+v Er hat sich an das neue Klima ___. | gewöhnt | gewohnt | bewohnt | verwöhnt
+v Ich habe keine ___, wo mein Schlüssel ist. | Ahnung | Meinung | Nachricht | Lust
+v Ich muss mich noch um eine Stelle ___. | bewerben | bekommen | beschweren | bestellen
+v Kannst du bitte auf meine Tasche ___? Ich bin gleich zurück. | aufpassen | anpassen | verpassen | einpacken
+v Kannst du mir bitte einen ___ tun? | Gefallen | Hilfe | Spaß | Dank
+v Sie hat sich in ihren Nachbarn ___. | verliebt | geliebt | verlobt | beliebt
+v Ich habe mich über die Stelle informiert und eine ___ geschickt. | Bewerbung | Bewegung | Bedeutung | Bedienung
+v Wir müssen Energie ___ und das Licht ausmachen. | sparen | sperren | spülen | sprechen
+v Mein Computer ist kaputt. Kannst du ihn ___? | reparieren | reservieren | regieren | reagieren
+v Er hat eine gute ___ gemacht und arbeitet jetzt als Elektriker. | Ausbildung | Ausstellung | Ausnahme | Aussicht
+v Ich bin ganz deiner ___: Das ist zu teuer. | Meinung | Ahnung | Stimmung | Rechnung
+v Es tut mir leid, ich habe mich ___: Der Termin ist erst morgen. | geirrt | gefreut | geärgert | gewundert
+v Auf dem Land ist die ___ besser als in der Stadt. | Luft | Lust | Last | List
+
+== B2
+g Angenommen, das ___ wahr, was dann? | wäre | gewesen | sein | seien
+g Das Buch, ___ Autor Schweizer ist, verkauft sich gut. | dessen | deren | dem | den
+g Das Problem lässt sich leicht ___. | lösen | zu lösen | gelöst | lösbar
+g Der Minister erklärte, er ___ davon nichts gewusst. | habe | hast | sei | werde
+g Die Aufgabe ist leicht ___ lösen. | zu | um | für | bei
+g Die Unterlagen sind bis Montag ___. | einzureichen | zu einreichen | einreichen | eingereicht werden
+g Er behauptet, die Mail nie ___ zu haben. | bekommen | bekam | bekommt | zu bekommen
+g Er ging, ohne dass ihn jemand ___. | bemerkte | zu bemerken | bemerken | bemerkend
+g Er soll gestern in Berlin ___ sein. Das habe ich gehört. | gewesen | war | geworden | wesen
+g Er tut so, als ob er nichts ___. | wüsste | wüsstest | wissen | gewusst
+g Er verhält sich, als ___ er der Chef. | wäre | ist | war | würde
+g Es bleibt dabei, es sei denn, er ___ seine Meinung noch. | ändert | geändert | ändern | zu ändern
+g Hätte er doch nur auf mich ___! | gehört | hören | hörte | zu hören
+g Kaum ___ er das Haus verlassen, fing es an zu schneien. | hatte | habe | hätte | wäre
+g Nach dem ___ des Briefes war sie still. | Lesen | lesen | gelesen | Leser
+g So sehr er sich auch ___, es half nichts. | bemühte | bemühen | bemühend | zu bemühen
+g Wenn ich das gewusst hätte, ___ ich nicht gekommen. | wäre | hätte | würde | war
+v Das Projekt ist an der Finanzierung ___. | gescheitert | gescheut | verfehlt | versagt
+v Das kommt für mich nicht in ___. | Frage | Antwort | Betrag | Rede
+v Das neue Gesetz tritt im Januar in ___. | Kraft | Macht | Stärke | Gewalt
+v Die Firma legt großen ___ auf Pünktlichkeit. | Wert | Preis | Sinn | Zweck
+v Du solltest seine Warnung ernst ___. | nehmen | machen | halten | denken
+v Er hat mir einen Strich durch die ___ gemacht. | Rechnung | Zeichnung | Schrift | Meinung
+v Ich habe die Prüfung im ersten ___ bestanden. | Anlauf | Ablauf | Verlauf | Auslauf
+v Man sollte die Risiken nicht ___. | unterschätzen | unterbrechen | unterlassen | untersagen
+v Sie hat großen ___ auf ihre Kollegen gemacht. | Eindruck | Ausdruck | Einfluss | Abdruck
+v Sie hat ihre Kritik klug in Lob ___. | verpackt | verpasst | verplant | verpatzt
+v Wir müssen eine Entscheidung ___. | treffen | machen | geben | tun
+v Die Zahl der Besucher ist im letzten Jahr deutlich ___. | gestiegen | gesteigert | gestohlen | gestellt
+v Sein Verhalten hat mich sehr ___. | überrascht | überredet | übernachtet | übersetzt
+v Wir sollten dieses Thema noch einmal zur ___ bringen. | Sprache | Rede | Stimme | Aussage
+v Auf diesen Vorschlag kann ich leider nicht ___. | eingehen | eintreten | einfallen | einsteigen
+v Er hat sein Versprechen nicht ___. | gehalten | behalten | erhalten | enthalten
+
+== C1
+g Der Vertrag gilt ___ Widerruf. | bis auf | bis zu | ab von | auf zu
+g Die ___ Maßnahmen zeigen erste Wirkung. | getroffenen | treffenden | getroffen | zu treffen
+g Er mag noch so reich ___, glücklich ist er nicht. | sein | ist | wäre | gewesen
+g Es ist nicht so, ___ hätte man uns nicht gewarnt. | als | dass | wie | ob
+g Sei es aus Angst, ___ es aus Bequemlichkeit: Er schwieg. | sei | ob | war | oder
+g Wie dem auch ___, wir müssen handeln. | sei | ist | wäre | war
+g ___ aller Bemühungen blieb der Erfolg aus. | Ungeachtet | Obgleich | Zwar | Dennoch
+v Das Gerücht entbehrt jeglicher ___. | Grundlage | Unterlage | Auflage | Anlage
+v Das Projekt steht und ___ mit seiner Finanzierung. | fällt | geht | liegt | sinkt
+v Das Unternehmen hat sich mit dem Kauf gründlich ___. | übernommen | übergeben | überholt | überlegt
+v Der Kommentar war von beißendem ___. | Spott | Sport | Spalt | Spuk
+v Der Politiker geriet wegen der Affäre arg in ___. | Bedrängnis | Verhängnis | Gefängnis | Befremden
+v Der Sänger wurde mit Applaus ___. | überschüttet | übergossen | überholt | überhört
+v Der Zeuge verwickelte sich in ___. | Widersprüche | Widerstände | Wiederholungen | Widmungen
+v Die Kosten ___ sich auf 500 Euro. | belaufen | verlaufen | betragen | berechnen
+v Die Regierung steht unter Druck und muss Farbe ___. | bekennen | zeigen | malen | geben
+v Die Verhandlungen drohen im Sande zu ___. | verlaufen | versinken | vergehen | verschwinden
+v Die Vorwürfe entbehren nicht einer gewissen ___. | Ironie | Iris | Inflation | Imitation
+v Die beiden Studien kommen zu völlig ___ Ergebnissen. | gegensätzlichen | gegenseitigen | gegenwärtigen | gegenständigen
+v Diese Frage ___ sich einer einfachen Antwort. | entzieht | bezieht | erzieht | vollzieht
+v Er hat die Rechnung ohne den ___ gemacht. | Wirt | Kellner | Gast | Koch
+v Er hat sein Vermögen in kürzester Zeit ___. | verprasst | verpasst | verpatzt | verpackt
+v Er nimmt kein Blatt vor den ___. | Mund | Kopf | Bauch | Finger
+v Seine Argumente sind nicht von der Hand zu ___. | weisen | geben | schlagen | nehmen
+v Seine Freundlichkeit war nur ___; in Wahrheit verachtete er uns. | geheuchelt | gehäuft | gemeuchelt | geschmeichelt
+v Seine Rede war so ___, dass niemand wusste, wofür er eigentlich stand. | nebulös | prägnant | unmissverständlich | bündig
+g Je nachdem, ___ er Zeit hat, kommt er mit. | ob | dass | als | damit
+g Das ist ein nicht zu ___ Problem. | unterschätzendes | unterschätztes | unterschätzen | unterschätzende
+g Er kann nicht schwimmen, ___ denn tauchen. | geschweige | trotzdem | außer | weder
+g ___ der schlechten Wetterlage wurde der Flug gestrichen. | Aufgrund | Trotz | Während | Statt
+g Er wäre gern gekommen, ___ er nicht krank gewesen. | wäre | hätte | würde | sei
+g Kaum einer wusste, ___ es eigentlich ging. | worum | wofür | wovon | woran
+g Das Buch, von ___ Autorin ich dir erzählt habe, ist vergriffen. | dessen | deren | der | welcher
+g Sie tat, als ___ sie nichts gehört. | hätte | hat | hatte | würde
+g ___ ich auch suchte, ich fand den Schlüssel nicht. | Wo | Ob | Dass | Denn
+
+== C2
+g Dem Antrag wurde nicht ___. | stattgegeben | stattgefunden | stattzugeben | stattgehabt
+v Das schlägt dem Fass den ___ aus! | Boden | Deckel | Rand | Hahn
+v Der Autor lässt kein gutes ___ an seinen Kritikern. | Haar | Wort | Blatt | Stück
+v Ihr Vortrag war so ___, dass selbst Fachleute kaum folgen konnten. | abstrus | profan | bündig | schlicht
+v Man sollte das Kind nicht mit dem ___ ausschütten. | Bade | Wasser | Eimer | Regen
+v Mit seiner Kritik hielt er nicht hinter dem ___. | Berg | Tal | Haus | Baum
+v Sie ist mit allen ___ gewaschen. | Wassern | Seifen | Regen | Tüchern
+g Er ist zu erfahren, ___ er auf so etwas hereinfiele. | als dass | sodass | damit | ohne dass
+g ___ es, was es wolle: Wir geben nicht auf. | Koste | Kostet | Kostete | Gekostet
+g Der ___ erwartende Gewinn fiel geringer aus. | zu | um | für | bei
+g ___ ausreichender Beweise wurde das Verfahren eingestellt. | Mangels | Dank | Kraft | Zwecks
+g Er konnte nicht ___, darüber zu lachen. | umhin | anders | herum | umsonst
+g Das Ergebnis ist ___ überraschender, als niemand damit gerechnet hatte. | umso | je | so | sehr
+g Mein Großvater ___ zu sagen: Geduld bringt Rosen. | pflegte | gewöhnte | übte | wiederholte
+g Vorschläge, ___ sie auch kommen mögen, sind willkommen. | woher | wovon | wohin | womit
+g Das hätte nicht passieren ___. | dürfen | gedurft | dürfte | zu dürfen
+g Die Regelung gilt ___ der Zustimmung des Rates. | vorbehaltlich | hinsichtlich | anlässlich | einschließlich
+g ___ dem so ist, sollten wir schnell handeln. | Wenn | Dass | Als | Damit
+g Er hat recht, ___ ich das ungern zugebe. | wenngleich | trotzdem | dennoch | ungeachtet
+g So ___ es mir tut, ich muss absagen. | leid | traurig | schade | schlimm
+g Dessen ___ hielt er an seinem Plan fest. | ungeachtet | obwohl | trotz | wegen
+v Der Minister hat sich mit dieser Äußerung keinen ___ getan. | Gefallen | Zufall | Beifall | Vorfall
+v Die Nachricht hat hohe ___ geschlagen. | Wellen | Berge | Töne | Flammen
+v Er versuchte, das Problem unter den ___ zu kehren. | Teppich | Tisch | Schrank | Boden
+v Seine Kritik war in höfliche Worte ___. | gekleidet | gekocht | gefroren | gewaschen
+v Ihre Rede war ein flammendes ___ für mehr Toleranz. | Plädoyer | Protokoll | Porträt | Präludium
+v Der Vorschlag ist nicht ___: Er lässt sich mit unseren Mitteln gar nicht umsetzen. | praktikabel | praktiziert | prägnant | präzise
+v Sie ließ sich nicht aus der ___ bringen und antwortete ruhig. | Fassung | Verfassung | Auffassung | Abfassung
+v Die Reform wurde auf die lange ___ geschoben. | Bank | Straße | Leitung | Reise
+v Mit ihrem Einwand hat sie ins ___ getroffen. | Schwarze | Blaue | Weiße | Grüne
+v Dieser Fehler könnte uns teuer zu ___ kommen. | stehen | liegen | sitzen | gehen

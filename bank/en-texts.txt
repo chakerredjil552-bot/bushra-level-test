@@ -1,0 +1,387 @@
+// Texts and recordings written by Claude (AI) for this site, except where a line "=" names another author.
+
+# enr0 A1 reading
+Hello! My name is Lina. I am ten years old. I live in Khenchela with my mother, my father and my two brothers. I have a small white cat. Her name is Luna.
+? How many brothers does Lina have? | Two | One | Three | Ten
+? Who is Luna? | A cat | A sister | A friend | A mother
+? How old is Lina? | Ten | Two | Twelve | Six
+? What does the text say about the cat? | It is small. | It is black. | It is old. | It is big.
+
+# enr1 A1 reading
+Sam works in a hotel. He starts at 8 o'clock and finishes at 4 o'clock. He goes to work by bus because he doesn't have a car. On Fridays he doesn't work. He plays tennis with his friend Omar and then they eat pizza.
+? How does Sam go to work? | By bus | By car | On foot | By taxi
+? What does Sam do on Fridays? | He plays a sport. | He works in a hotel. | He cooks pizza at work. | He buys a car.
+? When does Sam finish work? | At 4 o'clock | At 8 o'clock | At noon | At 5 o'clock
+? Why does Sam take the bus? | He has no car. | He likes buses. | His car is old. | The hotel is near.
+
+# enr12 A1 reading
+This is my school. It is big and new. My class is on the first floor. There are twenty students in my class. Our teacher is Mrs Hill. She is very nice.
+? How many students are in the class? | Twenty | Twelve | Two | Ten
+? Who is Mrs Hill? | The teacher | A student | The mother | A doctor
+? What is the school like? | Big and new | Small and old | Big and old | Small and new
+? Where is the class? | On the first floor | In the garden | On the second floor | Near the door
+
+# enr13 A1 reading
+Flat for rent. Two bedrooms, a kitchen and a small balcony. It is near the bus station and the market. No pets, please. Call Mr Brown after 6 p.m.
+? What is near the flat? | A market | A school | A beach | A hospital
+? When can you call Mr Brown? | In the evening | In the morning | At noon | At any time
+? How many bedrooms are there? | Two | One | Three | Four
+? What can't you have in this flat? | A dog | A bed | A friend | A table
+
+# enr24 A1 reading
+My name is Adam. I am eight years old. I have one sister, Mona. She is five. In the morning we go to school by car with our father. School starts at half past eight. After school I play football in the park with my friends.
+? How old is Adam? | Eight | Five | Nine | Six
+? Who is Mona? | Adam's sister | Adam's mother | Adam's friend | Adam's teacher
+? How do they go to school? | By car | By bus | On foot | By bike
+? Where does Adam play football? | In the park | At school | At home | In the street
+
+# enr25 A1 reading
+Green Park Zoo. Open every day from 9 a.m. to 5 p.m. Adults: 6 pounds. Children: 3 pounds. The café is next to the lions. Please do not give food to the animals.
+? What time does the zoo close? | At 5 p.m. | At 9 a.m. | At 6 p.m. | At 3 p.m.
+? How much is a ticket for a child? | 3 pounds | 6 pounds | 5 pounds | 9 pounds
+? Where is the café? | Next to the lions | Next to the park | Near the door | Near the shop
+? What can't you do at the zoo? | Feed the animals | Eat in the café | Come on Sundays | Buy a ticket
+
+# enr2 A2 reading
+Hi Nadia! Thanks for your message. Sorry I didn't answer yesterday, but I was at my cousin's wedding. It was great! We stayed until midnight and the food was delicious. I'm very tired today, so I can't come to the gym. Shall we go on Wednesday instead? Love, Sara
+? Why didn't Sara answer yesterday? | She was at a family party. | She was ill in bed. | She was at the gym. | She lost her phone.
+? What does Sara want to do? | Go to the gym another day | Go to the gym today | Have a party on Wednesday | Stop going to the gym
+? How was the food at the wedding? | Very good | Too cold | Very expensive | Not very good
+? Why can't Sara come to the gym today? | She is tired. | She is ill. | She is working. | She is travelling.
+
+# enr3 A2 reading
+City Library: new rules. From 1 March, you can borrow up to six books at a time, not four. You can keep them for three weeks. If you bring them back late, you will not pay any money, but you won't be able to borrow more books for seven days. Children under 12 need a card signed by a parent.
+? What happens if you return a book late? | You can't borrow books for a week. | You pay some money. | You lose your card for ever. | A parent must sign a form.
+? What is different from 1 March? | People can take more books home. | People can keep books for less time. | Children can't use the library. | The library is closed for three weeks.
+? How long can you keep the books? | Three weeks | Seven days | Six weeks | One month
+? What do children under 12 need? | A parent's signature | A photo | Some money | An older friend
+
+# enr14 A2 reading
+Last summer my family and I went camping in the mountains. On the first night it rained a lot and our tent was full of water, so we slept in the car. The next day the sun came out and we walked to a beautiful lake. We want to go back next year, but with a better tent!
+? Why did they sleep in the car? | The tent was wet. | They had no tent. | They were lost. | It was too hot.
+? What do they plan to do? | Go there again | Buy a new car | Stay in a hotel | Swim in a different lake
+? Where did they go on the second day? | To a lake | To the sea | To a hotel | To a town
+? How was the weather on the second day? | Sunny | Rainy | Snowy | Windy
+
+# enr15 A2 reading
+Do you want to learn to cook? Our Saturday classes are for complete beginners. You don't need to bring anything: we give you the food and an apron. At the end of each class we all eat together. Classes are small, only eight people, so please book at least one week before. If you cancel later than that, we can't give your money back.
+? What should students bring? | Nothing | An apron | Some food | A friend
+? What happens if you cancel two days before? | You lose your money. | You get your money back. | You can change the day. | You pay double.
+? Who are the classes for? | People who can't cook yet | Professional cooks | Children | People who sell food
+? What happens at the end of the class? | Everyone has a meal together. | Students wash the aprons. | The teacher gives a test. | Students pay for the food.
+
+# enr26 A2 reading
+Dear Grandma, thank you for the lovely jumper. It's blue, my favourite colour! I wore it yesterday because it was snowing here. On my birthday, Mum made a chocolate cake and five friends came to our house. We played games all afternoon. Next month we are going to visit you by train. I can't wait to see your new garden! Love, Peter
+? Why does Peter write to his grandmother? | To thank her for a present | To invite her to a party | To ask for a new jumper | To tell her he is ill
+? What was the weather like yesterday? | Snowy | Sunny | Rainy | Windy
+? What did Peter do on his birthday? | He played games with friends. | He went out with his mother. | He visited his grandmother. | He made a cake with friends.
+? When will Peter see his grandmother? | Next month | Next week | On his birthday | Next summer
+
+# enr27 A2 reading
+Lost cat! Milo is a big orange cat with a white nose. He ran away from our garden in Hill Street on Sunday evening. He is friendly, but he is afraid of cars, so please don't run after him. If you see him, call us at any time, day or night. We will give twenty pounds to the person who finds him. Thank you! The Baker family
+? What does Milo look like? | Orange, with a white nose | White, with an orange nose | Small and all orange | Black and white
+? When did he run away? | On Sunday evening | On Sunday morning | Last night | In the afternoon
+? What is Milo afraid of? | Cars | People | Dogs | The dark
+? What should you do if you see him? | Phone the family | Run after him | Give him some food | Take him to Hill Street
+
+# enr4 B1 reading
+When I left my office job to open a small café, my friends thought I was crazy. The first six months were awful: I worked fourteen hours a day and earned almost nothing. I nearly gave up. Then a local journalist wrote about my grandmother's cake recipe, and suddenly there was a queue outside the door. I still work hard, and I'm certainly not rich, but I wouldn't go back to an office for any money.
+? What changed the situation for the café? | An article in the press | Some help from friends | A new office nearby | A bigger kitchen
+? What were the first six months like? | Hard and badly paid | Busy but well paid | Slow but relaxing | Easier than expected
+? How does the writer feel now? | Happy with the choice | Sorry to have left the office | Proud of becoming rich | Ready to give up
+
+# enr5 B1 reading
+More and more towns are closing their centres to cars on Sundays. Shop owners often protest at first, afraid that customers will stay away. However, studies in several cities show that people who arrive on foot or by bike tend to visit more often and, over a month, spend slightly more than drivers do. The real difficulty is elsewhere: unless buses run frequently, residents of the suburbs simply cannot get in.
+? What do the studies say about people who come on foot or by bike? | They come more often and spend a bit more. | They come less often but spend a lot more. | They stay for a long time but buy nothing. | They spend much less than drivers do.
+? Why do shop owners protest at first? | They think they will lose customers. | They want to stay closed on Sundays. | They need their cars for deliveries. | They dislike having bikes outside.
+? What is the real problem with car-free Sundays? | People in the suburbs may not be able to come. | There are too many bikes in the town centre. | The shops become much too crowded. | Visitors complain about the prices.
+
+# enr16 B1 reading
+I have been a volunteer at an animal shelter for six months. Most people imagine that I spend my time playing with puppies. In reality, I mainly clean cages and wash bowls. The hardest part is not the work but saying goodbye when an animal finds a family. My friends ask why I continue. The answer is simple: when a frightened dog finally comes to you by itself, you forget the smell.
+? What does the writer mostly do at the shelter? | Clean cages and bowls | Play with the puppies | Find homes for animals | Take dogs for walks
+? What is the hardest part for the writer? | Saying goodbye to the animals | Getting used to the smell | Working long hours | Being afraid of some dogs
+? Why does the writer continue? | Some animals learn to trust people. | Friends say it is important. | The work is well paid. | The shelter is near home.
+
+# enr17 B1 reading
+Our town library nearly closed three years ago. Fewer and fewer people were borrowing books, and the council wanted to save money. Instead of protesting, the librarians changed the place. They now lend tools, sewing machines and even camping equipment, and there is a repair workshop every Thursday. Visitors have doubled. Oddly enough, so has the number of books borrowed.
+? How did the librarians react when the library was in danger? | They offered new services. | They organised a protest. | They asked for more money. | They moved to a new building.
+? What can people do there on Thursdays? | Get things repaired | Learn how to use the tools | Meet the town council | Sell their old books
+? What surprised the writer? | People borrow more books than before. | People prefer tools to books. | The council wants to close it again. | Only young people visit it now.
+
+# enr6 B2 reading
+For years we were told to walk 10,000 steps a day. Few people realise that the figure did not come from a laboratory but from a marketing campaign: in the 1960s a Japanese company named its new pedometer, roughly translated, "the 10,000-step meter". Recent research suggests that the health benefits rise quickly up to about 7,000 steps and then level off. That is no reason to sit down once you reach that number; it simply means that those who fall short of 10,000 need not feel they have failed.
+? Where does the figure of 10,000 steps come from? | An advertising campaign | A laboratory experiment | A government study | An athletes' training plan
+? What happens after about 7,000 steps? | Extra steps bring little more benefit. | Walking starts to become harmful. | The benefits begin to rise faster. | Most people have to stop and rest.
+? What is the writer's message to people who walk less than 10,000 steps? | They have no reason to feel bad. | They should set themselves a new target. | They need a more accurate pedometer. | They would do better to take up running.
+
+# enr7 B2 reading
+The open-plan office was sold to us as a recipe for collaboration. Knock down the walls, the argument went, and ideas will flow. Yet when researchers fitted volunteers with sensors before and after such a move, they found that face-to-face conversation fell by around seventy per cent, while messages soared. Deprived of privacy, people built their own: headphones, fixed stares, a studied air of being busy. The savings on rent, of course, were real enough.
+? What did the researchers find? | People spoke to each other less. | People sent far fewer messages. | People had many more new ideas. | People refused to wear the sensors.
+? How did employees react to losing their walls? | They found other ways to be alone. | They asked for their offices back. | They began to work from home. | They became friendlier with colleagues.
+? What does the last sentence suggest? | The real gain was financial. | The rent went up in the end. | The study cost too much money. | The managers admitted their mistake.
+
+# enr18 B2 reading
+Learning to do nothing is harder than it sounds. In one experiment, participants were left alone in a room for up to fifteen minutes with no phone, no book and a button that gave them a mild electric shock. All had said beforehand that they would pay to avoid the shock. Nevertheless, a quarter of the women and two thirds of the men pressed the button, some of them repeatedly. An unpleasant distraction, it seems, is better than none.
+? What is surprising about the people in the experiment? | They chose something they had wanted to avoid. | They all left the room before the time was up. | They found fifteen minutes alone too short. | They asked to have their phones back.
+? What had they said beforehand? | They would pay not to get a shock. | They were used to being alone. | They were afraid of small rooms. | They would not press the button twice.
+? What does the experiment suggest? | Many people find it hard to be alone with their thoughts. | Most people do not feel a mild electric shock at all. | People are calmer when they have no phone with them. | Boredom makes people more creative than usual.
+
+# enr19 B2 reading
+Zoos have spent decades reinventing themselves as arks. Gone are the bars and the tea parties; in their place are breeding programmes and earnest panels about habitat loss. Yet of the thousands of species kept in captivity, only a small share is threatened in the wild, and fewer still have ever been returned to it. This need not mean that zoos are useless. A child who has stood nose to nose with a gorilla may grow up to care. But let us call that education, and not rescue.
+? What does the writer question? | The idea that zoos save species | The idea that zoos teach children | The safety of modern cages | The cost of feeding the animals
+? What does the text say about threatened species in zoos? | They are only a small part of the animals there. | They are now the majority of the animals there. | They are never allowed to have young. | They are regularly returned to the wild.
+? What is the writer's view of zoos? | They are useful, but not as a rescue service. | They were better before they changed. | They should all be closed as soon as possible. | They do a good job of saving animals.
+
+# enr8 C1 reading
+It is tempting to regard the dictionary as a judge, handing down verdicts on what may and may not be said. Lexicographers themselves tend to wince at the notion. Their trade is closer to that of the naturalist, who records the species he finds without scolding them for existing. When a dictionary admits a word that purists loathe, it is not bestowing a medal; it is merely conceding that the creature has been sighted too often to ignore.
+? How do lexicographers see their work? | They describe how words are used. | They protect the language from errors. | They decide which words are correct. | They invent words that are missing.
+? Why does the writer mention a naturalist? | To compare two ways of recording what exists | To show that language changes like the climate | To criticise people who dislike dictionaries | To explain where new words come from
+? What does it mean when a dictionary accepts a hated word? | The word is used too widely to ignore. | The word has been officially approved. | The word will soon be forgotten again. | The word has changed its meaning.
+
+# enr9 C1 reading
+Nostalgia was once a diagnosis. Swiss physicians of the seventeenth century coined the term for mercenaries who sickened, and occasionally died, far from their mountains; remedies ranged from leeches to a prompt return home. Only later did the word drift from place to time, from a home one might regain to a past one cannot. It is perhaps this very impossibility that makes the modern strain so marketable. No product can disappoint us by failing to restore what we never seriously expected to get back.
+? How did the meaning of "nostalgia" change? | From missing a place to missing a past | From a happy feeling to an illness | From a selling idea to a medical one | From missing people to missing objects
+? Who were the first people described as nostalgic? | Soldiers far from home | Doctors working abroad | Old people living alone | Travellers in the mountains
+? Why does nostalgia sell so well, in the writer's view? | Nobody really expects to get the past back. | Old products were better made than new ones. | People have more money than in the past. | It cures an illness that doctors ignore.
+
+# enr20 C1 reading
+We speak of "falling" asleep, as though sleep were a hole left carelessly open in the floor of the evening. The insomniac knows better. For him sleep is not a fall but an appointment, and one at which the other party reserves the right not to appear. The more punctual he is, the more elaborate his preparations, the more surely he will be stood up. It comes, when it comes, to those who had stopped watching the door.
+? What does the text say about trying hard to sleep? | It makes sleep less likely. | It works if one is patient. | It is what doctors recommend. | It tires the body in the end.
+? Who is "the other party" in the text? | Sleep itself | A close friend | The family doctor | The person in bed
+? Who does sleep come to, according to the writer? | People who are no longer waiting for it | People who go to bed at the same time | People who have worked hard all day | People who prepare for it carefully
+
+# enr21 C1 reading
+The museum label is a minor literary form with major pretensions. In sixty words it must identify, date, contextualise and, increasingly, apologise. Visitors, studies tell us, give the painting eight seconds and the label ten, which suggests that we no longer trust our eyes without a written warrant. One curator of my acquaintance, asked to shorten her texts still further, proposed removing the paintings instead. She was, I believe, only half joking.
+? What does the comparison of eight and ten seconds suggest? | We trust explanations more than our own eyes. | Labels are now shorter than they used to be. | Visitors do not have enough time in museums. | Paintings have become too simple to look at.
+? What was the curator's point? | Too much importance is given to the text. | The museum should spend less on paintings. | Visitors make far too much noise. | The labels ought to be longer.
+? How does the writer describe the museum label? | As a small text that tries to do too much | As a great form of modern literature | As something that nobody ever reads | As a simple list of names and dates
+
+# enr10 C2 reading
+Of all the virtues, consistency is surely the most overrated. We applaud the statesman who has not altered an opinion in forty years, as though the facts had shown him the courtesy of standing equally still. The turncoat, by contrast, is pilloried, though he may have done nothing worse than notice something. I do not plead for the weathervane, which turns for no better reason than that it is pushed; I ask only that we stop mistaking rust for backbone.
+? What does "mistaking rust for backbone" criticise? | Seeing an inability to change as strength | Changing one's mind whenever others insist | Trusting politicians who have grown old | Confusing real courage with cruelty
+? How does the writer present the person who changes opinion? | They may simply have noticed something. | They are braver than most statesmen. | They usually do it for their own gain. | They are pushed around by other people.
+? What does the writer say about the "weathervane"? | It is not what is being defended here. | It is a model for every politician. | It is no different from the statesman. | It is unfairly blamed by the public.
+
+# enr11 C2 reading
+The biographer's great temptation is to make the life rhyme: to find in the nursery the seed of the masterpiece, and in the masterpiece the ghost of the nursery. Lives, inconveniently, are lived in prose. The honest practitioner must therefore resist the very symmetries that readers relish, leaving in the dull stretches, the false starts, the decade in which nothing of note occurred save rent and toothache. That such candour rarely troubles the bestseller lists should surprise no one; that reviewers so seldom remark upon it is rather less forgivable.
+? What does "make the life rhyme" mean here? | Give events a pattern they never had | Tell the story in the form of a poem | Praise the person more than is fair | Compare two people who never met
+? What should an honest biographer do? | Keep the years when little happened | Begin with the writer's childhood home | Leave out anything that is not certain | Write for people who dislike long books
+? Who is criticised at the end? | Reviewers, who rarely notice such honesty | Readers, who refuse to buy serious books | Biographers, who include too many details | Publishers, who care only about their profits
+
+# enr22 C2 reading
+It is the fate of the aphorist to be quoted by precisely those people against whom his aphorisms were aimed. The banker frames the moralist's sneer at money; the general keeps on his desk a paperweight deploring war. Nor is this hypocrisy, which would at least imply some discomfort. It is rather that a well-turned phrase, like a well-cut coat, flatters whoever puts it on, and nobody, admiring the fit, thinks to ask for whom it was originally made.
+? What irony does the writer describe? | People proudly quote words aimed at them. | People forget the best phrases first. | Generals often write against war. | Moralists are secretly fond of money.
+? Why does the writer reject the word "hypocrisy"? | These people feel no discomfort at all. | These people are trying to improve. | These people lie on purpose. | These people hate being quoted.
+? What is the point of the "well-cut coat"? | A good phrase makes anyone look good. | Good clothes matter more than words. | Fine phrases soon go out of fashion. | Quotations should be used with care.
+
+# enr23 C2 reading
+There is a species of humility that consists in confessing to faults one is rather proud of. "I'm hopelessly disorganised," sighs the artist, inviting us to infer genius; "I'm afraid I work too hard," murmurs the applicant, inviting us to infer the opposite of fear. The genuine article is less quotable. It is apt to surface unbidden, at three in the morning, and it does not, as a rule, survive being told to others, for in the telling it begins, however faintly, to preen.
+? What happens to real humility when it is expressed? | It begins to turn into vanity. | It becomes stronger. | It is mistaken for fear. | It convinces everyone at once.
+? What does the artist really want people to think? | That they are a genius | That they are untidy | That they need some rest | That they are modest
+? When does real humility tend to appear? | Unexpectedly, when one is alone | During a difficult job interview | When other people are listening | After one has been praised
+
+# enr28 C2 reading
+= G. K. Chesterton, "On Running after One's Hat", All Things Considered (1908) | public domain | https://en.wikisource.org/wiki/All_Things_Considered/On_Running_after_One%27s_Hat
+For instance, we often hear grown-up people complaining of having to hang about a railway station and wait for a train. Did you ever hear a small boy complain of having to hang about a railway station and wait for a train? No; for to him to be inside a railway station is to be inside a cavern of wonder and a palace of poetical pleasures. Because to him the red light and the green light on the signal are like a new sun and a new moon.
+? What is the writer's main point? | An annoyance depends on how we look at it. | Railway stations used to be more beautiful. | Children should not be made to wait. | Adults have good reasons to complain.
+? Why does he mention the small boy? | He enjoys what adults find tiresome. | He is too young to understand delays. | He is more easily bored than adults. | He dreams of driving a train one day.
+? What do the red and green lights show? | How imagination changes ordinary things | How dangerous a station can be at night | How little the boy knows about signals | How badly the station is lit
+
+# enr29 C2 reading
+= G. K. Chesterton, "On Running after One's Hat", All Things Considered (1908) | public domain | https://en.wikisource.org/wiki/All_Things_Considered/On_Running_after_One%27s_Hat
+There is a current impression that it is unpleasant to have to run after one's hat. Why should it be unpleasant to the well-ordered and pious mind? Not merely because it is running, and running exhausts one. The same people run much faster in games and sports. The same people run much more eagerly after an uninteresting little leather ball than they will after a nice silk hat. There is an idea that it is humiliating to run after one's hat; and when people say it is humiliating they mean that it is comic.
+? Why does he mention games and sports? | To show that running is not the real problem | To show that people take too little exercise | To show that balls are more useful than hats | To show that sport makes people proud
+? According to the writer, what really bothers people? | Looking funny in front of others | Getting tired in the street | Losing something expensive | Being late for an appointment
+? What tone does he use? | Playful | Bitter | Anxious | Solemn
+
+# enl0 A1 listening
+Hello. My name is Tom. I am from Canada. I am a doctor. I have one son. His name is Ben, and he is six.
+? What is Tom's job? | Doctor | Teacher | Driver | Cook
+? How old is Ben? | Six | Five | Seven | Sixteen
+? Where is Tom from? | Canada | England | America | Australia
+? What is his son's name? | Ben | Tom | Sam | Dan
+
+# enl1 A1 listening
+Good morning. I'd like a cheese sandwich and a small orange juice, please. No coffee, thank you. How much is it? Four pounds fifty? Here you are.
+? What does the person want to drink? | Orange juice | Coffee | Water | Tea
+? How much does it cost? | £4.50 | £4.15 | £5.40 | £14.50
+? What does the person want to eat? | A cheese sandwich | A chicken sandwich | A salad | A piece of cake
+? When is this conversation? | In the morning | In the evening | At night | We don't know
+
+# enl12 A1 listening
+Hi, I'm Kate. I'm a student. I'm twenty years old. I live in London with two friends. I like books and football.
+? Who does Kate live with? | Two friends | Her parents | Her brother | Nobody
+? How old is Kate? | Twenty | Twelve | Twenty-two | Thirty
+? Where does Kate live? | In London | In Paris | In New York | In Dublin
+? What does Kate like? | Football | Tennis | Cooking | Cats
+
+# enl13 A1 listening
+OK, so the bus to the airport is number nine. It leaves at a quarter past ten. The ticket is three pounds. You can buy it on the bus.
+? Which bus goes to the airport? | Number nine | Number five | Number ten | Number three
+? Where can you buy the ticket? | On the bus | At the airport | In a shop | At the station
+? When does the bus leave? | At 10:15 | At 10:30 | At 9:45 | At 9:10
+? How much is the ticket? | £3 | £9 | £10 | £4
+
+# enl24 A1 listening
+Hello, Mum? It's Lily. I'm at the station. My train is at ten past four. I'm hungry, so I want to buy an apple and some water. Can you meet me at six o'clock? Thanks! Bye!
+? Who is Lily talking to? | Her mother | Her father | Her teacher | Her friend
+? Where is Lily? | At the station | At home | At school | In a shop
+? What does she want to buy? | An apple | A sandwich | A ticket | Some milk
+? What time will they meet? | At six o'clock | At four o'clock | At ten o'clock | At seven o'clock
+
+# enl25 A1 listening
+Good evening. My name is Mr Hall, room twelve. My room is very nice, but it's cold, and there isn't a towel in the bathroom. And what time is breakfast, please? Seven o'clock? Thank you very much.
+? Where is Mr Hall? | In a hotel | In a hospital | At school | At home
+? What is his room number? | Twelve | Twenty | Two | Seven
+? What is the problem with the room? | It is cold. | It is small. | It is old. | It is dark.
+? What does he need? | A towel | A key | A pillow | A bag
+
+# enl2 A2 listening
+Hi Mark, it's Julie. I'm at the station, but my train is forty minutes late because of the snow. Don't wait for me at the café. I'll take a taxi and meet you at the cinema at eight. See you there!
+? Why is Julie late? | Because of the weather | Because she missed the train | Because the taxi didn't come | Because she is at the café
+? Where will Julie and Mark meet? | At the cinema | At the station | At the café | In a taxi
+? How will Julie travel to the cinema? | By taxi | By bus | On foot | By train
+? What should Mark not do? | Wait at the café | Go to the cinema | Phone Julie | Take a taxi
+
+# enl3 A2 listening
+Welcome to the City Museum. Today the second floor is closed because we are painting the rooms. The guided tour starts at half past ten here at the main entrance. It's free, but you have to take a ticket from the desk. Please don't use flash when you take photos.
+? What must visitors do to join the tour? | Get a ticket | Pay at the desk | Go to the second floor | Book the day before
+? What does the speaker say about photos? | They are allowed without flash. | They are not allowed. | They cost extra. | They are allowed on the second floor only.
+? Why is the second floor closed? | The rooms are being painted. | There is a private party. | It is too late. | There are no guides.
+? Where does the tour start? | At the main entrance | On the second floor | At the desk upstairs | In the garden
+
+# enl14 A2 listening
+Hello, this is Doctor Green's office. I'm calling about your appointment on Monday. I'm sorry, but the doctor is away that day. Can you come on Tuesday at half past nine instead? Please call us back before five o'clock today. Thank you.
+? Why is the appointment changing? | The doctor isn't there on Monday. | The patient is ill. | The office is closed for ever. | The patient was late.
+? What should the patient do today? | Phone the office | Go to the doctor | Send an email | Wait until Tuesday
+? When is the new appointment? | Tuesday at 9:30 | Monday at 9:30 | Tuesday at 5:00 | Monday at 5:00
+? Who is speaking? | Someone from the doctor's office | The doctor's patient | A friend | A teacher
+
+# enl15 A2 listening
+I love my new job at the bookshop. The money isn't great, but the people are friendly and I can borrow any book for free. The only problem is Saturday. It's our busiest day, so I can never go to my brother's football matches any more.
+? What does the speaker like about the job? | Reading books without paying | The high salary | Having free weekends | Working alone
+? What is the disadvantage? | Working on Saturdays | Unfriendly customers | Old books | A long journey
+? What does the speaker say about the pay? | It isn't very good. | It is excellent. | It is only paid on Saturdays. | It has gone up.
+? What did the speaker use to do on Saturdays? | Watch football matches | Read at home | Work in a library | Play with friends
+
+# enl26 A2 listening
+Good morning, everyone. Before we start the tour, a few words. We'll walk for about two hours, so I hope you have comfortable shoes. We'll stop at the old market, where you can buy something to drink. At the end, we'll visit the castle. You can take photos outside, but not inside. If you get lost, my phone number is on your ticket.
+? How long will they walk? | About two hours | About one hour | About three hours | The whole day
+? What can people do at the market? | Buy a drink | Take a bus | Buy new shoes | Meet the guide
+? Where can't they take photos? | Inside the castle | At the market | Outside the castle | In the street
+? Where is the guide's phone number? | On the ticket | At the market | On the castle door | In a book
+
+# enl27 A2 listening
+I used to go to work by car, but it took me almost an hour every morning because of the traffic. Last spring I bought a second-hand bike. Now I get there in twenty-five minutes, and I feel much better. When it rains a lot, I take the bus. My wife says I'm in a better mood in the evening too!
+? Why did he stop using the car? | There was too much traffic. | The car was too old. | Petrol was too expensive. | His wife needed the car.
+? How long does it take by bike? | 25 minutes | An hour | 45 minutes | 15 minutes
+? What does he do when it rains a lot? | He takes the bus. | He takes the car. | He stays at home. | He walks to work.
+? What has his wife noticed? | He is happier. | He is thinner. | He is more tired. | He comes home later.
+
+# enl4 B1 listening
+I started running because my doctor told me to, and honestly I hated it. After two minutes I couldn't breathe. What helped was finding a group near my house. When people are waiting for you, you can't just stay in bed. Now, a year later, I've finished my first ten-kilometre race. I was nearly the last one, but I've never been so proud.
+? What helped the speaker to continue running? | Running with other people | Following the doctor's advice | Buying better shoes | Winning a race
+? Why did the speaker start running? | A doctor recommended it. | Some friends invited them. | They wanted to win a race. | They had just moved house.
+? How does the speaker feel about the race? | Very proud, although it was slow | Disappointed, because it was too long | Surprised, because it was so easy | Angry, because others were faster
+
+# enl5 B1 listening
+This is a message for passengers on flight two one six to Madrid. The flight has been delayed by about two hours due to a technical problem, not the weather as we announced earlier. You can collect a free meal voucher at gate fourteen if you show your boarding card. If you have a connecting flight, please don't queue here; go directly to the transfer desk on the ground floor.
+? What was wrong in the earlier announcement? | The reason for the delay | The number of the flight | The number of the gate | The length of the delay
+? How can passengers get a free meal? | By showing their boarding card | By going to the ground floor | By asking at the transfer desk | By waiting for two hours
+? Who should go to the ground floor? | People with another flight to catch | People who want a meal voucher | People who have lost their card | People who want to cancel
+
+# enl16 B1 listening
+When I was a child, my grandfather had a rule: no phones or television at dinner. We thought it was terribly unfair. Everybody had to say one good thing and one bad thing about their day. Now I have children of my own, and guess what? We do exactly the same. They complain, just like I did, but last week my son asked for ten more minutes at the table.
+? What did the speaker think of the rule as a child? | It was unfair. | It was fun. | It was useful. | It was normal.
+? What did everyone have to talk about at dinner? | Their day | Television | The food | School results
+? What does the end of the story show? | The son is starting to enjoy it. | The son wants to watch television. | The speaker has given up the rule. | The grandfather was wrong.
+
+# enl17 B1 listening
+If you're thinking of studying abroad, here's my advice: don't choose a city just because it's famous. I went to a small town that nobody had heard of. There were very few foreigners, so I had to speak the language from the first day. My friends who went to the capital had more fun, probably, but they spent the year talking to each other in English.
+? Why did the speaker's language improve? | There was no choice but to use it. | The teachers were better there. | The speaker had studied it before. | Some friends helped with it.
+? What kind of place did the speaker choose? | A small town few people know | A famous capital city | A village near home | A tourist town by the sea
+? What does the speaker say about friends in the capital? | They mostly spoke English together. | They felt lonely most of the time. | They worked harder than the others. | They came home before the end.
+
+# enl6 B2 listening
+People assume that because I make documentaries about animals, I must be incredibly patient. The truth is that I'm terribly restless. What I've learned isn't patience, it's planning. If you know that the foxes come out at dusk, there's no point in sitting in the mud from noon. My worst habit, actually, is that I get so caught up in the filming that I forget to simply look at what's in front of me.
+? What does the speaker say about patience? | It is not really their strong point. | It is the secret of the job. | It can be learned from animals. | It matters more than planning.
+? Why does the speaker mention the foxes? | To show why planning is useful | To show how dangerous the job is | To show that foxes are very patient | To show that filming can go wrong
+? What does the speaker regret? | Not always enjoying the moment | Arriving too late to film | Spending so long in the mud | Planning every detail too much
+
+# enl7 B2 listening
+Now, the council's proposal to charge visitors for entering the old town has been presented as a green measure. I'm not convinced. If the aim were really to cut pollution, you would tax the cruise ships, which bring in most of it, rather than the family that comes in by train for the afternoon. I'm not against a fee as such. I'd just like someone to be honest about what it's for, which, as far as I can see, is filling a hole in the budget.
+? What does the speaker think the fee is really for? | Bringing in money | Cutting pollution | Limiting cruise ships | Protecting old buildings
+? Who causes most of the pollution, according to the speaker? | Cruise ships | Families on day trips | People who come by train | Local residents
+? What is the speaker's position on a fee? | Acceptable, if its purpose is stated honestly | Unacceptable, whatever the reason may be | Necessary, but only for people who come by car | Useful, but it should be much higher
+
+# enl18 B2 listening
+Everyone tells you that running your own business means freedom. Well, I've swapped one boss for about two hundred, because that's how many clients I have, and they all think they're the only one. Would I go back? No. But what I value isn't the freedom, which is largely a myth. It's that when something goes wrong, at least it's my own mistake, and I can fix it without a meeting.
+? What does the speaker say about freedom? | It is mostly an illusion. | It is the best part of the job. | It comes with experience. | It is worth less than money.
+? What does the speaker really value? | Being responsible for their own mistakes | Having many different bosses | Working shorter days than before | Meeting new clients every week
+? What do all the clients think? | That they are the only one | That the service is slow | That meetings are useful | That the prices are too high
+
+# enl19 B2 listening
+The report's headline figure, that crime has fallen by twelve per cent, is perfectly accurate and quite misleading. It has fallen, because two categories of offence were moved to a separate list last spring. Compare like with like, and you find practically no change at all. I don't accuse anyone of lying. I'd simply point out that nobody rushed to explain it until a journalist asked.
+? Why did the crime figure go down? | Some offences were counted elsewhere. | More police officers were employed. | Fewer people reported crimes. | A journalist made a mistake.
+? What does "compare like with like" mean here? | Use the same categories for both years | Choose two cities of the same size | Ask the same people the same questions | Look only at the most serious crimes
+? What does the speaker suggest? | The authorities were in no hurry to explain. | The report contains numbers that are false. | Crime is in fact rising very quickly. | Journalists have exaggerated the problem.
+
+# enl8 C1 listening
+When we interviewed the volunteers a year later, something odd emerged. Those who had been paid for taking part remembered the experiment as dull, whereas those who had received next to nothing described it as rather fascinating. It's a classic pattern. If you can't point to the money, you have to come up with some other reason for having given up your afternoon, and the most flattering one is that you were enjoying yourself.
+? Which volunteers remembered the experiment as interesting? | Those who received almost nothing | Those who were paid well | Those who were interviewed twice | Those who left before the end
+? How does the speaker explain this? | They needed a good reason for the time they gave. | They had been given a more interesting task to do. | They hoped to be invited to the next experiment. | They were naturally more curious than the others.
+? How does the speaker describe this result? | It is a well-known pattern. | It is a mistake in the data. | It is impossible to explain. | It is new to science.
+
+# enl9 C1 listening
+I've been asked whether translation is a form of betrayal, and I usually say that I should be so lucky. Betrayal implies intimacy, a secret you were trusted with. Most days it's closer to moving house: you wrap everything carefully, you label the boxes, and still, when you unpack at the other end, the lamp that looked splendid in the old living room is suddenly absurd in the new one. So you put it somewhere else. The clumsy translator is the one who insists on keeping it by the window.
+? What does the speaker compare translating to? | Moving to another home | Keeping a friend's secret | Repairing an old lamp | Losing something precious
+? What does the lamp stand for? | Something that no longer fits in the new language | A mistake that the author made in the original text | A word that nobody has ever translated before | The style that every translator tries to hide
+? What marks a bad translator? | Refusing to adapt | Changing far too much of the text | Working much too fast | Asking for help
+
+# enl20 C1 listening
+People often congratulate me on having a gift for languages, and I've learned to say thank you, though it irritates me slightly. A gift is something you're handed. I spent four winters in a freezing room with a dictionary and a radio I could barely understand. What people call talent is very often just stubbornness seen from a distance, when the boring parts have dropped out of sight.
+? Why is the speaker irritated by the compliment? | It ignores the work behind it. | It is not meant sincerely. | It comes many years too late. | It is about the wrong language.
+? How did the speaker learn languages? | Through long, uncomfortable effort | By living for years with a foreign family | Very quickly, as a small child | With an excellent teacher
+? How does the speaker define talent? | Hard work that other people did not see | A rare gift that only some people are born with | The ability to avoid what is boring | The luck of having enough free time
+
+# enl21 C1 listening
+I'm wary of the phrase "the right side of history". It presumes that history has made up its mind, and, rather conveniently, that it agrees with the speaker. Every generation has been serenely confident of its own verdicts, and a good many of those verdicts now make us wince. I don't say we should have no convictions. I say we should hold them the way one holds a borrowed vase: firmly, but aware that somebody may ask for it back.
+? What does the speaker dislike about the phrase? | It claims to know what the future will think. | It is used only by professional historians. | It makes people feel guilty about the past. | It is far too modest for a politician.
+? What does the speaker say about past generations? | They were sure of views we now regret. | They were in many ways wiser than we are today. | They had no strong beliefs at all. | They avoided judging other people.
+? What does the borrowed vase recommend? | Firm beliefs, held with humility | Giving up one's opinions quickly | Respect for very old objects | Following whatever most other people think
+
+# enl10 C2 listening
+There's a certain kind of apology that has flourished of late, the one that begins, "I'm sorry if anyone was offended." It's a marvellous piece of engineering, really. That little "if" casts doubt on whether any harm was done, while "anyone" suggests that the injured party is some hypersensitive soul whose existence remains to be proven. By the end of the sentence, the speaker has not so much owned up as graciously forgiven the rest of us for making a fuss.
+? What does this kind of apology really do? | It blames the people who complained. | It admits exactly what was done wrong. | It names the person who was hurt. | It ends the argument in a fair way.
+? What effect does the word "if" have? | It suggests there may have been no harm. | It makes the whole apology sound more sincere. | It shows that the speaker feels guilty. | It asks the listener for an explanation.
+? What is the speaker's tone? | Ironic | Admiring | Regretful | Neutral
+
+# enl11 C2 listening
+My predecessor in this chair was fond of saying that economics had predicted nine of the last five recessions. It got a laugh, and it let us all off the hook. But I've come to think the joke is subtly pernicious. It implies that our failing is one of excess zeal, that we cry wolf. The record shows quite the reverse: on the eve of nearly every downturn, the consensus was serene. We don't cry wolf. We compliment the wolf on its coat.
+? Why does the speaker object to the joke? | It describes the wrong kind of mistake. | It is unkind to the professor who was there before. | It is no longer found funny. | It is too difficult for the public.
+? What was the usual mood just before a downturn? | Calm confidence | Open panic | Heated debate | Deep sadness
+? What does "we compliment the wolf on its coat" suggest? | Economists fail to see the danger. | Economists give too many warnings. | Economists work for powerful people. | Economists enjoy taking risks.
+
+# enl22 C2 listening
+The trouble with being told to "be authentic" is that the instruction defeats itself. The moment I set about it, I have an audience, even if it's only me, and I'm back in costume. I've noticed that the people who strike us as most themselves are generally thinking about something else entirely: bees, or bridges, or whether the soup has caught. Selfhood seems to be rather like peripheral vision. Look straight at it and there's nothing there.
+? Why does the advice "be authentic" fail? | Trying makes us watch ourselves. | Most people are not honest enough. | Other people do not like it. | It takes too many years.
+? What do bees, bridges and soup have in common here? | They take up a person's whole attention. | They are things that everybody likes. | They are examples of advice that does not work. | They are difficult to describe well.
+? What does the comparison with peripheral vision show? | The self disappears when we look straight at it. | Other people see us more clearly than we do. | Our eyes grow weaker as we become older and wiser. | We should look at ourselves more carefully.
+
+# enl23 C2 listening
+I'm grateful to the chair for her generous introduction, much of which was news to me. She describes a career that proceeds, with a certain inexorable logic, from one distinction to the next. I can only say it felt nothing like that from the inside, where it chiefly resembled a man falling downstairs and being complimented, at the bottom, on his timing. I mention it for the benefit of the younger people here, who may be under the impression that the rest of us had a plan.
+? How does the speaker see their own career? | As accidents that looked like a plan | As the result of careful planning | As a complete and public failure | As a story invented by a friend
+? Why does the speaker tell the young listeners this? | To reassure them that nobody has a plan | To warn them against being too ambitious | To correct a mistake about a date | To advise them to prepare better
+? What does "much of which was news to me" suggest? | The introduction was more flattering than the truth. | The speaker had not been listening carefully to the chair. | The chair had confused two different people. | The speaker does not follow the news.
+
+# enl28 C2 listening
+People sometimes ask me what I look for when I read an old letter, and they are disappointed when I say: the margins. The body of a letter is where we behave. We thank, we enquire, we remain faithfully yours. But when the page runs out, and there is still something that will not wait, it goes in sideways, in smaller handwriting, up the edge of the paper. I have read whole correspondences in which the only true sentence was squeezed in beside the date.
+? What does the speaker look at first in an old letter? | What was added at the edge of the page | How politely the letter begins and ends | How carefully the letter was written | What the letter says about its date
+? What does "where we behave" suggest about the main text? | It is polite rather than sincere. | It is written more slowly. | It is easier to read today. | It is about bad behaviour.
+? What does the last sentence mean? | The important thing was often almost left out. | Most old letters contain false dates. | Few old letters are really worth reading to the end. | Long letters are more honest than short ones.
+
+# enl29 C2 listening
+We are forever being told to think outside the box, usually by people who have just handed us one. I'd like to say a word in favour of the box. Give a child a blank page and unlimited time, and you will quite often get a blank page back. Tell the same child that the story must take place in a lift, and involve an umbrella, and you'll be lucky to get the pencil back. Limits don't imprison the imagination; they give it something to push against.
+? What does the speaker defend? | The usefulness of limits | The importance of free time | The right to break rules | The value of blank paper
+? What does "you'll be lucky to get the pencil back" mean? | The child will not want to stop writing. | The child will lose things easily. | The child will simply refuse to do the work. | The child will ask for more paper.
+? What does the first sentence make fun of? | People who ask for new ideas but set the rules | People who never listen to what they are told | People who give presents that nobody wants | People who have no imagination of their own

@@ -1,0 +1,216 @@
+# Grammar (g) and vocabulary (v). The first choice is the right one. Written by Claude (AI) for this site.
+
+== A1
+g A ellos les ___ los perros. | gustan | gusta | gusto | gustamos
+g El libro ___ en la mesa. | está | es | hay | son
+g Ella no ___ carne. | come | comes | comer | como
+g Ellos ___ de Colombia. | son | es | están | somos
+g En mi calle ___ un parque muy grande. | hay | está | es | tiene
+g Estas ___ son de Ana. | llaves | llave | libro | coche
+g Gracias ___ tu ayuda. | por | para | a | con
+g Me ___ el chocolate. | gusta | gusto | gustas | gustan
+g Mi hermana ___ quince años. | tiene | es | está | tengo
+g Mis padres ___ en casa. | están | son | está | hay
+g Nosotros ___ en Argelia. | vivimos | viven | vivo | vivís
+g Tengo ___ hermana. | una | un | unos | el
+g Yo ___ estudiante. | soy | estoy | es | eres
+g ___ libros son nuevos. | Los | El | Las | La
+g ¿Cómo te ___? | llamas | llama | llamo | llaman
+g ¿De ___ eres? | dónde | qué | quién | cuándo
+g ¿Me ___ decir la hora, por favor? | puede | poder | pudiendo | podido
+g ¿Tú ___ español? | hablas | habla | hablo | hablar
+v Compro el pan en la ___. | panadería | farmacia | biblioteca | iglesia
+v Duermo en la ___. | habitación | cocina | calle | mesa
+v El día después del lunes es el ___. | martes | jueves | domingo | miércoles
+v El hermano de mi padre es mi ___. | tío | primo | abuelo | sobrino
+v El número después de diecinueve es ___. | veinte | doce | treinta | dieciocho
+v Hace mucho frío. Ponte el ___. | abrigo | bañador | plato | zumo
+v Lo contrario de «barato» es ___. | caro | bajo | rico | lleno
+v Para comer sopa necesito una ___. | cuchara | silla | cama | puerta
+v Tengo sed. Quiero ___. | agua | pan | queso | un libro
+v Hay siete días en una ___. | semana | hora | noche | mañana
+v Lo contrario de «grande» es ___. | pequeño | viejo | alto | nuevo
+v En verano hace ___. | calor | frío | nieve | lluvia
+v Veo con los ___. | ojos | pies | oídos | dedos
+v Por la mañana digo: «¡Buenos ___!» | días | noches | tardes | hola
+v Mi madre cura a los enfermos en un hospital. Es ___. | médica | profesora | cantante | camarera
+v Bebo un ___ de agua. | vaso | plato | pan | tenedor
+
+== A2
+g Ayer ___ al cine con mis amigos. | fui | voy | iré | ir
+g Ayer no ___ nada en la cena. | comí | como | comeré | comiendo
+g Cuando era niño, ___ al fútbol todos los días. | jugaba | jugué | juego | he jugado
+g Este fin de semana voy ___ visitar a mis abuelos. | a | de | en | por
+g Este regalo es ___ ti. | para | por | de | a
+g Mañana ___ que levantarme a las seis. | tengo | debo | hay | puedo
+g Mi casa es más grande ___ la tuya. | que | de | como | tan
+g Mi hermana es la ___ alta de la familia. | más | muy | mayor | tan
+g No hay ___ en la oficina; todos se han ido. | nadie | alguien | nada | ninguno
+g Nos ___ a las ocho todos los días. | levantamos | levantan | levantar | levantáis
+g Se ___ la mano mientras cocinaba. | quemó | quemaba | quema | quemará
+g ¡Qué frío! Parece que ___ a nevar. | va | es | hace | está
+g ¿___ estado alguna vez en Madrid? | Has | Eres | Tienes | Haces
+g —¿Has visto a Ana? —No, no ___ he visto. | la | le | lo | se
+v El jefe está de mal ___ hoy. | humor | dolor | amor | color
+v Hace sol, así que me pongo las ___ de sol. | gafas | botas | manos | camas
+v He perdido el autobús y he llegado ___. | tarde | temprano | pronto | despacio
+v Me duele la cabeza; voy a tomar una ___. | pastilla | camisa | llave | calle
+v Mi primo trabaja en un hospital: es ___. | enfermero | camarero | cartero | albañil
+v Quiero ___ una mesa para cuatro personas, a las nueve. | reservar | servir | gastar | contar
+v Quiero dejar ___ fumar. | de | a | por | en
+v ¿Me puedes ___ tu bolígrafo? Te lo devuelvo ahora. | prestar | pedir | comprar | perder
+g ¿Cuánto tiempo hace ___ vives aquí? | que | de | desde | cuando
+g Esta camiseta me gusta más que ___ otra. | la | el | lo | un
+v Para viajar a otro país necesitas el ___. | pasaporte | paisaje | pasajero | paraguas
+v El tren ___ de Madrid a las ocho en punto. | sale | viaja | anda | sube
+v Perdón, ¿dónde puedo ___ estos zapatos? Quiero ver si me quedan bien. | probarme | comprarme | quitarme | lavarme
+v Mi hermano está ___: tiene fiebre y tos. | enfermo | contento | listo | aburrido
+v ¿Me trae la ___, por favor? Quiero pagar. | cuenta | carta | comida | mesa
+v Vivo en el tercer ___, y no hay ascensor. | piso | casa | escalera | habitación
+v En otoño se caen las ___ de los árboles. | hojas | raíces | nubes | piedras
+v Tengo que ___ la ropa sucia. | lavar | peinar | fregar | barrer
+
+== B1
+g Aunque estaba cansada, ___ a trabajar. | fue | iría | vaya | ir
+g Busco un piso que ___ dos habitaciones. | tenga | tendrá | tenía | tener
+g Cuando ___ mayor, seré médica. | sea | soy | seré | era
+g Cuando era joven, ___ mucho; ahora ya no. | viajaba | viajé una vez | he viajado | viajo
+g Cuando llegué a la estación, el tren ya ___. | había salido | ha salido | salga | saldrá
+g El puente ___ construido en 1920. | fue | estuvo | era sido | ha
+g Es necesario que nosotros ___ la verdad. | sepamos | sabemos | sabremos | saber
+g Habría que ___ lo dicho antes de que sea tarde. | corregir | corrigiendo | corrijamos | corregido
+g Hace tres años ___ vivo en esta ciudad. | que | desde | de | cuando
+g Llevo dos años ___ español. | estudiando | estudiar | estudiado | estudio
+g Llevo tres horas ___ el autobús. | esperando | esperar | esperado | espero
+g Me alegro de que ___ aquí. | estés | estás | estarás | estar
+g Me dijo que ___ al día siguiente. | volvería | volviendo | volví | volver
+g No conozco a nadie que ___ ruso. | hable | habla | hablará | hablaba
+g No creo que ___ mañana. | llueva | llueve | lloverá | llover
+g No fue Juan quien llamó, ___ Pedro. | sino | pero | sino que | si no
+g Quiero que ___ a mi fiesta. | vengas | vienes | vendrás | venir
+g Si fueras más paciente, ___ mejor. | aprenderías | aprenderás | aprendes | aprendieras a
+g Si tengo tiempo, te ___ esta noche. | llamaré | llamaría | llamara | llamaba
+g —¿Quién te ha dado el libro? —___ ha dado mi tía. | Me lo | Lo me | Te lo | Se me
+v Este problema no tiene nada que ___ contigo. | ver | decir | mirar | saber
+v He suspendido el examen; tengo que ___ en septiembre. | repetirlo | aprobado | faltarlo | olvidarlo
+v Llegó con la excusa de siempre, y ya nadie le hizo ___. | caso | cara | casa | cosa
+v Me doy ___ de que he cometido un error. | cuenta | cara | idea | nota
+v No aguanto más: estoy ___ de este ruido. | harto | lleno | contento | capaz
+v No soporto a Luis: me cae muy ___. | mal | malo | mala | malamente de
+v Siempre me ___ de menos cuando viajo. Son mi familia. | echan | hacen | tienen | tiran
+v El médico me ha ___ que haga más ejercicio. | recomendado | recogido | recorrido | reconocido
+v Este año quiero ___ algo de dinero para viajar. | ahorrar | apagar | apoyar | alquilar
+v Se me ha ___ la batería del móvil. | acabado | caducado | perdonado | cerrado
+v Hablamos del tema durante horas, pero no llegamos a un ___. | acuerdo | recuerdo | concierto | permiso
+v Perdona, no quería ___ daño a nadie. | hacer | dar | poner | tener
+v Mi jefa me ha ofrecido un ___ fijo. | contrato | contacto | contraste | concurso
+v No ___ la pena esperar más: ya no va a venir. | vale | cuesta | da | hace
+v Estoy buscando ___ para alquilar cerca de la universidad. | piso | suelo | techo | muro
+v Al final, todo salió ___ lo previsto. | según | segundo | seguido | seguro
+
+== B2
+g Aunque ___ mañana, iremos de excursión. Nos da igual el tiempo. | llueva | lloviendo | llovería | llover
+g El director, ___ hijo estudia aquí, dio un discurso. | cuyo | que | cual | de quien
+g Es el autor ___ novela ganó el premio. | cuya | que su | de quien | cuyo
+g Es la persona con ___ trabajo. | la que | lo que | cual | cuya
+g Habla como si lo ___ todo. | supiera | sabe | sepa | sabría
+g Lo hizo sin que nadie se lo ___. | pidiera | pedía | pidió | pediría
+g Me molestó que no me ___ la verdad. | dijeras | dices | dirías | decías
+g Me pidió que le ___ el informe cuanto antes. | enviara | envío | enviaré | enviar
+g No es que no ___ ir, es que no puedo. | quiera | quiero | querré | querría
+g Ojalá ___ más tiempo para verte ayer. | hubiera tenido | tenga | tendría | tuve
+g Para cuando llegues, ya ___ la cena. | habré preparado | preparé | haya preparado | preparaba
+g Por mucho que ___, no me convencerás. | insistas | insistes | insistirás | insistir
+g Por más que lo ___, no lo consigue. | intenta | intentar | intentado | intentando
+g Que yo ___, nadie ha dimitido todavía. | sepa | sé | sabía | sabré
+g Se marchó sin que nadie se ___ cuenta. | diera | daba | dio | daría
+g Sea cual ___ el resultado, estaré orgulloso. | sea | es | será | fue
+g Si ___ más dinero, viajaría por todo el mundo. | tuviera | tendría | tengo | tenga
+g Si lo hubiera sabido, no ___ venido. | habría | había | he | haya
+g Te lo presto con tal de que me lo ___ pronto. | devuelvas | devuelves | devolverás | devolver
+g Una vez ___ el contrato, no hay marcha atrás. | firmado | firmar | firmando | firme
+g ___ de lo que digan, seguiré adelante. | Independientemente | Independiente | Por mucho | Aunque
+v A pesar de las críticas, el director siguió ___ con su plan. | adelante | arriba | encima | detrás
+v Actuó con ___: nadie supo nunca de su ayuda. | discreción | indiscreción | jactancia | alarde
+v El acuerdo entrará en ___ el próximo mes. | vigor | fuerza | acción | poder
+v El acusado se ___ inocente. | declaró | aclaró | denunció | disculpó
+v El precio de la gasolina se ha ___ por las nubes. | puesto | dejado | hecho | volado
+v El proyecto salió ___ gracias al esfuerzo de todos. | adelante | delante | enfrente | encima
+v Ha metido la ___ al contarle el secreto. | pata | mano | cabeza | boca
+v Hay que tener en cuenta los pros y los ___. | contras | contrarios | opuestos | encontrados
+v La empresa ha ___ en quiebra. | entrado | puesto | ido | llegado
+v La empresa tuvo que ___ a veinte trabajadores por falta de dinero. | despedir | despedirse | desprender | deshacer
+v Le hicieron la vida ___ hasta que dimitió. | imposible | impasible | imperiosa | implacable
+v Se quedó en ___ y no supo qué decir. | blanco | negro | verde | azul
+v Su explicación no tiene ni ___ ni cabeza. | pies | manos | ojos | dedos
+v Tiene mucha ___ dura: nunca se disculpa. | cara | frente | mano | piel
+v ¿Puedes echarme una ___ con las maletas? | mano | pierna | nariz | cabeza
+
+== C1
+g De haberlo sabido, te lo ___ dicho. | habría | había | haya | hube
+g De no ser porque me ___ a tiempo, habría caído. | avisaron | avisen | avisarían | avisar
+g Dondequiera que ___, siempre encuentra amigos. | vaya | irá | ir | yendo
+g No ___ sino lamentar lo ocurrido. | cabe | vale | sirve | basta
+g No bien ___ a casa, sonó el teléfono. | llegó | llegue | llegará | llegando
+g No fuera a ser que ___ tarde, salió dos horas antes. | llegara | llegaba | llegó | llegaría
+g Quien mucho ___, poco aprieta. | abarca | abraza | aparca | abre
+v Aceptó el cargo a ___, sin ocultar su disgusto. | regañadientes | sabiendas | rajatabla | hurtadillas
+v Ante la insistencia de la prensa, el alcalde se salió por la ___. | tangente | ventana | esquina | diagonal
+v El acuerdo pende de un ___. | hilo | cable | clavo | gancho
+v El conferenciante se fue por los ___ de Úbeda. | cerros | montes | valles | campos
+v El informe ___ en los mismos errores que el anterior. | incurre | recurre | concurre | discurre
+v El ministro intentó restar ___ al escándalo. | importancia | relevante | gravemente | cuenta
+v El testigo cayó en varias contradicciones y su versión acabó por ___. | desmoronarse | desternillarse | desperezarse | desvivirse
+v Es un tema delicado: hay que ir con pies de ___. | plomo | hierro | barro | madera
+v Ese argumento no se ___ en pie. | tiene | da | mete | hace
+v La crítica fue ___: no salvó ni un solo capítulo. | demoledora | halagüeña | tibia | benévola
+v La noticia corrió como la ___ por todo el pueblo. | pólvora | lluvia | sangre | espuma
+v La policía dio con el ___ del ladrón gracias a un vecino. | paradero | parador | paro | parapeto
+v La reunión se alargó más de la ___. | cuenta | suma | razón | medida
+v Le dieron ___ por liebre: el cuadro era una copia. | gato | perro | conejo | zorro
+v No te andes por las ___ y dime qué ha pasado. | ramas | hojas | nubes | flores
+v Sus palabras fueron muy ___; nadie pudo rebatirlas. | contundentes | concurrentes | contingentes | confidentes
+v Tras años de rencillas, decidieron hacer borrón y cuenta ___. | nueva | limpia | cero | clara
+g El profesor insistió en ___ todos entregáramos el trabajo a tiempo. | que | de que | lo que | cual
+g No quiso escucharnos; ___ ahí que ahora tenga tantos problemas. | de | por | a | en
+g Cuanto antes ___, mejor para todos. | empecemos | empezamos | empezaremos | empezar
+g No me iré mientras no me ___ una explicación. | den | dan | darán | daban
+g Se comporta como si nada ___ pasado. | hubiera | ha | haya | habría
+g Aun ___ razón, deberías disculparte. | teniendo | tenido | tener | tienes
+g Por raro que ___, nunca he visto el mar. | parezca | parece | parecerá | parecía
+g A no ser que ___ algo urgente, nos vemos el lunes. | surja | surge | surgirá | surgía
+g Sea como ___, hay que tomar una decisión hoy. | sea | es | será | siendo
+g Quedó en ___ en cuanto llegara. | llamarme | llamándome | me llamaría | que me llama
+
+== C2
+g Así lo ___ el mismísimo rey, no pienso obedecer. | ordene | ordena | ordenaba | ordenará
+g ___ sabido la verdad, otro gallo nos cantara. | Hubiéramos | Habríamos | Habíamos | Hemos
+v El juez actuó con ___, sin favorecer a ninguna de las partes. | ecuanimidad | animosidad | parcialidad | ambigüedad
+v Su actitud ___ en la insolencia. | raya | rasca | rueda | rema
+v Sus declaraciones han levantado ___ entre los vecinos. | ampollas | heridas | granos | costras
+g ¡Ni que ___ millonarios para comer aquí todos los días! | fuéramos | somos | seamos | seremos
+g Con que me ___ diez minutos antes, me basta. | avises | avisas | avisarás | avisar
+g Quienquiera que ___ sido, tendrá que dar explicaciones. | haya | ha | habrá | había
+g La noticia no está confirmada; ___ ser cierta, habría que cambiar el plan. | de | por | con | en
+g Dio por ___ que todos conocíamos la noticia. | sentado | sentada | sentarse | sentando
+g Se marchó sin ___ despedirse de nosotros. | siquiera | tampoco | también | todavía
+g Mira qué cara tienes: cualquiera ___ que has pasado la noche en vela. | diría | dice | diga | decía
+g Habida ___ de las circunstancias, se aplazó el examen. | cuenta | cuento | cuanta | causa
+g Habíamos perdido el tren y, por si ___ poco, empezó a llover. | fuera | es | sería | será
+g No hay mal que por bien no ___. | venga | viene | vendrá | venir
+g Mal que le ___, tendrá que pedir perdón. | pese | pesa | pesará | pesaba
+g Fuera cual ___ la razón, no debió mentir. | fuera | es | sea | sería
+g El error es grave, ___ más cuanto que ya le habíamos avisado. | tanto | tan | mucho | muy
+g Te pongas como te ___, no vamos a cambiar de idea. | pongas | pones | pondrás | poner
+v Tras meses de reuniones, el proyecto quedó en agua de ___. | borrajas | rosas | lluvia | fuente
+v Con esa pregunta puso el ___ en la llaga. | dedo | pie | ojo | puño
+v Ante las críticas, optó por hacer oídos ___. | sordos | mudos | ciegos | tontos
+v Su tono ___ irritó a los asistentes: parecía dar lecciones a todo el mundo. | condescendiente | consecuente | conciliador | convaleciente
+v En su última novela, el escritor ___ con maestría lo cómico y lo trágico. | aúna | acuña | atisba | ataja
+v Se mostró ___ a firmar, aunque al final cedió. | reacio | propenso | dispuesto | favorable
+v Sus advertencias cayeron en saco ___. | roto | vacío | lleno | viejo
+v Intentó ___ hierro al asunto con una broma. | quitar | poner | dar | sacar
+v La sentencia sienta un peligroso ___. | precedente | presidente | precipicio | prefacio
+v Su versión de los hechos hace ___ por todas partes. | agua | aire | ruido | sombra
+v El informe pone de ___ las carencias del sistema. | relieve | releve | relevo | revés
+v La reforma ha ___ un intenso debate entre los expertos. | suscitado | citado | solicitado | recitado

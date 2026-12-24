@@ -1,0 +1,387 @@
+// Texts and recordings written by Claude (AI) for this site, except where a line "=" names another author.
+
+# der0 A1 reading
+Ich heiße Emma und bin zehn Jahre alt. Ich wohne in Hamburg. Ich habe einen Bruder, er heißt Paul. Wir haben eine Katze. Sie ist weiß und sehr klein.
+? Wo wohnt Emma? | In Hamburg | In Berlin | In Wien | In München
+? Wie ist die Katze? | Klein und weiß | Groß und weiß | Klein und schwarz | Zehn Jahre alt
+? Wie alt ist Emma? | Zehn | Zwei | Zwölf | Elf
+? Wer ist Paul? | Emmas Bruder | Emmas Vater | Die Katze | Ein Freund
+
+# der1 A1 reading
+Herr Wagner arbeitet in einem Supermarkt. Er beginnt um sieben Uhr und hat um drei Uhr frei. Er fährt mit dem Fahrrad zur Arbeit. Am Sonntag arbeitet er nicht. Dann kocht er für seine Familie.
+? Wie kommt Herr Wagner zur Arbeit? | Mit dem Fahrrad | Mit dem Auto | Mit dem Bus | Zu Fuß
+? Was macht er am Sonntag? | Er macht das Essen. | Er arbeitet bis drei Uhr. | Er geht in den Supermarkt. | Er kauft ein Fahrrad.
+? Wo arbeitet Herr Wagner? | In einem Supermarkt | In einem Restaurant | In einer Schule | In einer Bank
+? Wann hat er frei? | Ab drei Uhr | Ab sieben Uhr | Ab fünf Uhr | Am Montag
+
+# der12 A1 reading
+Das ist mein Zimmer. Es ist klein, aber schön. Hier sind ein Bett, ein Tisch und ein Stuhl. Der Stuhl ist rot. Am Fenster steht eine Blume.
+? Welche Farbe hat der Stuhl? | Rot | Blau | Grün | Weiß
+? Wo steht die Blume? | Am Fenster | Auf dem Bett | Unter dem Tisch | An der Tür
+? Wie ist das Zimmer? | Klein und schön | Groß und neu | Klein und dunkel | Groß und leer
+? Wie viele Stühle gibt es? | Einen | Zwei | Drei | Keinen
+
+# der13 A1 reading
+Café Sonne. Geöffnet von Dienstag bis Sonntag, 8 bis 18 Uhr. Montag Ruhetag. Heute: Apfelkuchen, 3 Euro. Kinder trinken am Mittwoch gratis Kakao.
+? Wann ist das Café geschlossen? | Am Montag | Am Sonntag | Am Dienstag | Am Mittwoch
+? Was kostet der Apfelkuchen? | 3 Euro | 8 Euro | 18 Euro | Nichts
+? Wann öffnet das Café? | Um 8 Uhr | Um 18 Uhr | Um 10 Uhr | Um 3 Uhr
+? Was ist am Mittwoch für Kinder gratis? | Kakao | Kuchen | Tee | Wasser
+
+# der24 A1 reading
+Hallo! Ich heiße Karim und bin neun Jahre alt. Ich komme aus Algerien und wohne jetzt in Bonn. Ich habe zwei Schwestern. Meine Schule ist sehr groß. Am Nachmittag spiele ich mit meinen Freunden Fußball im Park.
+? Woher kommt Karim? | Aus Algerien | Aus Deutschland | Aus Marokko | Aus Österreich
+? Wo wohnt er jetzt? | In Bonn | In Berlin | In Köln | In Algier
+? Wie viele Schwestern hat er? | Zwei | Eine | Neun | Keine
+? Was macht er am Nachmittag? | Er spielt Fußball. | Er geht zur Schule. | Er lernt Deutsch. | Er kocht mit Freunden.
+
+# der25 A1 reading
+Schwimmbad Nord. Geöffnet von Montag bis Samstag, 9 bis 20 Uhr. Am Sonntag nur bis 16 Uhr. Erwachsene: 5 Euro. Kinder: 2 Euro. Bitte im Wasser nicht essen und nicht trinken.
+? Wann schließt das Schwimmbad am Sonntag? | Um 16 Uhr | Um 20 Uhr | Um 9 Uhr | Um 18 Uhr
+? Was kostet der Eintritt für ein Kind? | 2 Euro | 5 Euro | 9 Euro | 7 Euro
+? Wann öffnet das Schwimmbad am Montag? | Um 9 Uhr | Um 16 Uhr | Um 10 Uhr | Um 8 Uhr
+? Was ist im Wasser verboten? | Essen | Schwimmen | Spielen | Sprechen
+
+# der2 A2 reading
+Liebe Anna, danke für deine Einladung! Leider kann ich am Samstag nicht kommen, weil meine Schwester umzieht und ich ihr helfen muss. Hast du am Dienstag Zeit? Wir können zusammen ins Schwimmbad gehen. Das neue ist sehr schön und kostet nur vier Euro. Viele Grüße, Jonas
+? Warum kommt Jonas am Samstag nicht? | Er hilft seiner Schwester. | Er ist krank. | Er geht schwimmen. | Er hat kein Geld.
+? Was schlägt Jonas vor? | Ein Treffen an einem anderen Tag | Einen Besuch bei seiner Schwester | Ein Fest im Schwimmbad am Samstag | Einen Umzug
+? Wer zieht um? | Die Schwester von Jonas | Anna | Jonas | Annas Bruder
+? Was sagt Jonas über das Schwimmbad? | Es ist nicht teuer. | Es ist sehr alt. | Es ist geschlossen. | Es ist zu voll.
+
+# der3 A2 reading
+Liebe Kundinnen und Kunden, wir bauen um! Vom 5. bis 20. August ist unser Geschäft geschlossen. In dieser Zeit können Sie online bestellen; die Lieferung ist dann kostenlos. Ab dem 21. August sind wir wieder für Sie da, mit einem neuen Café im ersten Stock.
+? Was ist während des Umbaus kostenlos? | Die Lieferung | Der Kaffee | Das Parken | Der erste Einkauf
+? Was ist nach dem Umbau neu? | Es gibt ein Café. | Es gibt kein Onlineangebot mehr. | Das Geschäft ist kleiner. | Das Geschäft hat länger geöffnet.
+? Wie kann man im August einkaufen? | Im Internet | Im ersten Stock | Per Telefon | Gar nicht
+? Ab wann ist das Geschäft wieder offen? | Ab dem 21. August | Ab dem 5. August | Ab dem 20. August | Ab dem 1. August
+
+# der14 A2 reading
+Letztes Wochenende waren wir in den Bergen. Am Samstag hat es geschneit, deshalb sind wir im Hotel geblieben und haben Spiele gespielt. Am Sonntag war das Wetter toll, und wir sind vier Stunden gewandert. Mein Bruder hat seine Mütze verloren. Jetzt ist er erkältet!
+? Was haben sie am Samstag gemacht? | Gespielt | Gewandert | Ski gefahren | Geschlafen
+? Was ist dem Bruder passiert? | Er hat etwas verloren. | Er ist gefallen. | Er hat sich verlaufen. | Er ist im Hotel geblieben.
+? Wie war das Wetter am Sonntag? | Schön | Es schneite. | Es regnete. | Sehr windig
+? Wie lange sind sie gewandert? | Vier Stunden | Zwei Stunden | Den ganzen Tag | Eine Stunde
+
+# der15 A2 reading
+Verkaufe Kinderfahrrad, zwei Jahre alt, fast wie neu. Mein Sohn ist leider schon zu groß dafür. Die Farbe ist grün. Der Preis ist 60 Euro, ein Helm ist dabei. Sie müssen das Rad in Bonn abholen, ich kann es nicht schicken. Bitte nur am Abend anrufen.
+? Warum wird das Fahrrad verkauft? | Es ist zu klein für den Sohn. | Es ist kaputt. | Die Farbe ist hässlich. | Der Sohn mag keine Fahrräder.
+? Was muss der Käufer tun? | Nach Bonn kommen | Einen Helm kaufen | Am Morgen anrufen | Den Versand bezahlen
+? Was bekommt man zum Fahrrad dazu? | Einen Helm | Eine Tasche | Ein Schloss | Eine Lampe
+? Wie alt ist das Fahrrad? | Zwei Jahre | Sechs Jahre | Ganz neu | Zehn Jahre
+
+# der26 A2 reading
+Liebe Oma, viele Grüße aus den Ferien! Wir sind seit drei Tagen am Meer. Gestern hat es den ganzen Tag geregnet, deshalb haben wir ein Schiffsmuseum besucht. Heute scheint die Sonne, und Papa hat mir das Schwimmen gezeigt. Unsere Wohnung ist klein, aber man kann das Meer sehen. Am Samstag fahren wir mit dem Zug zurück. Ich bringe dir etwas Schönes mit! Deine Lea
+? Wie war das Wetter gestern? | Regnerisch | Sonnig | Windig | Sehr heiß
+? Was hat die Familie gestern gemacht? | Sie war in einem Museum. | Sie war am Strand. | Sie ist Schiff gefahren. | Sie hat lange geschlafen.
+? Was sagt Lea über die Wohnung? | Man sieht das Meer. | Sie ist sehr groß. | Sie ist weit vom Meer. | Sie ist zu laut.
+? Wie fährt die Familie nach Hause? | Mit dem Zug | Mit dem Auto | Mit dem Schiff | Mit dem Bus
+
+# der27 A2 reading
+Suche Nachhilfe in Mathematik für meine Tochter (13 Jahre). Am liebsten zweimal pro Woche am Nachmittag bei uns zu Hause. Wir wohnen in der Nähe vom Bahnhof. Ich zahle fünfzehn Euro pro Stunde. Sie sollten Geduld haben und gern mit Kindern arbeiten. Bitte schreiben Sie mir eine E-Mail mit Ihrer Telefonnummer. Familie Haddad
+? Was wird gesucht? | Hilfe beim Lernen | Eine neue Wohnung | Arbeit in einem Büro | Hilfe im Haushalt
+? Wo soll der Unterricht sein? | Bei der Familie | In der Schule | Am Bahnhof | Im Internet
+? Wie oft soll die Person kommen? | Zweimal in der Woche | Jeden Tag | Einmal im Monat | Nur am Wochenende
+? Was soll man in die E-Mail schreiben? | Die Telefonnummer | Das Alter der Tochter | Den Preis | Die Adresse
+
+# der4 B1 reading
+Vor zwei Jahren habe ich meinen Fernseher verschenkt. Eigentlich wollte ich nur einen Monat ohne ihn leben. In der ersten Woche war mir abends furchtbar langweilig. Dann habe ich angefangen, meine Nachbarn einzuladen, und inzwischen spielen wir jeden Mittwoch zusammen Karten. Nur bei großen Fußballspielen fehlt mir der Fernseher noch. Dann gehe ich eben zu meinem Bruder.
+? Was war am Anfang der Plan? | Einen Monat ohne Fernseher zu leben | Einen besseren Fernseher zu kaufen | Den Fernseher den Nachbarn zu verkaufen | Nur noch Fußball zu sehen
+? Was hat sich verändert? | Er trifft jetzt oft seine Nachbarn. | Er langweilt sich jeden Abend. | Er ist zu seinem Bruder gezogen. | Er spielt selbst wieder Fußball.
+? Wann fehlt ihm der Fernseher noch? | Bei wichtigen Fußballspielen | Am Mittwochabend | Wenn er allein zu Hause ist | In der ersten Woche des Monats
+
+# der5 B1 reading
+Viele Firmen testen zurzeit die Vier-Tage-Woche. Die Mitarbeiter arbeiten weniger Stunden, bekommen aber das gleiche Gehalt. Die meisten Betriebe sind zufrieden: Die Leute sind seltener krank und schaffen fast genauso viel. In Krankenhäusern oder Restaurants ist das Modell jedoch schwieriger, denn dort muss immer jemand da sein, und es fehlt schon jetzt an Personal.
+? Welche Erfahrung haben die meisten Firmen gemacht? | Die Mitarbeiter fehlen seltener. | Die Mitarbeiter verdienen weniger. | Die Mitarbeiter schaffen viel weniger. | Die Mitarbeiter machen mehr Pausen.
+? Was bleibt bei diesem Modell gleich? | Das Gehalt | Die Zahl der Stunden | Der Arbeitsplatz | Die Zahl der Kunden
+? Warum ist es in Krankenhäusern schwieriger? | Es gibt dort zu wenig Personal. | Die Patienten sind dagegen. | Die Gehälter sind dort zu hoch. | Dort möchte niemand frei haben.
+
+# der16 B1 reading
+Meine Kollegin Eva bringt jeden Tag ihr Mittagessen von zu Hause mit. Früher habe ich darüber gelächelt und bin ins Restaurant gegangen. Dann habe ich einmal ausgerechnet, was mich das im Monat kostet, und bin erschrocken. Seitdem koche ich abends einfach die doppelte Menge. Ich spare fast zweihundert Euro, und das Beste ist: Eva und ich tauschen manchmal unsere Portionen.
+? Warum hat der Autor seine Gewohnheit geändert? | Es war ihm zu teuer geworden. | Er wollte gesünder essen. | Das Restaurant wurde geschlossen. | Eva hatte ihn darum gebeten.
+? Wann kocht er jetzt? | Am Abend vorher | Früh am Morgen | In der Mittagspause | Nur am Wochenende
+? Was gefällt ihm besonders? | Dass er mit Eva das Essen tauscht | Dass er nun allein essen kann | Dass er weniger isst als früher | Dass er abends nicht kochen muss
+
+# der17 B1 reading
+In unserer Straße gibt es seit einem Jahr einen Bücherschrank. Jeder darf Bücher herausnehmen und andere hineinstellen. Am Anfang hatten manche Angst, dass der Schrank kaputt gemacht wird. Das ist nicht passiert. Das einzige Problem: Es kommen viel mehr Bücher hinein als heraus, und einige Leute bringen sogar alte Telefonbücher.
+? Welche Sorge gab es am Anfang? | Dass jemand den Schrank zerstört | Dass niemand Bücher bringt | Dass die Bücher nass werden | Dass es auf der Straße zu laut wird
+? Was ist das wirkliche Problem? | Es kommen zu viele Bücher dazu. | Es werden zu viele Bücher gestohlen. | Es gibt nur noch alte Telefonbücher. | Es interessiert sich niemand dafür.
+? Was darf man dort tun? | Bücher nehmen und bringen | Bücher billig verkaufen | Bücher nur ansehen | Bücher bestellen
+
+# der6 B2 reading
+Wer im Supermarkt zur Papiertüte greift, tut dies meist mit gutem Gewissen. Die Umweltbilanz fällt allerdings weniger eindeutig aus. Die Herstellung von Papiertüten verbraucht viel Wasser und Energie; erst wenn man sie mehrmals benutzt, schneiden sie besser ab als dünne Plastiktüten. Weil sie aber schnell reißen, landen sie oft schon nach einem Einkauf im Müll. Am vernünftigsten ist es, einfach den alten Rucksack mitzunehmen.
+? Was sagt der Text über Papiertüten? | Sie sind nicht automatisch umweltfreundlich. | Sie sind in jedem Fall die beste Wahl. | Sie halten deutlich länger als Plastiktüten. | Sie verbrauchen bei der Herstellung kaum Wasser.
+? Was passiert mit vielen Papiertüten? | Sie landen schnell im Müll. | Sie werden oft wieder benutzt. | Sie werden zu neuem Papier. | Sie bleiben im Laden liegen.
+? Welche Lösung empfiehlt der Text? | Etwas zu nehmen, das man schon hat | Dünne Plastiktüten zu kaufen | Seltener einkaufen zu gehen | Die Tüten im Laden zurückzugeben
+
+# der7 B2 reading
+Dass Kinder heute weniger draußen spielen, wird gern den Bildschirmen angelastet. Das greift zu kurz. Untersuchungen zeigen, dass sich der Radius, in dem Kinder sich allein bewegen dürfen, schon verkleinerte, lange bevor es Smartphones gab. Schuld waren der Verkehr und die Sorge der Eltern. Womöglich sitzen die Kinder also nicht drinnen, weil der Bildschirm so verlockend ist, sondern der Bildschirm ist verlockend, weil sie drinnen sitzen.
+? Welche Erklärung reicht dem Autor nicht aus? | Die Bildschirme sind schuld. | Der Verkehr hat zugenommen. | Die Eltern machen sich mehr Sorgen. | Die Kinder dürfen weniger allein weggehen.
+? Was wurde schon vor den Smartphones kleiner? | Das Gebiet, in dem Kinder allein unterwegs waren | Die Zahl der Kinder, die in einer Straße wohnten | Die Zeit, die Eltern mit ihren Kindern hatten | Die Plätze, auf denen Kinder spielen konnten
+? Was behauptet der letzte Satz? | Ursache und Wirkung könnten umgekehrt sein. | Kinder mögen Bildschirme eigentlich nicht. | Eltern sollten Smartphones ganz verbieten. | Kinder spielen am liebsten in der Wohnung.
+
+# der18 B2 reading
+Wer behauptet, mehrere Dinge gleichzeitig erledigen zu können, irrt sich meistens. Das Gehirn arbeitet nicht parallel, es springt nur sehr schnell hin und her, und jeder Sprung kostet Zeit. In Versuchen schnitten ausgerechnet jene Personen am schlechtesten ab, die sich selbst für besonders gute Multitasker hielten. Womöglich hatten sie sich schlicht nie lange genug konzentriert, um den Unterschied zu bemerken.
+? Was geschieht laut Text beim Multitasking? | Man wechselt ständig hin und her. | Man arbeitet fast doppelt so schnell. | Man lernt, sich besser zu konzentrieren. | Man erholt sich zwischen den Aufgaben.
+? Wer hatte die schlechtesten Ergebnisse? | Leute, die sich für besonders gut hielten | Leute, die so etwas noch nie versucht hatten | Leute, die an ihren Fähigkeiten zweifelten | Leute, die schon etwas älter waren
+? Welche Erklärung bietet der letzte Satz? | Sie wussten nicht, wie echte Konzentration ist. | Sie hatten die Aufgaben nicht genau gelesen. | Sie waren während der Versuche sehr müde. | Sie hatten zu wenig Zeit zum Üben.
+
+# der19 B2 reading
+Regionale Lebensmittel gelten als klimafreundlich, schließlich entfallen lange Transportwege. Das ist nicht falsch, aber der Transport macht oft nur einen kleinen Teil der Emissionen aus. Eine Tomate aus dem beheizten Gewächshaus nebenan kann im Winter schlechter abschneiden als eine aus dem sonnigen Süden. Entscheidend ist also weniger, woher etwas kommt, als was man isst und wann.
+? Warum kann eine Tomate aus der Nähe schlechter sein? | Das Gewächshaus muss geheizt werden. | Sie hat einen langen Weg hinter sich. | Sie schmeckt im Winter nach nichts. | Sie wird schneller schlecht als andere.
+? Welchen Anteil hat der Transport oft an den Emissionen? | Einen eher kleinen | Den mit Abstand größten | Überhaupt keinen | Ungefähr die Hälfte
+? Welche Folgerung zieht der Text? | Man sollte auf die Jahreszeit achten. | Man sollte nur Regionales kaufen. | Man sollte auf Tomaten verzichten. | Man sollte weniger Auto fahren.
+
+# der8 C1 reading
+Der Ratgeber ist das Fitnessstudio des Gewissens: Man meldet sich an, nimmt sich viel vor und fühlt sich schon beim Kauf ein wenig besser. Auf die sieben einfachen Schritte folgt meist kein achter. Dass man das Buch wenig später durch ein neues ersetzt, spricht nicht gegen das Verfahren, es gehört dazu. Ein Ratgeber, der wirklich hülfe, wäre für die Branche eine Katastrophe.
+? Was haben Ratgeber und Fitnessstudio laut Text gemeinsam? | Man fühlt sich schon am Anfang besser. | Man braucht viel Zeit und viel Geld. | Man lernt dort neue Leute kennen. | Man sieht nach sieben Schritten Erfolge.
+? Warum kauft man bald ein neues Buch? | Das gehört zum Geschäft. | Das alte hat geholfen. | Das neue ist billiger. | Das alte war zu schwierig.
+? Was will der letzte Satz sagen? | Die Branche lebt davon, dass Ratgeber wenig nützen. | Gute Ratgeber verkaufen sich am Ende am besten. | Viele Ratgeber schaden mehr, als man denkt. | Die Branche steckt seit Jahren in einer Krise.
+
+# der9 C1 reading
+Man rühmt den Kompromiss als Tugend der Demokratie und behandelt ihn doch wie einen peinlichen Verwandten. Kaum ist er geschlossen, beteuern alle Beteiligten, das Schlimmste verhindert zu haben. Niemand mag für ihn werben, denn wer einräumt, er habe nachgegeben, gilt als schwach. Dabei ließe sich mit gleichem Recht behaupten, nur wer sich seiner Sache sicher sei, könne es sich leisten, einen Schritt zurückzutreten.
+? Wie verhalten sich Politiker nach einem Kompromiss? | Sie distanzieren sich eher davon. | Sie feiern ihn gemeinsam. | Sie entschuldigen sich bei den Wählern. | Sie halten sich nicht daran.
+? Warum wirbt niemand für den Kompromiss? | Man will nicht schwach wirken. | Man kennt die Einzelheiten nicht. | Man fürchtet hohe Kosten. | Man glaubt nicht an die Demokratie.
+? Welche Ansicht deutet der Autor an? | Nachgeben kann ein Zeichen von Stärke sein. | Kompromisse schaden der Demokratie. | Nur Schwache lassen sich auf Kompromisse ein. | Man sollte Kompromisse geheim halten.
+
+# der20 C1 reading
+Der Smalltalk hat einen schlechten Ruf, vor allem bei Leuten, die ihn nicht beherrschen. Oberflächlich sei er, heißt es, als hätte je ein Mensch ein Haus durch die Wand betreten statt durch die Tür. Wer über das Wetter spricht, sagt nichts über das Wetter. Er teilt mit, dass er harmlos ist und Zeit hat. Darauf lässt sich aufbauen, und wenn nicht, war es immerhin freundlich.
+? Welche Funktion hat Smalltalk nach Ansicht des Autors? | Er öffnet die Tür zu anderen Menschen. | Er liefert nützliche Informationen. | Er verbirgt, dass man wenig weiß. | Er hilft, Gespräche schnell zu beenden.
+? Wer schimpft besonders über Smalltalk? | Leute, die ihn nicht können | Leute, die viel reisen | Leute, die zu viel Zeit haben | Leute, die gern allein sind
+? Was teilt jemand mit, der über das Wetter spricht? | Dass er in friedlicher Absicht kommt | Dass er gleich wieder gehen möchte | Dass er sich für Wissenschaft interessiert | Dass er mit dem Leben unzufrieden ist
+
+# der21 C1 reading
+Seit jeder alles bewerten kann, vom Friseur bis zum Friedhof, ist das Mittelmaß ausgestorben. Es gibt nur noch fünf Sterne oder einen. Wer drei vergibt, gilt als Griesgram, dabei hieße »drei« schlicht: in Ordnung. Uns ist die Sprache für das Ordentliche abhandengekommen, für das Lokal, in dem man satt wird, ohne davon erzählen zu müssen. Dort sitze ich am liebsten.
+? Was bedauert der Autor? | Dass man das Normale nicht mehr schätzt | Dass es zu wenige Bewertungen gibt | Dass Restaurants immer schlechter werden | Dass viele Bewertungen gefälscht sind
+? Wie gilt heute jemand, der drei Sterne gibt? | Als schlecht gelaunt | Als besonders ehrlich | Als echter Kenner | Als sehr großzügig
+? Was schätzt er an seinem Lieblingslokal? | Dass es ganz unauffällig ist | Dass es fünf Sterne hat | Dass man dort Berühmte trifft | Dass es ungewöhnlich kocht
+
+# der10 C2 reading
+Es gibt eine Bescheidenheit, die sich spreizt. Sie steht in der Tür und lässt allen den Vortritt, sodass niemand vorankommt. Wer je erlebt hat, wie sich eine Tischgesellschaft um das letzte Stück Kuchen herumhöflicht, bis es trocken geworden ist, ahnt, dass Rücksicht und Rücksichtnahme zweierlei sind: Die eine dient den anderen, die zweite lässt sich dabei zusehen. Ein beherzter Griff zur Gabel wäre das größere Geschenk gewesen.
+? Was kritisiert der Text? | Höflichkeit, die gesehen werden will | Gäste, die beim Essen zu gierig sind | Gastgeber, die zu wenig anbieten | Kinder, die keine Manieren haben
+? Was passiert mit dem letzten Stück Kuchen? | Es wird nicht rechtzeitig gegessen. | Es wird in kleine Teile geschnitten. | Es bekommt der jüngste Gast. | Es wird vom Gastgeber weggeräumt.
+? Was meint der Autor mit dem »beherzten Griff zur Gabel«? | Zuzugreifen hätte allen mehr geholfen. | Man soll nur mit Besteck essen. | Das letzte Stück gehört dem Mutigsten. | Der Gastgeber hätte teilen müssen.
+
+# der11 C2 reading
+Archive gelten als Gedächtnis der Gesellschaft; treffender wäre es, sie deren Verdrängung zu nennen. Was dort lagert, ist ja gerade das, woran sich niemand mehr zu erinnern braucht, weil es aufbewahrt wird. Der Aktendeckel entlastet. Umso größer das Unbehagen, wenn ein Historiker ihn lüftet und dabei weniger Geheimnisse zutage fördert als vielmehr den Umstand, dass alles längst bekannt, ordentlich abgeheftet und mit Stempel versehen war.
+? Welche Funktion haben Archive nach Ansicht des Autors? | Sie erlauben uns, etwas zu vergessen. | Sie halten die Erinnerung lebendig. | Sie schützen wichtige Staatsgeheimnisse. | Sie helfen vor allem den Historikern.
+? Was findet der Historiker vor allem? | Dinge, die längst bekannt waren | Geheimnisse, die niemand ahnte | Akten, die gefälscht wurden | Ordner, in denen alles fehlt
+? Was löst das Unbehagen aus? | Dass man es hätte wissen können | Dass wichtige Akten verschwunden sind | Dass Historiker zu viel verraten | Dass in den Akten Unordnung herrscht
+
+# der22 C2 reading
+Dem Pünktlichen gehört die Leere der ersten zehn Minuten. Er kennt die Stühle, bevor sie besetzt, und die Gastgeber, bevor sie fertig sind. Man dankt es ihm mit einem Glas Wasser und schlecht verhohlener Panik. Dass gerade die Tugend, die den anderen Zeit ersparen soll, ihnen die letzte raubt, gehört zu jenen Ungerechtigkeiten, über die sich nur beklagen kann, wer selbst nie mit einem Handtuch um den Kopf die Tür geöffnet hat.
+? Worin besteht der Widerspruch? | Wer Zeit sparen hilft, nimmt sie den Gastgebern. | Wer eingeladen wird, hat selten genug Zeit. | Wer pünktlich kommt, muss meistens warten. | Wer zu spät kommt, wird freundlicher begrüßt.
+? Wie reagieren die Gastgeber innerlich? | Sie geraten in Panik. | Sie freuen sich sehr. | Sie langweilen sich. | Sie sind beleidigt.
+? Auf wen spielt das »Handtuch um den Kopf« an? | Auf Gastgeber, die noch nicht fertig sind | Auf Gäste, die im Regen gekommen sind | Auf Leute, die gerade krank sind | Auf Friseure, die nach Hause kommen
+
+# der23 C2 reading
+Man wirft der Fußnote vor, sie unterbreche. Dabei ist sie der einzige Ort, an dem der Gelehrte aus der Haltung fällt. Oben, im Text, herrscht Strenge; unten, im Souterrain, wird getratscht, gestichelt, gelegentlich sogar gelacht. Wer wissen will, was ein Autor von seinem Kollegen hält, überspringe getrost die Würdigung auf Seite zwölf und steige hinab zur Anmerkung 47, wo es heißt, dieser habe die Quelle »offenbar nicht einsehen können«.
+? Was findet man laut Text in Fußnoten? | Was die Gelehrten wirklich denken | Was die Leser am meisten langweilt | Fehler, die der Verlag übersehen hat | Entschuldigungen für fehlende Quellen
+? Was bedeutet »offenbar nicht einsehen können« hier? | Es ist ein höflich verpackter Vorwurf. | Es ist ein ehrliches Bedauern. | Es ist ein Lob für die Quelle. | Es ist ein Hinweis auf ein verlorenes Buch.
+? Was rät der Autor neugierigen Lesern? | Gleich die Anmerkungen zu lesen | Nur Seite zwölf genau zu lesen | Die Quellen selbst zu prüfen | Die Fußnoten zu überspringen
+
+# der28 C2 reading
+= Kurt Tucholsky, „Ratschläge für einen schlechten Redner“ (1930), Rechtschreibung angepasst | gemeinfrei | https://de.wikisource.org/wiki/Ratschl%C3%A4ge_f%C3%BCr_einen_schlechten_Redner
+Fang nie mit dem Anfang an, sondern immer drei Meilen vor dem Anfang! Etwa so: „Meine Damen und meine Herren! Bevor ich zum Thema des heutigen Abends komme, lassen Sie mich Ihnen kurz …“ Hier hast du schon so ziemlich alles, was einen schönen Anfang ausmacht: eine steife Anrede; der Anfang vor dem Anfang; die Ankündigung, dass und was du zu sprechen beabsichtigst, und das Wörtchen kurz. So gewinnst du im Nu die Herzen und die Ohren der Zuhörer.
+? Wie ist dieser Rat gemeint? | Man soll genau das Gegenteil tun. | Man soll sich streng daran halten. | Er gilt nur für geübte Redner. | Er gilt nur für sehr kurze Reden.
+? Was stört den Autor an solchen Reden? | Sie kommen lange nicht zur Sache. | Sie sind viel zu schlecht vorbereitet. | Sie benutzen eine zu einfache Sprache. | Sie nehmen zu viel Rücksicht auf das Publikum.
+? Warum erwähnt er »das Wörtchen kurz«? | Weil es dann meistens lange dauert | Weil es in jeder guten Rede fehlt | Weil die Zuhörer es nicht verstehen | Weil kurze Reden unhöflich wirken
+
+# der29 C2 reading
+= Kurt Tucholsky, „Ratschläge für einen schlechten Redner“ (1930), gekürzt, Rechtschreibung angepasst | gemeinfrei | https://de.wikisource.org/wiki/Ratschl%C3%A4ge_f%C3%BCr_einen_schlechten_Redner
+Sprich nicht frei – das macht einen so unruhigen Eindruck. Am besten ist es: du liest deine Rede ab. Das ist sicher, zuverlässig, auch freut es jedermann, wenn der lesende Redner nach jedem viertel Satz misstrauisch hochblickt, ob auch noch alle da sind. […] Kümmere dich nicht darum, ob die Wellen, die von dir ins Publikum laufen, auch zurückkommen – das sind Kinkerlitzchen. Sprich unbekümmert um die Wirkung, um die Leute, um die Luft im Saale.
+? Warum blickt der Redner beim Ablesen hoch? | Er prüft, ob noch jemand zuhört. | Er begrüßt die Gäste, die zu spät kommen. | Er hat den Faden verloren. | Er möchte ruhiger wirken.
+? Was hält der Autor in Wahrheit vom Ablesen? | Er macht sich darüber lustig. | Er empfiehlt es allen Anfängern. | Er findet es sicherer als freies Sprechen. | Er hält es für ein Zeichen von Fleiß.
+? Worauf soll ein guter Redner also wirklich achten? | Auf die Reaktion der Zuhörer | Auf die Länge seiner Sätze | Auf eine zuverlässige Vorlage | Auf die frische Luft im Saal
+
+# del0 A1 listening
+Guten Tag, mein Name ist Peter. Ich komme aus Österreich. Ich bin Lehrer. Ich habe drei Kinder und einen Hund.
+? Was ist Peter von Beruf? | Lehrer | Arzt | Koch | Fahrer
+? Wie viele Kinder hat er? | Drei | Zwei | Vier | Eins
+? Woher kommt Peter? | Aus Österreich | Aus Deutschland | Aus der Schweiz | Aus Italien
+? Welches Tier hat er? | Einen Hund | Eine Katze | Drei Hunde | Kein Tier
+
+# del1 A1 listening
+Hallo. Ich möchte bitte ein Käsebrötchen und einen Apfelsaft. Nein, keinen Kaffee, danke. Was kostet das? Vier Euro zwanzig? Hier, bitte.
+? Was trinkt die Person? | Apfelsaft | Kaffee | Wasser | Tee
+? Was kostet das? | 4,20 € | 4,12 € | 14,20 € | 2,40 €
+? Was isst die Person? | Ein Käsebrötchen | Einen Apfel | Einen Kuchen | Eine Suppe
+? Was möchte die Person nicht? | Kaffee | Saft | Käse | Brot
+
+# del12 A1 listening
+Hallo, ich bin Lisa. Ich bin achtzehn Jahre alt. Ich wohne in Köln und gehe noch zur Schule. Ich koche gern.
+? Wie alt ist Lisa? | Achtzehn | Acht | Achtzig | Sechzehn
+? Was macht sie gern? | Kochen | Schwimmen | Lesen | Malen
+? Wo wohnt Lisa? | In Köln | In Bonn | In Berlin | In Wien
+? Was macht Lisa im Moment? | Sie geht zur Schule. | Sie arbeitet. | Sie studiert. | Sie macht Urlaub.
+
+# del13 A1 listening
+Der Bus zum Museum ist die Nummer fünf. Er fährt um halb elf. Die Fahrkarte kostet zwei Euro. Sie können im Bus bezahlen.
+? Wohin fährt die Nummer fünf? | Zum Museum | Zum Bahnhof | Zur Schule | Zum Markt
+? Wann fährt der Bus? | Um 10:30 Uhr | Um 11:30 Uhr | Um 11 Uhr | Um 5 Uhr
+? Was kostet die Fahrkarte? | Zwei Euro | Fünf Euro | Elf Euro | Nichts
+? Wo kann man bezahlen? | Im Bus | Im Museum | Am Bahnhof | Im Internet
+
+# del24 A1 listening
+Hallo Papa, hier ist Anna. Ich bin noch in der Bibliothek. Ich lese ein Buch über Tiere. Um fünf Uhr fahre ich mit dem Bus nach Hause. Was essen wir heute? Fisch mit Kartoffeln? Super! Bis später!
+? Mit wem spricht Anna? | Mit ihrem Vater | Mit ihrer Mutter | Mit ihrer Lehrerin | Mit einer Freundin
+? Wo ist Anna? | In der Bibliothek | Zu Hause | In der Schule | Im Bus
+? Wann fährt sie nach Hause? | Um fünf Uhr | Um sechs Uhr | Um drei Uhr | Um neun Uhr
+? Was gibt es zu essen? | Fisch | Fleisch | Suppe | Nudeln
+
+# del25 A1 listening
+Guten Morgen. Ich suche ein Geschenk für meine Mutter. Sie hat morgen Geburtstag. Was kostet diese Tasche? Dreißig Euro? Das ist zu teuer. Und das Buch hier? Zwölf Euro? Ja, das nehme ich.
+? Für wen ist das Geschenk? | Für die Mutter | Für den Vater | Für die Schwester | Für einen Freund
+? Wann ist der Geburtstag? | Morgen | Heute | Am Montag | Nächste Woche
+? Was kauft die Person? | Ein Buch | Eine Tasche | Eine Blume | Eine Uhr
+? Was kostet das Geschenk? | 12 Euro | 30 Euro | 20 Euro | 2 Euro
+
+# del2 A2 listening
+Hallo Tim, hier ist Lena. Du, das Fußballspiel fängt heute schon um sieben an, nicht erst um acht. Können wir uns um halb sieben am Bahnhof treffen? Ich bringe die Karten mit. Bitte nimm eine Jacke mit, es ist kalt im Stadion! Bis später!
+? Wann beginnt das Spiel? | Um sieben Uhr | Um acht Uhr | Um halb sieben | Um halb acht
+? Was soll Tim mitbringen? | Eine Jacke | Die Karten | Etwas zu essen | Geld
+? Wann treffen sich Lena und Tim? | Um halb sieben | Um sieben | Um acht | Um halb acht
+? Wo treffen sie sich? | Am Bahnhof | Im Stadion | Bei Lena | Im Café
+
+# del3 A2 listening
+Achtung, eine Information für alle Fahrgäste. Der Zug nach Köln fährt heute von Gleis drei ab, nicht von Gleis acht. Der Zug hat ungefähr zehn Minuten Verspätung. Das Zugrestaurant ist heute leider geschlossen.
+? Was ist heute anders? | Das Gleis | Das Ziel | Der Preis | Der Wochentag
+? Was können die Fahrgäste im Zug nicht machen? | Im Restaurant essen | Nach Köln fahren | Am Fenster sitzen | Schlafen
+? Von welchem Gleis fährt der Zug heute? | Von Gleis drei | Von Gleis acht | Von Gleis zehn | Von Gleis zwei
+? Wohin fährt der Zug? | Nach Köln | Nach Berlin | Nach Hamburg | Nach München
+
+# del14 A2 listening
+Guten Tag, hier ist die Buchhandlung Meyer. Ihr Buch ist heute angekommen. Sie können es ab morgen abholen, wir haben bis neunzehn Uhr geöffnet. Bitte bringen Sie Ihre Bestellnummer mit. Bezahlen können Sie auch mit Karte. Auf Wiederhören!
+? Warum ruft die Buchhandlung an? | Das Buch ist da. | Das Buch ist ausverkauft. | Der Kunde hat nicht bezahlt. | Das Geschäft schließt.
+? Was soll der Kunde mitbringen? | Eine Nummer | Bargeld | Das alte Buch | Einen Ausweis
+? Ab wann kann man das Buch abholen? | Ab morgen | Sofort | Ab nächster Woche | Ab 9 Uhr heute
+? Wie kann man bezahlen? | Auch mit Karte | Nur bar | Nur online | Es ist schon bezahlt.
+
+# del15 A2 listening
+Heute zeige ich euch meine Lieblingssuppe. Ihr braucht nur Kartoffeln, Karotten und eine Zwiebel. Alles klein schneiden, zwanzig Minuten kochen, fertig! Meine Kinder essen eigentlich kein Gemüse, aber diese Suppe lieben sie. Wichtig ist: das Salz erst am Ende dazugeben.
+? Wie lange muss die Suppe kochen? | 20 Minuten | 12 Minuten | 2 Stunden | 10 Minuten
+? Was sagt die Person über ihre Kinder? | Sie mögen diese Suppe. | Sie kochen gern. | Sie essen viel Gemüse. | Sie mögen kein Salz.
+? Was braucht man für die Suppe? | Karotten | Fleisch | Reis | Tomaten
+? Wann kommt das Salz dazu? | Am Schluss | Am Anfang | Nach zehn Minuten | Gar nicht
+
+# del26 A2 listening
+Guten Tag, hier ist die Autowerkstatt Krüger. Ihr Auto ist leider noch nicht fertig, weil ein Teil fehlt. Es kommt erst morgen früh. Sie können das Auto also morgen ab fünfzehn Uhr abholen. Die Reparatur kostet hundertzwanzig Euro. Wenn Sie heute ein Auto brauchen, können wir Ihnen eins leihen. Rufen Sie uns bitte kurz an.
+? Warum ist das Auto nicht fertig? | Es fehlt ein Teil. | Die Werkstatt ist zu. | Der Chef ist krank. | Es gibt zu viele Autos.
+? Wann kann man das Auto abholen? | Morgen Nachmittag | Morgen früh | Heute Abend | Nächste Woche
+? Wie viel kostet die Reparatur? | 120 Euro | 112 Euro | 150 Euro | 20 Euro
+? Was bietet die Werkstatt an? | Ein anderes Auto für heute | Einen kostenlosen Kaffee | Einen günstigeren Preis | Eine Fahrt nach Hause
+
+# del27 A2 listening
+Früher bin ich jeden Morgen zu spät aufgestanden und ohne Frühstück zur Arbeit gerannt. Jetzt stelle ich den Wecker eine halbe Stunde früher. Ich trinke in Ruhe einen Tee, esse ein Brot und lese ein paar Seiten in einem Buch. Am Anfang war das schwer, aber jetzt ist es für mich die schönste Zeit des Tages. Nur am Sonntag schlafe ich länger.
+? Wie war es früher? | Am Morgen war wenig Zeit. | Das Frühstück war sehr lang. | Die Arbeit begann später. | Der Wecker war kaputt.
+? Was macht die Person jetzt am Morgen? | Sie liest ein bisschen. | Sie macht Sport. | Sie kocht das Mittagessen. | Sie telefoniert mit Freunden.
+? Wie findet sie diese Zeit heute? | Sehr schön | Langweilig | Zu kurz | Anstrengend
+? Was ist am Sonntag anders? | Sie bleibt länger im Bett. | Sie geht früher zur Arbeit. | Sie isst kein Frühstück. | Sie liest die Zeitung.
+
+# del4 B1 listening
+Ich bin mit fünfunddreißig aufs Land gezogen, obwohl ich immer dachte, ich bin ein Stadtmensch. Der Grund war ganz einfach: Wir haben in der Stadt keine größere Wohnung gefunden. Im ersten Winter wollte ich sofort zurück. Aber jetzt kenne ich alle Nachbarn, und die Kinder spielen den ganzen Tag draußen. Nur das Kino, das vermisse ich wirklich.
+? Warum ist die Person umgezogen? | Die Wohnung in der Stadt war zu klein. | Sie wollte schon immer aufs Land. | Sie hatte dort eine Arbeit gefunden. | Die Kinder waren in der Stadt oft krank.
+? Wie war der erste Winter? | Sie wollte sofort zurück. | Sie war sehr glücklich. | Sie hat viele Leute kennengelernt. | Sie hat eine Wohnung gesucht.
+? Was fehlt ihr heute? | Das Kino | Die Nachbarn | Eine größere Wohnung | Ein Garten für die Kinder
+
+# del5 B1 listening
+Noch eine kurze Information zum Ausflug: Wir fahren nicht am Donnerstag, sondern erst am Freitag, weil der Busfahrer krank ist. Treffpunkt bleibt der Parkplatz vor der Schule, um acht Uhr. Nehmt bitte etwas zu trinken mit. Das Mittagessen ist im Preis enthalten. Wer kein Fleisch isst, sagt mir bitte bis morgen Bescheid.
+? Warum wurde der Ausflug verschoben? | Der Fahrer ist krank. | Das Wetter wird schlecht. | Der Bus ist kaputt. | Die Schule hat zu.
+? Was hat sich nicht geändert? | Der Treffpunkt | Der Tag | Der Preis | Das Ziel der Reise
+? Wer soll sich bis morgen melden? | Wer kein Fleisch isst | Wer mitfahren möchte | Wer nichts zu trinken hat | Wer am Freitag keine Zeit hat
+
+# del16 B1 listening
+Eigentlich wollte ich nur Italienisch lernen, weil ich dort Urlaub machen wollte. Im Kurs habe ich dann Markus kennengelernt. Aus dem Urlaub ist nichts geworden, der Flug wurde gestrichen. Aber wir haben zusammen weitergelernt, und nächstes Jahr heiraten wir. In Italien waren wir übrigens immer noch nicht.
+? Warum hat die Person den Kurs begonnen? | Für einen Urlaub | Für ihre Arbeit | Wegen Markus | Für eine Prüfung
+? Warum fiel die Reise aus? | Der Flug fand nicht statt. | Das Geld hat nicht gereicht. | Markus ist krank geworden. | Der Kurs war noch nicht zu Ende.
+? Was plant das Paar? | Eine Hochzeit | Einen Umzug | Einen neuen Kurs | Ein Geschäft
+
+# del17 B1 listening
+Liebe Mieterinnen und Mieter, am Mittwoch gibt es zwischen neun und zwölf Uhr kein warmes Wasser, weil die Heizung repariert wird. Kaltes Wasser läuft ganz normal. Falls es länger dauert, hängen wir einen Zettel an die Haustür. Wer kleine Kinder hat und Hilfe braucht, kann sich beim Hausmeister melden.
+? Was funktioniert am Mittwochvormittag nicht? | Das warme Wasser | Das kalte Wasser | Der Strom | Der Aufzug
+? Wie erfährt man, ob es länger dauert? | Durch einen Zettel an der Haustür | Durch einen Anruf vom Hausmeister | Durch eine E-Mail am Mittwoch | Durch einen Brief im Briefkasten
+? Wer kann den Hausmeister um Hilfe bitten? | Familien mit kleinen Kindern | Ältere Leute ohne Aufzug | Mieter, die neu im Haus sind | Leute, die am Mittwoch arbeiten
+
+# del6 B2 listening
+Viele glauben, als Fotografin müsste ich ständig unterwegs sein und die teuerste Kamera haben. Ehrlich gesagt, meine besten Bilder sind in einem Umkreis von fünf Kilometern um meine Wohnung entstanden, mit einer ziemlich alten Kamera. Was man braucht, ist die Bereitschaft, zehnmal an denselben Ort zu gehen. Beim ersten Mal sieht man nur das, was alle sehen.
+? Was ist laut der Fotografin entscheidend? | Immer wieder an denselben Ort zu gehen | Eine moderne Kamera zu benutzen | Möglichst weit zu reisen | Schon als Kind Talent zu zeigen
+? Wo sind ihre besten Bilder entstanden? | In der Nähe ihrer Wohnung | Auf ihren weitesten Reisen | In einem Studio in der Stadt | Bei einem Ausflug in die Berge
+? Was sagt sie über den ersten Besuch an einem Ort? | Man bemerkt nur, was alle sehen. | Man macht die besten Bilder. | Man sollte keine Kamera mitnehmen. | Man fühlt sich dort noch fremd.
+
+# del7 B2 listening
+Die Stadt will also Bäume pflanzen, tausend Stück, bis zum nächsten Sommer. Klingt wunderbar, und ich bin der Letzte, der etwas gegen Bäume hat. Nur: Im selben Haushalt wurden drei Gärtnerstellen gestrichen. Wer soll die denn gießen? Ein junger Baum braucht in den ersten Jahren mehr Pflege als Applaus. Ich fürchte, wir bekommen schöne Fotos vom Bürgermeister mit Spaten, und zwei Jahre später tausend trockene Stöcke.
+? Was kritisiert der Sprecher? | Es fehlen Leute, die sich kümmern. | Es werden zu wenige Bäume gepflanzt. | Die Bäume kosten viel zu viel Geld. | Der Bürgermeister mag keine Bäume.
+? Was befürchtet er? | Dass die jungen Bäume vertrocknen | Dass die Fotos nicht gelingen | Dass zu viele Gärtner eingestellt werden | Dass der Plan geheim bleibt
+? Was bedeutet »mehr Pflege als Applaus«? | Arbeit ist wichtiger als schöne Bilder. | Bäume brauchen vor allem viel Ruhe. | Die Bürger freuen sich zu wenig. | Pflege wird viel zu schlecht bezahlt.
+
+# del18 B2 listening
+Alle sprechen davon, dass man im Alter weiser wird. Ich bin zweiundsiebzig und kann das nicht bestätigen. Was sich geändert hat, ist etwas anderes: Es ist mir inzwischen ziemlich egal, was andere über mich denken. Früher hätte ich vor einem Interview wie diesem drei Nächte nicht geschlafen. Vielleicht hält man das von außen für Weisheit. Von innen fühlt es sich eher wie Bequemlichkeit an.
+? Was hat sich bei der Person verändert? | Die Meinung anderer ist ihr weniger wichtig. | Sie ist nach ihrer Ansicht klüger geworden. | Sie schläft schlechter als früher. | Sie gibt keine Interviews mehr.
+? Wie hätte sie früher auf das Interview reagiert? | Sie wäre sehr nervös gewesen. | Sie hätte es sofort abgelehnt. | Sie hätte sich gut vorbereitet. | Sie wäre stolz darauf gewesen.
+? Was denkt sie über die Weisheit im Alter? | Andere halten Bequemlichkeit für Weisheit. | Weisheit kommt ganz von selbst mit den Jahren. | Weisheit ist nur eine Frage der Bildung. | Junge Leute sind oft klüger als alte.
+
+# del19 B2 listening
+Der neue Radweg wird ja überall gefeiert. Ich fahre ihn jeden Tag, und die ersten zwei Kilometer sind wirklich ein Traum. Dann aber endet er mitten auf der Kreuzung, ohne Schild, ohne alles, und man steht zwischen den Lastwagen. Auf dem Plan der Stadt ist das eine »temporäre Lücke«. Die temporäre Lücke hat letzte Woche ihren dritten Geburtstag gefeiert.
+? Was kritisiert der Sprecher? | Der Weg ist nicht zu Ende gebaut. | Der Weg ist für zwei Räder zu schmal. | Auf dem Weg fahren zu viele Leute. | Der Weg hat zu viel Geld gekostet.
+? Was passiert nach zwei Kilometern? | Man steht mitten im Verkehr. | Man kommt in einen Park. | Man muss über eine Brücke. | Man trifft auf eine Baustelle.
+? Wie meint er den Satz mit dem Geburtstag? | Die Lücke besteht schon viel zu lange. | Am Radweg hat es ein Fest gegeben. | Die Stadt arbeitet erstaunlich schnell. | Er hat sich im Datum geirrt.
+
+# del8 C1 listening
+Man hält uns Dolmetscher gern für eine Art Glasscheibe: Je weniger man uns bemerkt, desto besser. Das stimmt nur zur Hälfte. Wenn jemand einen Witz macht, der sich nicht übertragen lässt, dann sage ich manchmal: Der Redner hat soeben einen unübersetzbaren Witz erzählt, bitte lachen Sie jetzt. Und die Leute lachen. Ist das getreu? Dem Wortlaut nicht. Aber der Absicht vollkommen.
+? Was sagt die Person über das Bild der Glasscheibe? | Es stimmt nur zum Teil. | Es stimmt ganz genau. | Es stammt von einem Redner. | Es beleidigt ihren Beruf.
+? Was macht sie, wenn ein Witz nicht zu übersetzen ist? | Sie bittet die Leute zu lachen. | Sie erzählt einen anderen Witz. | Sie sagt nichts und wartet. | Sie erklärt den Witz ausführlich.
+? Woran hält sie sich dabei? | An das, was der Redner erreichen will | An den genauen Wortlaut der ganzen Rede | An das, was das Publikum erwartet | An die Regeln der Grammatik
+
+# del9 C1 listening
+Bei Unternehmen gehört es neuerdings zum guten Ton, von einer Fehlerkultur zu sprechen. Fehler seien willkommen, heißt es. Fragt man dann nach, wer zuletzt einen gemacht habe, wird es merkwürdig still. Eine Fehlerkultur erkennt man nicht an den Plakaten im Flur, sondern daran, ob die Chefin beim Mittagessen erzählt, was ihr selbst letzte Woche danebengegangen ist. Alles andere ist Dekoration.
+? Was bemängelt der Sprecher? | Man redet anders, als man handelt. | Es werden zu viele Fehler gemacht. | Es hängen zu wenige Plakate im Flur. | Die Mittagspausen dauern zu lange.
+? Was passiert, wenn man nach konkreten Fehlern fragt? | Niemand möchte antworten. | Alle erzählen gern davon. | Die Chefin fängt an zu lachen. | Man zeigt auf die Kollegen.
+? Woran erkennt man eine echte Fehlerkultur? | Vorgesetzte sprechen offen über eigene Fehler. | Jeder Fehler wird schriftlich festgehalten. | Niemand macht denselben Fehler zweimal. | Mitarbeiter werden für Fehler belohnt.
+
+# del20 C1 listening
+Als Lektorin streiche ich vor allem Adjektive. Die Autoren leiden, als nähme ich ihnen die Kinder weg. Dabei ist ein Adjektiv meistens ein Eingeständnis: Das Hauptwort hat nicht gereicht. Wenn im Text steht, der Abend sei »unvergesslich« gewesen, dann weiß ich, dass der Autor ihn vergessen hat. Sonst hätte er mir nämlich erzählt, was es zu essen gab.
+? Was hält die Lektorin von vielen Adjektiven? | Sie zeigen, dass etwas im Text fehlt. | Sie machen einen Text unvergesslich. | Sie passen nur in Bücher für Kinder. | Sie sollten am Ende des Satzes stehen.
+? Was schließt sie aus dem Wort »unvergesslich«? | Dem Autor fiel nichts Genaues ein. | Der Abend war wirklich großartig. | Das Essen war an diesem Abend leider schlecht. | Der Text ist so gut wie fertig.
+? Was verlangt sie stattdessen? | Konkrete Einzelheiten | Kürzere Kapitel | Mehr Gefühle | Einfachere Wörter
+
+# del21 C1 listening
+In der Medizin gilt seit einiger Zeit das Ideal der geteilten Entscheidung. Arzt und Patient, auf Augenhöhe. Ich unterstütze das. Nur habe ich, als ich selbst im Krankenhaus lag, etwas gemerkt: Ich wollte gar nicht entscheiden. Ich wollte, dass jemand, der sich auskennt, meine Hand nimmt und sagt: So machen wir das. Auch das müsste eine Wahl sein dürfen.
+? Was hält der Sprecher vom Ideal der geteilten Entscheidung? | Er ist grundsätzlich dafür. | Er lehnt es von Anfang an ab. | Er kennt es nur aus Büchern. | Er findet es zu teuer.
+? Welche Erfahrung machte er als Patient? | Er wollte gar nicht selbst entscheiden. | Er fühlte sich schlecht behandelt. | Er bekam von allen zu wenige Informationen. | Er verstand die Diagnose nicht.
+? Was fordert er am Ende? | Man soll die Entscheidung auch abgeben dürfen. | Ärzte sollen immer allein entscheiden. | Das Ideal soll wieder abgeschafft werden. | Krankenhäuser sollen mehr Personal bekommen.
+
+# del10 C2 listening
+Der geschätzte Vorredner hat uns versichert, er wolle niemandem zu nahe treten, und ist dann mit bemerkenswerter Zielsicherheit genau dort angekommen. Ich mache ihm daraus keinen Vorwurf. Im Gegenteil, ich beneide ihn um eine Unbefangenheit, die sich offenbar von keinerlei Sachkenntnis trüben lässt. Erlauben Sie mir gleichwohl, ein paar Tatsachen beizusteuern. Ich weiß, sie kommen spät, und sie stören. Das haben Tatsachen so an sich.
+? Was hält die Rednerin wirklich vom Vorredner? | Er war verletzend und ohne Fachwissen. | Er war mutig und sehr gut vorbereitet. | Er war zu vorsichtig und zu höflich. | Er hat gesagt, was sie selbst denkt.
+? In welchem Ton spricht sie? | Spöttisch | Bewundernd | Entschuldigend | Ganz sachlich
+? Was will sie nun beitragen? | Tatsachen | Eine Entschuldigung | Einen Witz | Ein Lob
+
+# del11 C2 listening
+Heimat, so heißt es, sei dort, wo man sich nicht erklären müsse. Ein schöner Satz, und wie viele schöne Sätze hält er nur, solange man ihn nicht anfasst. Denn am heftigsten zur Rede gestellt wurde ich zeit meines Lebens zu Hause: warum ich weggehe, warum ich wiederkomme, warum ich nun so spreche. In der Fremde hat man mich höflich in Ruhe gelassen. Vielleicht ist Heimat also gerade der Ort, an dem man Rechenschaft schuldig ist.
+? Wie steht der Sprecher zu dem Satz am Anfang? | Seine Erfahrung spricht dagegen. | Er hält ihn für unbestreitbar. | Er findet ihn schlecht formuliert. | Er hat ihn selbst erfunden.
+? Wo musste er sich am meisten rechtfertigen? | Zu Hause | Im Ausland | Bei der Arbeit | Vor Fremden
+? Wie bestimmt er Heimat am Ende? | Als Ort, an dem man etwas von uns erwartet | Als Ort, an dem man uns in Ruhe lässt | Als Ort, an den man nie zurückkehrt | Als Ort, den es gar nicht gibt
+
+# del22 C2 listening
+Man hat mich gebeten, kurz zu sprechen, und ich gedenke, dem mit jener Ausführlichkeit nachzukommen, die das Thema Kürze seit jeher auszeichnet. Seien Sie unbesorgt. Ich habe nur drei Gedanken mitgebracht, von denen der erste entbehrlich, der zweite geliehen und der dritte der ist, den Sie nachher am Büfett als Ihren eigenen ausgeben werden. Beginnen wir, der Ordnung halber, mit dem entbehrlichen.
+? Wie präsentiert sich der Redner? | Er macht sich über sich selbst lustig. | Er belehrt sein Publikum. | Er wirkt unsicher und ein wenig nervös. | Er ist von jemandem gekränkt.
+? Was ist an seiner Ankündigung komisch? | Er spricht ausführlich über Kürze. | Er hat das Thema des Abends vergessen. | Er beginnt mit dem Büfett. | Er kündigt vier Gedanken an.
+? Was sagt er über den dritten Gedanken? | Die Zuhörer werden ihn gern übernehmen. | Die Zuhörer werden ihn nicht verstehen. | Er hat ihn aus einem Buch geliehen. | Er ist eigentlich überflüssig.
+
+# del23 C2 listening
+Neuerdings soll alles »auf Augenhöhe« geschehen: die Erziehung, die Kundenberatung, demnächst vermutlich der Zahnarztbesuch. Ich gestehe eine gewisse Skepsis. Wer sich eigens hinunterbeugen muss, um auf Augenhöhe zu gelangen, hat das Gefälle ja nicht beseitigt, er hat es nur bequemer möbliert. Mir sind jene lieber, die stehen bleiben und zugeben, dass sie größer sind. Dann weiß ich wenigstens, wann ich auf den Stuhl steigen muss.
+? Was kritisiert die Sprecherin an der »Augenhöhe«? | Sie verdeckt, dass einer mehr Macht hat. | Sie passt nicht zum Umgang mit kleinen Kindern. | Sie wird viel zu selten verlangt. | Sie macht den Zahnarztbesuch länger.
+? Was schätzt sie dagegen? | Wenn jemand den Unterschied offen zugibt | Wenn jemand sich höflich hinunterbeugt | Wenn jemand für bequeme Möbel sorgt | Wenn jemand größer ist als sie selbst
+? Warum erwähnt sie den Zahnarztbesuch? | Sie macht sich über das Modewort lustig. | Sie hat gerade starke Schmerzen. | Sie nennt ein Beispiel für gute Beratung. | Sie findet Ärzte zu unfreundlich.
+
+# del28 C2 listening
+Wer je ein Regal nach Anleitung aufgebaut hat, weiß, dass Klarheit und Verständlichkeit nicht dasselbe sind. Auf dem Papier ist alles klar: Pfeil, Zahl, Schraube. Verständlich wird es erst, wenn man den Fehler schon gemacht hat. Ich schreibe solche Anleitungen beruflich, und glauben Sie mir, wir geben uns Mühe. Das Problem ist nur: Wer etwas kann, hat vergessen, wie es war, es nicht zu können. Deshalb sitzt bei uns seit einem Jahr jemand mit im Raum, der beim Lesen laut stöhnen darf. Es ist der wichtigste Mensch der Abteilung.
+? Welchen Beruf hat die Person? | Sie schreibt Anleitungen. | Sie baut Möbel für Kunden. | Sie verkauft Regale. | Sie unterrichtet Handwerker.
+? Worin liegt laut Text das Problem? | Wer etwas gut kann, denkt nicht mehr wie ein Anfänger. | Wer etwas nicht kann, gibt sich selten genug Mühe. | Wer Bilder benutzt, erklärt schlechter als mit Worten. | Wer Fehler macht, liest die Anleitung nicht zu Ende.
+? Warum ist der Mensch, der stöhnt, so wichtig? | Er zeigt, was andere nicht verstehen. | Er sorgt für gute Stimmung im Team. | Er kennt alle Produkte am besten. | Er kontrolliert, wer pünktlich ist.
+
+# del29 C2 listening
+Mein Lehrer pflegte zu sagen, eine gute Frage erkenne man daran, dass sie dem Fragenden peinlich sei. Ich habe das lange für eine Bosheit gehalten. Heute sitze ich selbst vor Studierenden, die mir versichern, sie hätten alles verstanden, und denke: Schade. Denn wer alles verstanden hat, hört auf, hinzusehen. Das Unbehagen, etwas nicht zu begreifen, ist kein Mangel an Begabung, sondern der Moment, in dem das Denken überhaupt erst anspringt. Man müsste es nur aushalten, statt es höflich zu verschweigen.
+? Wie bewertet die Person heute den Satz ihres Lehrers? | Sie gibt ihm inzwischen recht. | Sie hält ihn weiter für gemein. | Sie findet ihn viel zu höflich. | Sie versteht ihn noch immer nicht.
+? Warum denkt sie »Schade«, wenn alle alles verstanden haben? | Dann denkt niemand mehr weiter. | Dann war der Unterricht zu kurz. | Dann hat sie nichts mehr zu tun. | Dann hat sie zu leise gesprochen.
+? Was rät sie den Studierenden im Grunde? | Zu zeigen, was man nicht versteht | Nur gut vorbereitete Fragen zu stellen | Dem Lehrer höflich zuzustimmen | Sich auf ihre Begabung zu verlassen

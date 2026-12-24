@@ -1,0 +1,233 @@
+# Grammar (g) and vocabulary (v). The first choice is the right one. Written by Claude (AI) for this site.
+
+== A1
+g C'est ___ maison. | une | un | des | le
+g Ce soir, nous ___ regarder un film. | allons | avons | sommes | allez
+g Comment ___-tu ? | t'appelles | s'appelle | appelle | vous appelez
+g Elle ___ douze ans. | a | est | as | fait
+g Elle se ___ à sept heures. | lève | lèves | lever | levez
+g Il va ___ marché le samedi. | au | à la | à | aux
+g Il y a ___ pommes sur la table. | des | du | une | de la
+g Ils ___ à Oran. | habitent | habite | habitons | habites
+g J'ai ___ frère. | un | une | des | deux
+g J'habite ___ Algérie. | en | au | à | aux
+g Je ___ algérien. | suis | es | est | ai
+g Je ne mange ___ de viande. | pas | non | rien | aucun
+g Je voudrais ___ eau, s'il vous plaît. | de l' | du | des | de la
+g Les enfants ___ contents. | sont | est | es | êtes
+g Marie et Paul ___ leurs devoirs. | font | faites | fait | faisons
+g Nous ___ du sport le mardi. | faisons | faites | font | fait
+g Nous ___ français à l'école. | parlons | parlez | parlent | parle
+g Tu ___ venir avec nous ? | veux | veut | voulez | vouloir
+g Voici Léa et ___ frère. | son | sa | ses | la
+g Vous ___ étudiants ? | êtes | es | sont | sommes
+g ___ chaussures sont trop petites. | Ces | Cette | Ce | Cet
+g ___ est ton nom ? | Quel | Quelle | Qui est | Où
+v Il pleut : prends ton ___. | parapluie | maillot de bain | oreiller | assiette
+v J'ai soif. Je voudrais un ___. | jus | pain | livre | manteau
+v La sœur de ma mère est ma ___. | tante | cousine | grand-mère | nièce
+v Le chat est un ___. | animal | fruit | métier | pays
+v Le chiffre après dix-neuf, c'est ___. | vingt | dix-huit | douze | trente
+v Le jour après lundi, c'est ___. | mardi | jeudi | dimanche | mercredi
+v Le matin, on dit : « ___ ! » | Bonjour | Bonne nuit | Bonsoir | Au revoir
+v On achète des médicaments à la ___. | pharmacie | boulangerie | librairie | gare
+v On dort dans la ___. | chambre | cuisine | voiture de sport | rue
+v Pour écrire, j'utilise un ___. | stylo | verre | lit | manteau
+v Le matin, je prends mon petit-___ à sept heures. | déjeuner | dîner | goûter | repas
+v Ma grand-mère est la mère de mon ___. | père | frère | cousin | fils
+v Il y a douze mois dans une ___. | année | semaine | journée | heure
+v Mes pieds ont froid : je mets mes ___. | chaussettes | lunettes | gants | clés
+v Le contraire de « grand », c'est « ___ ». | petit | jeune | beau | nouveau
+v Pour lire, mon grand-père met ses ___. | lunettes | chaussures | gants | clés
+
+== A2
+g C'est la ___ élève de la classe. | meilleure | mieux | plus bonne | meilleur
+g C'est le film ___ j'ai vu hier. | que | qui | dont | où
+g Cette robe est aussi chère ___ l'autre. | que | comme | de | plus
+g Demain, il ___ beau dans le sud. | fera | faisait | a fait | ferais
+g Hier, elle ___ au cinéma. | est allée | a allé | est allé | va aller
+g Il est tombé pendant qu'il ___ du vélo. | faisait | fait | fera | a fait
+g Il ne boit ___ de café le soir. | jamais | rien | personne | encore
+g Ils ___ fini leur travail. | ont | sont | avons | ont été
+g J'ai téléphoné à ma mère et je ___ ai tout raconté. | lui | la | l' | leur
+g J'habite ici ___ trois ans. | depuis | pendant que | dans | il y a
+g Je suis seul ici : je ne parle à ___. | personne | rien | aucun | quelqu'un
+g Je vais ___ dentiste demain. | chez le | au | à la | chez
+g Mes parents se ___ rencontrés à Alger. | sont | ont | avaient | êtes
+g Mon sac est ___ lourd que le tien. | plus | très | mieux | beaucoup
+g Nous ___ dîner quand le téléphone a sonné. | allions | sommes allés | irons | allons
+g Nous avons ___ nos amis à la gare. | attendu | attendre | attendé | attendus
+g Quand j'étais petit, je ___ dans un village. | vivais | vis | vivrai | vivre
+g S'il fait beau demain, nous ___ à la plage. | irons | irions | allions | sommes allés
+g Si tu ___ fatigué, repose-toi. | es | seras | serais | étais
+g Tu dois ___ tes devoirs avant de sortir. | finir | finis | fini | finissant
+g Voilà l'hôtel ___ nous avons dormi. | où | que | dont | qui
+g — Tu connais Karim ? — Oui, je ___ connais bien. | le | lui | l' | la
+g — Tu vas à la poste ? — Oui, j'___ vais. | y | en | le | lui
+g — Tu veux du gâteau ? — Oui, j'___ veux bien. | en | y | le | lui
+v Elle s'entend bien ___ ses collègues. | avec | à | pour | chez
+v Il a mal aux dents, il doit aller chez le ___. | dentiste | boucher | coiffeur | facteur
+v Il faut ___ la lumière avant de partir. | éteindre | atteindre | étendre | entendre
+v J'ai mal à la ___, je ne peux plus parler. | gorge | jambe | main | cheville
+v J'ai raté le bus, alors je suis arrivé en ___. | retard | avance | heure | temps
+v Je n'ai pas d'argent sur moi. Tu peux m'en ___ ? Je te rends tout demain. | prêter | emprunter | louer | voler
+v Le contraire de « facile », c'est ___. | difficile | rapide | simple | petit
+v Le contraire de « vendre », c'est ___. | acheter | prêter | donner | perdre
+v Je n'aime pas conduire, alors je prends les ___ en commun. | transports | voitures | voyages | routes
+v Il fait très froid ce matin : il y a de la ___ dans la rue. | neige | chaleur | plage | fenêtre
+v Ce pantalon est trop grand. Avez-vous la ___ en dessous ? | taille | couleur | place | pointure
+v Pour payer, vous pouvez utiliser votre ___ bancaire. | carte | billet | monnaie | papier
+v Mon frère cherche du travail : il a un ___ demain avec le directeur. | entretien | devoir | métier | salaire
+v Je me suis cassé le ___ en tombant de vélo. | bras | jambe | tête | main
+v Il faut ___ les dents après chaque repas. | se brosser | se coiffer | se raser | s'habiller
+v À l'hôtel, nous avons ___ une chambre pour deux nuits. | réservé | prêté | gagné | invité
+
+== B1
+g Bien qu'il ___ malade, il est venu travailler. | soit | est | sera | était
+g C'est moi qui ___ préparé le repas. | ai | a | est | suis
+g C'est un problème ___ on parle beaucoup. | dont | que | qui | auquel
+g Ce sont des amis sur ___ on peut compter. | lesquels | lequel | dont | que
+g Elle a dit qu'elle ___ le lendemain. | viendrait | viendra | vienne | est venue
+g Elle est partie sans ___ au revoir. | dire | disant | dit | à dire
+g Elle lit ___ écoutant de la musique. | en | par | pendant | à
+g Elle s'est blessée en ___ le sport. | pratiquant | pratiquer | pratiqué | pratiquante
+g Il est sorti ___ faire de bruit. | sans | pour ne | avant | afin
+g Il faut que tu ___ à l'heure. | sois | es | seras | être
+g Il m'a demandé ___ je voulais boire. | ce que | que | qu'est-ce que | quoi
+g Il m'a demandé si je ___ venir. | pouvais | pouvoir | pourrai | puisse
+g Je suis content que vous ___ là. | soyez | êtes | serez | étiez
+g Je te donnerai la réponse dès que je l'___. | aurai | ai | aurais | aie
+g Je voudrais que tu me ___ la vérité. | dises | dis | diras | dire
+g Le musée ___ par le ministre hier. | a été inauguré | est inauguré | a inauguré | inaugurait
+g Plus on attend, ___ ce sera difficile. | plus | le plus | mieux | autant
+g Quand je suis arrivé, le train ___ déjà parti. | était | est | a | avait
+g Si j'avais de l'argent, je ___ un tour du monde. | ferais | ferai | faisais | fasse
+g Si nous étions partis plus tôt, nous ___ à l'heure. | serions arrivés | arriverions | étions arrivés | serons arrivés
+g Voici le collègue avec ___ je travaille. | qui | que | dont | quoi
+g ___ avoir mangé, ils sont allés se promener. | Après | Avant | Pour | Dès
+g ___ de la pluie, le match a été annulé. | À cause | Grâce | Parce que | Malgré
+v Ce restaurant n'est pas cher, il est très ___. | économique | économe | économiste | écologiste
+v Elle a ___ d'emploi : elle travaille maintenant dans une banque. | changé | échangé | remplacé | tourné
+v Elle a réussi ___ convaincre son père. | à | de | pour | en
+v En raison de la grève, plusieurs trains ont été ___. | supprimés | effacés | éteints | vidés
+v Il a ___ son parapluie dans le bus. | oublié | manqué | raté | échoué
+v Il a fait ___ de ne pas nous voir. | semblant | comme | pareil | croire
+v Il a pris une décision sans ___ compte de mon avis. | tenir | avoir | faire | mettre
+v J'ai enfin ___ mon permis de conduire ! | obtenu | soutenu | détenu | retenu
+v Je n'ai pas le ___ de sortir ce soir, j'ai trop de travail. | temps | moment | heure | envie
+v Je n'arrive pas à me ___ à la chaleur. | habituer | habiter | habiller | servir
+v Le directeur s'est ___ en colère. | mis | pris | fait | rendu
+v Elle a posé sa ___ pour ce poste la semaine dernière. | candidature | carrière | formation | compétence
+v Pour rester en bonne ___, il faut bouger un peu chaque jour. | santé | vie | force | humeur
+v Il n'a pas fait exprès : c'était un ___. | accident | projet | choix | conseil
+v Le magasin offre une ___ de 20 % sur les manteaux. | réduction | augmentation | production | traduction
+v Nous avons fait la ___ de nos nouveaux voisins hier soir. | connaissance | relation | réunion | visite
+
+== B2
+g C'est la ville la plus calme que je ___. | connaisse | connaîtrai | connaissais | connaissant
+g C'est le seul livre qui ___ vraiment ému. | m'ait | m'a eu | m'aurai | m'avoir
+g C'est un sujet à propos ___ il refuse de s'exprimer. | duquel | dont | auquel | lequel
+g D'après le journal, l'accident ___ trois blessés hier soir. | aurait fait | ferait | fasse | fera
+g Elle est partie avant que je ne ___ lui parler. | puisse | peux | pourrai | pouvais
+g Il a agi ainsi de peur qu'on ne le ___. | reconnaisse | reconnaît | reconnaîtra | reconnaissait
+g Il a beau ___, il n'y arrive pas. | essayer | essayé | essaie | essayant
+g Il est parti sans que personne ne s'en ___ compte. | rende | rend | rendait | rendra
+g Il travaille dur afin que ses enfants ___ étudier. | puissent | peuvent | pourront | pourraient
+g Je doute qu'elle ___ la vérité. | sache | sait | saura | savait
+g Je ne pense pas qu'il ___ raison. | ait | a | aura | aurait eu
+g La réunion à ___ j'ai assisté était interminable. | laquelle | lequel | quelle | dont
+g Les fleurs que j'ai ___ sont fanées. | achetées | acheté | achetés | acheter
+g Si tu m'avais prévenu, je ___ venu te chercher. | serais | serai | étais | aurais
+g À moins qu'il ne ___, nous partirons à midi. | pleuve | pleut | pleuvra | pleuvait
+v Ce témoignage ___ en cause toute l'enquête. | remet | rend | pose | tient
+v Cette décision est lourde de ___. | conséquences | suites à | résultats | effets
+v Cette entreprise fait ___ à de graves difficultés. | face | tête | front | part
+v Cette mesure vise ___ réduire les inégalités. | à | de | pour | par
+v Il a l'habitude de ___ les choses au lendemain. | remettre | poser | rendre | porter
+v Il a pris ses jambes à son ___ en voyant le chien. | cou | dos | bras | pied
+v Il ne faut pas ___ les choses en noir : tout s'arrangera. | voir | mettre | prendre | faire
+v Je n'y ___ pour rien, ce n'est pas ma faute. | suis | peux | fais | tiens
+v Le film m'a laissé sur ma ___. | faim | soif | fin | fatigue
+v Le gouvernement a pris des ___ pour limiter l'inflation. | mesures | mesurages | marches | allures
+v Le rapport ___ l'accent sur les inégalités. | met | donne | prend | pose
+v Le témoin a fini par ___ qu'il avait menti. | avouer | accuser | vouer | louer
+v Malgré les critiques, le maire refuse de ___ en question son projet. | remettre | tenir | rendre | prendre
+v Sa proposition a été ___ à l'unanimité. | adoptée | adaptée | acceptable | élue
+v Ses efforts ont porté leurs ___. | fruits | fleurs | graines | branches
+
+== C1
+g Elle s'est ___ les mains avant de passer à table. | lavé | lavée | lavées | laver
+g Force ___ de constater que le projet a échoué. | est | fait | soit | a
+g Il n'est pas de jour ___ elle ne pense à lui. | où | quand | dont | lequel
+g Il ne s'est pas passé un jour ___ elle ne l'ait appelé. | sans qu' | pour qu' | afin qu' | dès qu'
+g Il s'en est ___ de peu qu'il ne tombe. | fallu | faillu | valu | failli
+g Il s'en est fallu de peu qu'elle ne ___ le train. | manque | manquait | manquera | manquerait
+g Loin ___ moi l'idée de vous critiquer ! | de | à | pour | que
+g Nul n'est ___ ignorer la loi. | censé | sensé | pensé | censuré
+g Pour peu qu'on lui ___ confiance, il fait des merveilles. | fasse | fait | fera | ferait
+g Quand il ___ son discours, il quitta la salle. | eut terminé | a terminé | terminerait | aura terminé
+g Quelque talentueux qu'il ___, il manque de rigueur. | soit | est | sera | était
+g Quoi que vous ___, il ne changera pas d'avis. | disiez | dites | direz | disez
+g ___ riche qu'il soit, il n'est pas heureux. | Si | Bien | Quoi | Même
+g À peine ___-il sorti que l'orage éclata. | était | a | soit | sera
+v Cette réforme a ___ un tollé dans tout le pays. | suscité | ressuscité | incité | sollicité
+v Elle a ___ d'ingéniosité pour contourner le problème. | redoublé | doublé | dédoublé | triplé
+v Elle travaille d'arrache-___ pour finir à temps. | pied | main | tête | bras
+v Il a essayé de noyer le ___ pour éviter de répondre. | poisson | bateau | chat | canard
+v Il a passé l'incident sous ___. | silence | secret | tapis | oubli
+v Il a tiré son ___ du jeu avant que l'affaire n'éclate. | épingle | aiguille | bouton | fil
+v Il a été nommé à ce poste de but en ___, sans explication. | blanc | noir | clair | franc
+v L'accusé a été ___ de tout soupçon. | lavé | nettoyé | rincé | essuyé
+v Le ministre a ___ court à la rumeur en publiant les chiffres. | coupé | mis | taillé | tranché
+v Les deux récits ne ___ pas : l'un des témoins ment. | concordent | concourent | concèdent | conjuguent
+v Ses arguments, bien que séduisants, ne ___ pas à l'examen. | résistent | persistent | insistent | désistent
+v Son argumentation est ___ d'exemples précis. | étayée | étalée | étouffée | étiolée
+v Son attitude ___ à confusion. | prête | donne | rend | mène
+v Son discours était truffé ___ erreurs. | d' | par des | aux | en
+v Son humour ___ ne fait pas l'unanimité : il blesse souvent. | caustique | acoustique | rustique | mystique
+g ___ que vous fassiez, faites-le avec soin. | Quoi | Quel | Qui | Quoique
+g Aussi surprenant que cela ___ paraître, il dit la vérité. | puisse | peut | pourra | pouvait
+g Je ne vois pas en ___ cela te regarde. | quoi | que | lequel | dont
+g Loin de s'apaiser, la polémique n'a fait ___ s'amplifier. | que | qu'à | de | pas
+g À supposer qu'il ___ à temps, il ne resterait qu'une heure pour tout régler. | vienne | vient | viendra | viendrait
+v Il a fallu se rendre à l'___ : le projet était irréalisable. | évidence | apparence | existence | exigence
+v Les négociateurs ont fini par trouver un ___ d'entente. | terrain | champ | jardin | domaine
+v Loin de faire ___, sa proposition a divisé l'assemblée. | l'unanimité | la moyenne | la grève | le point
+v À force de ménager la chèvre et le ___, il a mécontenté tout le monde. | chou | loup | chien | berger
+
+== C2
+g Eût-il été prévenu, il ne ___ pas venu. | serait | sera | est | soit
+g ___ s'en faut qu'il ait terminé : il n'en est qu'au début. | Tant | Autant | Si | Plus
+v Ce projet a fait long ___ : on l'a vite abandonné. | feu | fil | bois | temps
+v Elle a accepté cette corvée de guerre ___. | lasse | lâche | basse | vaine
+v Elle parle de la pluie et du beau temps pour ___ le change. | donner | rendre | faire | prendre
+v Il a battu en ___ tous les arguments de son rival. | brèche | retraite | neige | cadence
+v Le vieil avocat, ___ à toutes les ruses, ne se laissa pas surprendre. | rompu | perclus | féru | imbu
+v Sa réputation était ___ : on la disait achetée. | sujette à caution | sujette au caution | objet de caution | en caution de sujet
+v À force d'atermoiements, le comité a laissé le conflit ___. | s'envenimer | s'enivrer | s'enticher | s'enrôler
+g ___ bien même il s'excuserait, je ne changerais pas d'avis. | Quand | Tant | Aussi | Très
+g J'ai refusé son offre, non qu'elle ___ mauvaise, mais parce que je manquais de temps. | soit | est | serait | sera
+g Si tant est qu'il ___ la vérité, pourquoi l'a-t-il cachée ? | connaisse | connaît | connaîtra | connaissait
+g Personne ne pouvait travailler : la salle était on ne peut ___ bruyante. | plus | très | trop | moins
+g Le projet sera maintenu, ___ à en réduire le budget. | quitte | faute | grâce | jusque
+g Le rapport a été publié ___ les réserves de plusieurs experts. | nonobstant | moyennant | parmi | envers
+g ___ dit en passant, ton idée n'est pas si mauvaise. | Soit | Est | Sois | Ainsi
+g Il travaille lentement ; il n'en ___ pas moins efficace. | est | a | fait | soit
+g On l'a nommée directrice, ___ ne s'attendait personne. | ce à quoi | ce que | ce dont | auquel
+g D'aucuns ___ que la mesure est inutile. | prétendent | prétend | prétendant | prétends
+g C'est à peine si elle ___ levé les yeux de son livre. | a | ait | aurait été | avoir
+g Toujours est-___ que personne n'a prévenu les familles. | il | ce | elle | on
+g Il faut agir, ne ___-ce que pour rassurer les parents. | serait | soit | sera | était
+g Il n'a pas gagné, mais ___ a-t-il appris quelque chose. | peut-être | heureusement | vraiment | finalement
+v Cette clause, passée inaperçue, pourrait bien mettre le feu aux ___. | poudres | bois | maisons | papiers
+v L'auteur met en ___ les contradictions de notre époque. | exergue | exception | exercice | excès
+v Pour ___ le manque de personnel, la direction a fait appel à des intérimaires. | pallier | palper | parier | patienter
+v Son plaidoyer, aussi bref que ___, a convaincu la salle. | percutant | percuté | persistant | perplexe
+v Il s'est bien gardé de ___ mot de l'accord pendant la réunion. | souffler | siffler | respirer | crier
+v Elle a ___ à mots couverts la responsabilité de son prédécesseur. | évoqué | hurlé | prouvé | effacé
+v Sa demande s'est heurtée à une ___ de non-recevoir. | fin | porte | lettre | mise
+v Sa remarque, en apparence ___, visait en réalité le directeur. | anodine | anonyme | analogue | annuelle
+v Ce roman, encensé par la critique, m'a laissé de ___. | marbre | pierre | bois | fer
+v Après des mois de ___, le conseil a enfin osé trancher. | tergiversations | précipitations | félicitations | exagérations
+v Son explication ___, pleine de détours, n'a convaincu personne. | alambiquée | limpide | succincte | éclairante
+v Le maire a été pris à ___ par un habitant en colère. | partie | parti | part | côté

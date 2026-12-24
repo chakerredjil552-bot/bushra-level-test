@@ -202,3 +202,8 @@ dialog { border: 0; border-radius: 24px; padding: 28px; max-width: min(430px, 90
 }
 @media (max-width: 520px) { .opts { grid-template-columns: 1fr; gap: 8px; } .opts button { min-height: 52px; } .card .row.end .btn, form .row .btn { flex: 1; padding-inline: 10px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; } }
+
+/* level bars with the pass mark, honest note, sources */
+.pass .meter { position: relative; } .pass .meter::after { content: ''; position: absolute; inset-block: 0; left: 60%; width: 3px; background: var(--ink); } .pass .no .meter i { opacity: .5; } .pass { margin-bottom: 44px; }
+.official { margin-top: 22px; padding: 18px 22px; border-radius: 20px; background: var(--panel); } .official p:last-child { margin: 0; } .official a, .srcs a { text-underline-offset: 3px; }
+.src { margin-top: 12px; font-size: .78rem; color: var(--mut); } .srcs { display: grid; gap: 12px; margin: 20px 0 44px; padding: 0; list-style: none; } .srcs li { display: grid; gap: 4px; background: var(--panel); border-radius: 18px; padding: 14px 18px; } .srcs small { color: var(--mut); } .srcs b, .srcs small, .srcs [dir=ltr] { overflow-wrap: anywhere; } [dir=rtl] .srcs [dir=ltr] { text-align: right; }
